@@ -19,3 +19,6 @@ backend/backups/
 .DS_Store
 .vscode/
 .idea/
+
+# build caches
+*.tsbuildinfo
