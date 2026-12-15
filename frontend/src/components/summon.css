@@ -1,0 +1,14 @@
+.summon { position: fixed; inset: 0; z-index: 200; background: rgba(2,4,3,0.72); backdrop-filter: blur(6px); display: grid; justify-items: center; align-items: start; padding-top: 14vh; }
+.summon__box { width: min(680px, 94vw); padding: var(--s-4); overflow: hidden; }
+.summon__ring { position: absolute; width: 420px; height: 420px; right: -160px; top: -160px; border-radius: 50%; border: 1px dashed rgba(61,255,154,0.25); animation: spin-slow 40s linear infinite; pointer-events: none; }
+.summon__input { width: 100%; background: transparent; border: 0; border-bottom: 1px solid var(--line); padding: 0.6rem 0.2rem 0.9rem; font-family: var(--font-display); font-size: 1.5rem; letter-spacing: 0.04em; color: var(--ink); }
+.summon__input:focus { outline: none; border-color: var(--emerald); }
+.summon__list { max-height: 50vh; overflow-y: auto; margin-top: var(--s-3); }
+.summon__hit { display: grid; grid-template-columns: 42px 1fr auto; gap: var(--s-3); align-items: center; padding: 0.5rem; cursor: pointer; border-left: 2px solid transparent; }
+.summon__hit[aria-selected='true'] { background: rgba(61,255,154,0.08); border-left-color: var(--emerald); }
+.summon__thumb { width: 42px; height: 42px; overflow: hidden; display: grid; place-items: center; background: var(--gunmetal); color: var(--gold); }
+.summon__thumb img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+.summon__text { display: grid; line-height: 1.25; }
+.summon__text small { color: var(--ink-3); font-family: var(--font-mono); font-size: 0.72rem; }
+.summon__empty { padding: var(--s-4) 0.2rem; }
+.summon__hint { margin: var(--s-3) 0 0; font-size: 0.7rem; }

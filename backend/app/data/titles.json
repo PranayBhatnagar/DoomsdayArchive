@@ -1,0 +1,4026 @@
+[
+  {
+    "slug": "captain-america-the-first-avenger",
+    "order": 1,
+    "title": "Captain America: The First Avenger",
+    "overview": "Steve Rogers becomes Captain America during World War II.",
+    "mediaType": "MOVIE",
+    "phase": 1,
+    "saga": "Infinity Saga",
+    "timelineDate": "1942-1945",
+    "timelineYear": 1943,
+    "releaseYear": 2011,
+    "releaseDate": "2011-08-12",
+    "runtime": 124,
+    "rating": 6.9,
+    "featuredCharacters": [
+      "steve-rogers",
+      "bucky-barnes",
+      "peggy-carter",
+      "red-skull"
+    ],
+    "story": [
+      "During World War II, the US Army keeps turning Steve Rogers away because he is small and sick. He joins a secret program that turns him into a super soldier called Captain America. With Peggy Carter and Bucky Barnes, he takes on the Red Skull, the leader of Hydra, who has stolen a powerful object called the Tesseract."
+    ],
+    "whenItTakesPlace": [
+      "Captain America: The First Avenger is set in 1942-1945. In the Marvel timeline it comes before Captain Marvel. In release order it is number 5."
+    ],
+    "mainCharacters": [
+      "steve-rogers",
+      "bucky-barnes",
+      "peggy-carter",
+      "red-skull"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Nick Fury finds Steve training in a gym and offers him a mission, followed by a teaser for The Avengers."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Captain%20America%3A%20The%20First%20Avenger"
+      }
+    ],
+    "poster": "/media/posters/captain-america-the-first-avenger.avif",
+    "seoDescription": "Captain America: The First Avenger is number 1 of 55 in the Marvel timeline. During World War II, the US Army keeps turning Steve Rogers away because he is...",
+    "pageTitle": "Captain America: The First Avenger (2011): Timeline Order",
+    "facts": {
+      "Type": "Film",
+      "Phase": "1",
+      "Set in": "1942-1945",
+      "Director": "Joe Johnston",
+      "Runtime": "2h 4m",
+      "India release": "August 12, 2011",
+      "US release": "July 22, 2011"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt0458339/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2011-07-22",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2011-08-12",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt0458339/",
+      "note": "BOM: India Fri Aug 12, 2011 (BOM India weekend Aug 12-14 opening, 106 theatres); Moviebuff Hindi page agrees"
+    }
+  },
+  {
+    "slug": "captain-marvel",
+    "order": 2,
+    "title": "Captain Marvel",
+    "overview": "Carol Danvers discovers her cosmic powers in 1995.",
+    "mediaType": "MOVIE",
+    "phase": 3,
+    "saga": "Infinity Saga",
+    "timelineDate": "1995",
+    "timelineYear": 1995,
+    "releaseYear": 2019,
+    "releaseDate": "2019-03-08",
+    "runtime": 124,
+    "rating": 6.8,
+    "featuredCharacters": [
+      "carol-danvers",
+      "nick-fury"
+    ],
+    "story": [
+      "In 1995, a Kree soldier called Vers crash-lands in Los Angeles while fighting the shape-shifting Skrulls. She has strong powers but no memory of her early life. A young Nick Fury helps her look for answers, and they find signs that she once lived on Earth as a pilot named Carol Danvers."
+    ],
+    "whenItTakesPlace": [
+      "Captain Marvel is set in 1995. In the Marvel timeline it comes after Captain America: The First Avenger and before Iron Man. In release order it is number 21."
+    ],
+    "mainCharacters": [
+      "carol-danvers",
+      "nick-fury"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "In 2018, the Avengers are studying Fury's pager when Carol appears and asks where he is."
+      },
+      {
+        "label": null,
+        "text": "Goose the cat climbs onto Fury's desk and coughs up the Tesseract."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Captain%20Marvel"
+      }
+    ],
+    "poster": "/media/posters/captain-marvel.avif",
+    "seoDescription": "Captain Marvel is number 2 of 55 in the Marvel timeline. In 1995, a Kree soldier called Vers crash-lands in Los Angeles while fighting the shape-shifting...",
+    "pageTitle": "Captain Marvel (2019): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "3",
+      "Set in": "1995",
+      "Directors": "Anna Boden, Ryan Fleck",
+      "Runtime": "2h 4m",
+      "India release": "March 8, 2019",
+      "US release": "March 8, 2019"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr3085718021/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2019-03-08",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2019-03-08",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr3085718021/",
+      "note": "BOM: India Fri Mar 8, 2019"
+    }
+  },
+  {
+    "slug": "iron-man",
+    "order": 3,
+    "title": "Iron Man",
+    "overview": "Tony Stark builds the first Iron Man suit.",
+    "mediaType": "MOVIE",
+    "phase": 1,
+    "saga": "Infinity Saga",
+    "timelineDate": "2010",
+    "timelineYear": 2010,
+    "releaseYear": 2008,
+    "releaseDate": "2008-05-02",
+    "runtime": 126,
+    "rating": 7.6,
+    "featuredCharacters": [
+      "tony-stark",
+      "pepper-potts",
+      "war-machine",
+      "happy-hogan"
+    ],
+    "story": [
+      "Weapons maker Tony Stark is badly hurt and captured by a terrorist group in Afghanistan. They order him to build a missile, but he secretly builds an armored suit to escape. Back home, he stops making weapons, builds a better suit and starts to learn who has been selling his company's weapons to the people who held him."
+    ],
+    "whenItTakesPlace": [
+      "Iron Man is set in 2010. In the Marvel timeline it comes after Captain Marvel and before Iron Man 2. In release order it is number 1."
+    ],
+    "mainCharacters": [
+      "tony-stark",
+      "pepper-potts",
+      "war-machine",
+      "happy-hogan"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Nick Fury is waiting in Tony's house and wants to talk about the Avenger Initiative."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Iron%20Man"
+      }
+    ],
+    "poster": "/media/posters/iron-man.avif",
+    "seoDescription": "Iron Man is number 3 of 55 in the Marvel timeline. Weapons maker Tony Stark is badly hurt and captured by a terrorist group in Afghanistan. They order him...",
+    "pageTitle": "Iron Man (2008): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "1",
+      "Set in": "2010",
+      "Director": "Jon Favreau",
+      "Runtime": "2h 6m",
+      "India release": "May 2, 2008",
+      "US release": "May 2, 2008"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr2956087813/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2008-05-02",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2008-05-02",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr2956087813/",
+      "note": "BOM: India Fri May 2, 2008. CONFLICT: Moviebuff and TMDB list India 1 May 2008"
+    }
+  },
+  {
+    "slug": "iron-man-2",
+    "order": 4,
+    "title": "Iron Man 2",
+    "overview": "Tony faces Whiplash and meets Black Widow.",
+    "mediaType": "MOVIE",
+    "phase": 1,
+    "saga": "Infinity Saga",
+    "timelineDate": "2011",
+    "timelineYear": 2011,
+    "releaseYear": 2010,
+    "releaseDate": "2010-05-07",
+    "runtime": 125,
+    "rating": 6.8,
+    "featuredCharacters": [
+      "tony-stark",
+      "natasha-romanoff",
+      "nick-fury",
+      "war-machine"
+    ],
+    "story": [
+      "The world knows Tony Stark is Iron Man, and the US government wants his suit. The device that keeps him alive is also slowly poisoning him, and he hides this from his friends. Ivan Vanko, whose father once worked with Tony's father, builds his own weapon for revenge and gets help from rival arms dealer Justin Hammer."
+    ],
+    "whenItTakesPlace": [
+      "Iron Man 2 is set in 2011. In the Marvel timeline it comes after Iron Man and before The Incredible Hulk. In release order it is number 3."
+    ],
+    "mainCharacters": [
+      "tony-stark",
+      "natasha-romanoff",
+      "nick-fury",
+      "war-machine"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Agent Coulson finds Thor's hammer in a crater in the New Mexico desert."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Iron%20Man%202"
+      }
+    ],
+    "poster": "/media/posters/iron-man-2.avif",
+    "seoDescription": "Iron Man 2 is number 4 of 55 in the Marvel timeline. The world knows Tony Stark is Iron Man, and the US government wants his suit. The device that keeps him...",
+    "pageTitle": "Iron Man 2 (2010): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "1",
+      "Set in": "2011",
+      "Director": "Jon Favreau",
+      "Runtime": "2h 5m",
+      "India release": "May 7, 2010",
+      "US release": "May 7, 2010"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt1228705/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2010-05-07",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2010-05-07",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt1228705/",
+      "note": "BOM: India Fri May 7, 2010; Moviebuff/NowRunning agree"
+    }
+  },
+  {
+    "slug": "the-incredible-hulk",
+    "order": 5,
+    "title": "The Incredible Hulk",
+    "overview": "Bruce Banner searches for a cure while evading the military.",
+    "mediaType": "MOVIE",
+    "phase": 1,
+    "saga": "Infinity Saga",
+    "timelineDate": "2011",
+    "timelineYear": 2011,
+    "releaseYear": 2008,
+    "releaseDate": "2008-06-20",
+    "runtime": 112,
+    "rating": 6.2,
+    "featuredCharacters": [
+      "bruce-banner",
+      "abomination"
+    ],
+    "story": [
+      "Bruce Banner is hiding in Brazil and looking for a cure for the gamma accident that turns him into the Hulk. General Ross tracks him down and wants to use the Hulk as a weapon. Bruce returns to the US and goes on the run with Betty Ross, while a soldier named Emil Blonsky takes a serum to match the Hulk's strength."
+    ],
+    "whenItTakesPlace": [
+      "The Incredible Hulk is set in 2011. In the Marvel timeline it comes after Iron Man 2 and before Thor. In release order it is number 2."
+    ],
+    "mainCharacters": [
+      "bruce-banner",
+      "abomination"
+    ],
+    "creditScenes": [],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=The%20Incredible%20Hulk"
+      }
+    ],
+    "poster": "/media/posters/the-incredible-hulk.avif",
+    "seoDescription": "The Incredible Hulk is number 5 of 55 in the Marvel timeline. Bruce Banner is hiding in Brazil and looking for a cure for the gamma accident that turns him...",
+    "pageTitle": "The Incredible Hulk (2008): Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "1",
+      "Set in": "2011",
+      "Director": "Louis Leterrier",
+      "Runtime": "1h 52m",
+      "India release": "June 20, 2008",
+      "US release": "June 13, 2008"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt0800080/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2008-06-13",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2008-06-20",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt0800080/",
+      "note": "BOM: India Fri Jun 20, 2008 (US Jun 13). CONFLICT: Moviebuff lists 13 Jun 2008"
+    }
+  },
+  {
+    "slug": "thor",
+    "order": 6,
+    "title": "Thor",
+    "overview": "The God of Thunder is banished to Earth.",
+    "mediaType": "MOVIE",
+    "phase": 1,
+    "saga": "Infinity Saga",
+    "timelineDate": "2011",
+    "timelineYear": 2011,
+    "releaseYear": 2011,
+    "releaseDate": "2011-04-29",
+    "runtime": 115,
+    "rating": 6.7,
+    "featuredCharacters": [
+      "thor",
+      "loki",
+      "jane-foster",
+      "odin"
+    ],
+    "story": [
+      "Thor is about to become king of Asgard when his pride restarts an old conflict with the Frost Giants. His father Odin takes away his powers and sends him to Earth. In New Mexico he meets scientist Jane Foster and tries to get his hammer back, while his brother Loki takes the throne at home."
+    ],
+    "whenItTakesPlace": [
+      "Thor is set in 2011. In the Marvel timeline it comes after The Incredible Hulk and before The Avengers. In release order it is number 4."
+    ],
+    "mainCharacters": [
+      "thor",
+      "loki",
+      "jane-foster",
+      "odin"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Fury asks Erik Selvig to study the Tesseract, and an unseen Loki nudges him to agree."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Thor"
+      }
+    ],
+    "poster": "/media/posters/thor.avif",
+    "seoDescription": "Thor is number 6 of 55 in the Marvel timeline. Thor is about to become king of Asgard when his pride restarts an old conflict with the Frost Giants. His...",
+    "pageTitle": "Thor (2011): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "1",
+      "Set in": "2011",
+      "Director": "Kenneth Branagh",
+      "Runtime": "1h 55m",
+      "India release": "April 29, 2011",
+      "US release": "May 6, 2011"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt0800369/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2011-05-06",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2011-04-29",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt0800369/",
+      "note": "BOM: India Fri Apr 29, 2011 (US May 6). CONFLICT: Moviebuff lists 6 May 2011"
+    }
+  },
+  {
+    "slug": "the-avengers",
+    "order": 7,
+    "title": "The Avengers",
+    "overview": "Earth's heroes unite against Loki and the Chitauri.",
+    "mediaType": "MOVIE",
+    "phase": 1,
+    "saga": "Infinity Saga",
+    "timelineDate": "2012",
+    "timelineYear": 2012,
+    "releaseYear": 2012,
+    "releaseDate": "2012-04-27",
+    "runtime": 143,
+    "rating": 7.7,
+    "featuredCharacters": [
+      "tony-stark",
+      "steve-rogers",
+      "thor",
+      "natasha-romanoff",
+      "bruce-banner",
+      "clint-barton",
+      "loki"
+    ],
+    "story": [
+      "Loki comes to Earth, steals the Tesseract and plans to bring in an alien army. Nick Fury calls on Iron Man, Captain America, Thor, the Hulk and Black Widow to stop him, while Hawkeye is under Loki's control. They do not get along, and they have to learn to work as a team before the invasion starts."
+    ],
+    "whenItTakesPlace": [
+      "The Avengers is set in 2012. In the Marvel timeline it comes after Thor and before Iron Man 3. In release order it is number 6."
+    ],
+    "mainCharacters": [
+      "tony-stark",
+      "steve-rogers",
+      "thor",
+      "natasha-romanoff",
+      "bruce-banner",
+      "clint-barton",
+      "loki"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "The Other tells his master, Thanos, that the attack on Earth failed."
+      },
+      {
+        "label": null,
+        "text": "The tired Avengers eat shawarma together in silence."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=The%20Avengers"
+      }
+    ],
+    "poster": "/media/posters/the-avengers.avif",
+    "seoDescription": "The Avengers is number 7 of 55 in the Marvel timeline. Loki comes to Earth, steals the Tesseract and plans to bring in an alien army. Nick Fury calls on...",
+    "pageTitle": "The Avengers (2012): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "1",
+      "Set in": "2012",
+      "Director": "Joss Whedon",
+      "Runtime": "2h 23m",
+      "India release": "April 27, 2012",
+      "US release": "May 4, 2012"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr1911837189/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2012-05-04",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2012-04-27",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr1911837189/",
+      "note": "BOM: India Fri Apr 27, 2012 (US May 4)"
+    }
+  },
+  {
+    "slug": "iron-man-3",
+    "order": 8,
+    "title": "Iron Man 3",
+    "overview": "Tony faces the Mandarin after New York.",
+    "mediaType": "MOVIE",
+    "phase": 2,
+    "saga": "Infinity Saga",
+    "timelineDate": "2012",
+    "timelineYear": 2012,
+    "releaseYear": 2013,
+    "releaseDate": "2013-04-26",
+    "runtime": 130,
+    "rating": 6.9,
+    "featuredCharacters": [
+      "tony-stark",
+      "pepper-potts",
+      "war-machine"
+    ],
+    "story": [
+      "After the battle in New York, Tony Stark has panic attacks and cannot sleep, so he keeps building suits. A terrorist called the Mandarin claims a string of bombings, and Tony dares him to a fight. The Mandarin's men destroy his home, and Tony has to find out what is behind the attacks with a broken suit and little help."
+    ],
+    "whenItTakesPlace": [
+      "Iron Man 3 is set in 2012. In the Marvel timeline it comes after The Avengers and before Thor: The Dark World. In release order it is number 7."
+    ],
+    "mainCharacters": [
+      "tony-stark",
+      "pepper-potts",
+      "war-machine"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Tony has been telling this whole story to Bruce Banner, who slept through most of it."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Iron%20Man%203"
+      }
+    ],
+    "poster": "/media/posters/iron-man-3.avif",
+    "seoDescription": "Iron Man 3 is number 8 of 55 in the Marvel timeline. After the battle in New York, Tony Stark has panic attacks and cannot sleep, so he keeps building...",
+    "pageTitle": "Iron Man 3 (2013): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "2",
+      "Set in": "2012",
+      "Director": "Shane Black",
+      "Runtime": "2h 10m",
+      "India release": "April 26, 2013",
+      "US release": "May 3, 2013"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr3316142597/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2013-05-03",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2013-04-26",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr3316142597/",
+      "note": "BOM: India Fri Apr 26, 2013 (US May 3); Indiantelevision also notes 26 April India opening"
+    }
+  },
+  {
+    "slug": "thor-the-dark-world",
+    "order": 9,
+    "title": "Thor: The Dark World",
+    "overview": "Thor battles Malekith and the Aether.",
+    "mediaType": "MOVIE",
+    "phase": 2,
+    "saga": "Infinity Saga",
+    "timelineDate": "2013",
+    "timelineYear": 2013,
+    "releaseYear": 2013,
+    "releaseDate": "2013-11-08",
+    "runtime": 112,
+    "rating": 6.6,
+    "featuredCharacters": [
+      "thor",
+      "loki",
+      "jane-foster",
+      "malekith"
+    ],
+    "story": [
+      "Jane Foster finds an ancient force called the Aether, and it enters her body. This wakes Malekith, a Dark Elf who wants to use it to cover the universe in darkness. Thor brings Jane to Asgard, but she is not safe there, so he has to ask his jailed brother Loki for help."
+    ],
+    "whenItTakesPlace": [
+      "Thor: The Dark World is set in 2013. In the Marvel timeline it comes after Iron Man 3 and before Captain America: The Winter Soldier. In release order it is number 8."
+    ],
+    "mainCharacters": [
+      "thor",
+      "loki",
+      "jane-foster",
+      "malekith"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Sif and Volstagg leave the Aether with the Collector, who says there are five more stones to get."
+      },
+      {
+        "label": null,
+        "text": "Thor returns to Jane on Earth, while a beast from Jotunheim runs loose in London."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Thor%3A%20The%20Dark%20World"
+      }
+    ],
+    "poster": "/media/posters/thor-the-dark-world.avif",
+    "seoDescription": "Thor: The Dark World is number 9 of 55 in the Marvel timeline. Jane Foster finds an ancient force called the Aether, and it enters her body. This wakes...",
+    "pageTitle": "Thor: The Dark World (2013): Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "2",
+      "Set in": "2013",
+      "Director": "Alan Taylor",
+      "Runtime": "1h 52m",
+      "India release": "November 8, 2013",
+      "US release": "November 8, 2013"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt1981115/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2013-11-08",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2013-11-08",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt1981115/",
+      "note": "BOM: India Fri Nov 8, 2013; Bollywood Hungama 2013 Hollywood report lists 8-Nov-13"
+    }
+  },
+  {
+    "slug": "captain-america-the-winter-soldier",
+    "order": 10,
+    "title": "Captain America: The Winter Soldier",
+    "overview": "HYDRA rises from within S.H.I.E.L.D.",
+    "mediaType": "MOVIE",
+    "phase": 2,
+    "saga": "Infinity Saga",
+    "timelineDate": "2014",
+    "timelineYear": 2014,
+    "releaseYear": 2014,
+    "releaseDate": "2014-04-04",
+    "runtime": 136,
+    "rating": 7.7,
+    "featuredCharacters": [
+      "steve-rogers",
+      "natasha-romanoff",
+      "sam-wilson",
+      "bucky-barnes"
+    ],
+    "story": [
+      "Steve Rogers works for S.H.I.E.L.D. in Washington, D.C., and is not sure he trusts it. Nick Fury is attacked by a deadly assassin called the Winter Soldier and warns Steve that the agency has been compromised. Steve goes on the run with Black Widow and Sam Wilson to find out who is really in charge."
+    ],
+    "whenItTakesPlace": [
+      "Captain America: The Winter Soldier is set in 2014. In the Marvel timeline it comes after Thor: The Dark World and before Guardians of the Galaxy. In release order it is number 9."
+    ],
+    "mainCharacters": [
+      "steve-rogers",
+      "natasha-romanoff",
+      "sam-wilson",
+      "bucky-barnes"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Hydra's Baron Strucker watches over Loki's scepter and the twins Wanda and Pietro Maximoff."
+      },
+      {
+        "label": null,
+        "text": "Bucky visits the Captain America exhibit at the Smithsonian and reads about his own life."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Captain%20America%3A%20The%20Winter%20Soldier"
+      }
+    ],
+    "poster": "/media/posters/captain-america-the-winter-soldier.avif",
+    "seoDescription": "Captain America: The Winter Soldier is number 10 of 55 in the Marvel timeline. Steve Rogers works for S.H.I.E.L.D. in Washington, D.C., and is not sure he...",
+    "pageTitle": "Captain America: The Winter Soldier (2014): Timeline Order",
+    "facts": {
+      "Type": "Film",
+      "Phase": "2",
+      "Set in": "2014",
+      "Directors": "Anthony Russo, Joe Russo",
+      "Runtime": "2h 16m",
+      "India release": "April 4, 2014",
+      "US release": "April 4, 2014"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt1843866/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2014-04-04",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2014-04-04",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt1843866/",
+      "note": "BOM: India Fri Apr 4, 2014"
+    }
+  },
+  {
+    "slug": "guardians-of-the-galaxy",
+    "order": 11,
+    "title": "Guardians of the Galaxy",
+    "overview": "A ragtag team protects the Power Stone.",
+    "mediaType": "MOVIE",
+    "phase": 2,
+    "saga": "Infinity Saga",
+    "timelineDate": "2014",
+    "timelineYear": 2014,
+    "releaseYear": 2014,
+    "releaseDate": "2014-08-08",
+    "runtime": 122,
+    "rating": 7.9,
+    "featuredCharacters": [
+      "peter-quill",
+      "gamora",
+      "drax",
+      "rocket",
+      "groot",
+      "nebula",
+      "ronan"
+    ],
+    "story": [
+      "Peter Quill, who was taken from Earth as a child, steals an orb that many people want. He ends up in prison with Gamora, Rocket, Groot and Drax, and they break out together to sell it. Then they learn what is inside the orb and why Ronan the Accuser must not have it."
+    ],
+    "whenItTakesPlace": [
+      "Guardians of the Galaxy is set in 2014. In the Marvel timeline it comes after Captain America: The Winter Soldier and before Guardians of the Galaxy Vol. 2. In release order it is number 10."
+    ],
+    "mainCharacters": [
+      "peter-quill",
+      "gamora",
+      "drax",
+      "rocket",
+      "groot",
+      "nebula",
+      "ronan"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Baby Groot dances in his pot and freezes when Drax looks at him."
+      },
+      {
+        "label": null,
+        "text": "The Collector sits in his wrecked museum with Cosmo the dog and Howard the Duck."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Guardians%20of%20the%20Galaxy"
+      }
+    ],
+    "poster": "/media/posters/guardians-of-the-galaxy.avif",
+    "seoDescription": "Guardians of the Galaxy is number 11 of 55 in the Marvel timeline. Peter Quill, who was taken from Earth as a child, steals an orb that many people want. He...",
+    "pageTitle": "Guardians of the Galaxy (2014): Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "2",
+      "Set in": "2014",
+      "Director": "James Gunn",
+      "Runtime": "2h 2m",
+      "India release": "August 8, 2014",
+      "US release": "August 1, 2014"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr2312655365/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2014-08-01",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2014-08-08",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr2312655365/",
+      "note": "BOM: India Fri Aug 8, 2014 (US Aug 1); PTI (Business Standard) 'to release in India on August 8'"
+    }
+  },
+  {
+    "slug": "guardians-of-the-galaxy-vol-2",
+    "order": 12,
+    "title": "Guardians of the Galaxy Vol. 2",
+    "overview": "The Guardians meet Star-Lord's father Ego.",
+    "mediaType": "MOVIE",
+    "phase": 3,
+    "saga": "Infinity Saga",
+    "timelineDate": "2014",
+    "timelineYear": 2014,
+    "releaseYear": 2017,
+    "releaseDate": "2017-05-05",
+    "runtime": 136,
+    "rating": 7.6,
+    "featuredCharacters": [
+      "peter-quill",
+      "gamora",
+      "mantis",
+      "ego",
+      "nebula"
+    ],
+    "story": [
+      "The Guardians are on the run after Rocket steals from the Sovereign, a proud golden race. A stranger named Ego saves them and says he is Peter Quill's father. Peter goes with him to his planet to learn about his past, while Yondu and the Ravagers are paid to hunt the team down."
+    ],
+    "whenItTakesPlace": [
+      "Guardians of the Galaxy Vol. 2 is set in 2014. In the Marvel timeline it comes after Guardians of the Galaxy and before Avengers: Age of Ultron. In release order it is number 15."
+    ],
+    "mainCharacters": [
+      "peter-quill",
+      "gamora",
+      "mantis",
+      "ego",
+      "nebula"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Kraglin practices with Yondu's arrow and hits Drax by accident."
+      },
+      {
+        "label": null,
+        "text": "Stakar meets up with his old Ravager teammates."
+      },
+      {
+        "label": null,
+        "text": "Ayesha shows the being she has made to destroy the Guardians and names him Adam."
+      },
+      {
+        "label": null,
+        "text": "Quill tells off a moody teenage Groot for his messy room."
+      },
+      {
+        "label": null,
+        "text": "Stan Lee tells stories to the Watchers, who walk away from him."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Guardians%20of%20the%20Galaxy%20Vol.%202"
+      }
+    ],
+    "poster": "/media/posters/guardians-of-the-galaxy-vol-2.avif",
+    "seoDescription": "Guardians of the Galaxy Vol. 2 is number 12 of 55 in the Marvel timeline. The Guardians are on the run after Rocket steals from the Sovereign, a proud...",
+    "pageTitle": "Guardians of the Galaxy Vol. 2 (2017): Timeline and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "3",
+      "Set in": "2014",
+      "Director": "James Gunn",
+      "Runtime": "2h 16m",
+      "India release": "May 5, 2017",
+      "US release": "May 5, 2017"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr388583941/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2017-05-05",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2017-05-05",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr388583941/",
+      "note": "BOM: India Fri May 5, 2017"
+    }
+  },
+  {
+    "slug": "avengers-age-of-ultron",
+    "order": 13,
+    "title": "Avengers: Age of Ultron",
+    "overview": "Ultron threatens global extinction.",
+    "mediaType": "MOVIE",
+    "phase": 2,
+    "saga": "Infinity Saga",
+    "timelineDate": "2015",
+    "timelineYear": 2015,
+    "releaseYear": 2015,
+    "releaseDate": "2015-04-24",
+    "runtime": 141,
+    "rating": 7.3,
+    "featuredCharacters": [
+      "tony-stark",
+      "steve-rogers",
+      "wanda-maximoff",
+      "vision",
+      "ultron"
+    ],
+    "story": [
+      "Tony Stark and Bruce Banner use Loki's scepter to finish Ultron, an AI meant to protect the world. Ultron decides that people are the problem and turns against the Avengers. He builds an army of robots and gets help from Wanda and Pietro Maximoff, twins who blame Tony for the death of their parents."
+    ],
+    "whenItTakesPlace": [
+      "Avengers: Age of Ultron is set in 2015. In the Marvel timeline it comes after Guardians of the Galaxy Vol. 2 and before Ant-Man. In release order it is number 11."
+    ],
+    "mainCharacters": [
+      "tony-stark",
+      "steve-rogers",
+      "wanda-maximoff",
+      "vision",
+      "ultron"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Thanos puts on a golden gauntlet and says he will get the Infinity Stones himself."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Avengers%3A%20Age%20of%20Ultron"
+      }
+    ],
+    "poster": "/media/posters/avengers-age-of-ultron.avif",
+    "seoDescription": "Avengers: Age of Ultron is number 13 of 55 in the Marvel timeline. Tony Stark and Bruce Banner use Loki's scepter to finish Ultron, an AI meant to protect...",
+    "pageTitle": "Avengers: Age of Ultron (2015): Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "2",
+      "Set in": "2015",
+      "Director": "Joss Whedon",
+      "Runtime": "2h 21m",
+      "India release": "April 24, 2015",
+      "US release": "May 1, 2015"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr1743933957/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2015-05-01",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2015-04-24",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr1743933957/",
+      "note": "BOM: India Fri Apr 24, 2015 (US May 1)"
+    }
+  },
+  {
+    "slug": "ant-man",
+    "order": 14,
+    "title": "Ant-Man",
+    "overview": "Scott Lang becomes Ant-Man.",
+    "mediaType": "MOVIE",
+    "phase": 2,
+    "saga": "Infinity Saga",
+    "timelineDate": "2015",
+    "timelineYear": 2015,
+    "releaseYear": 2015,
+    "releaseDate": "2015-07-24",
+    "runtime": 117,
+    "rating": 7.1,
+    "featuredCharacters": [
+      "scott-lang",
+      "hope-van-dyne",
+      "hank-pym"
+    ],
+    "story": [
+      "Scott Lang is a thief just out of prison who wants to be there for his daughter. He breaks into a safe and finds a suit that can shrink him to the size of an insect. Its inventor, Hank Pym, asks him to become Ant-Man and steal a similar suit before Darren Cross can sell it as a weapon."
+    ],
+    "whenItTakesPlace": [
+      "Ant-Man is set in 2015. In the Marvel timeline it comes after Avengers: Age of Ultron and before Captain America: Civil War. In release order it is number 12."
+    ],
+    "mainCharacters": [
+      "scott-lang",
+      "hope-van-dyne",
+      "hank-pym"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Hank shows Hope a new Wasp suit that he was making with her mother."
+      },
+      {
+        "label": null,
+        "text": "Steve and Sam are holding Bucky, and Sam says he knows a guy who can help."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Ant-Man"
+      }
+    ],
+    "poster": "/media/posters/ant-man.avif",
+    "seoDescription": "Ant-Man is number 14 of 55 in the Marvel timeline. Scott Lang is a thief just out of prison who wants to be there for his daughter. He breaks into a safe...",
+    "pageTitle": "Ant-Man (2015): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "2",
+      "Set in": "2015",
+      "Director": "Peyton Reed",
+      "Runtime": "1h 57m",
+      "India release": "July 24, 2015",
+      "US release": "July 17, 2015"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt0478970/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2015-07-17",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2015-07-24",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt0478970/",
+      "note": "BOM: India Fri Jul 24, 2015 (US Jul 17)"
+    }
+  },
+  {
+    "slug": "captain-america-civil-war",
+    "order": 15,
+    "title": "Captain America: Civil War",
+    "overview": "The Avengers split over the Sokovia Accords.",
+    "mediaType": "MOVIE",
+    "phase": 3,
+    "saga": "Infinity Saga",
+    "timelineDate": "2016",
+    "timelineYear": 2016,
+    "releaseYear": 2016,
+    "releaseDate": "2016-05-06",
+    "runtime": 147,
+    "rating": 7.4,
+    "featuredCharacters": [
+      "steve-rogers",
+      "tony-stark",
+      "bucky-barnes",
+      "tchalla",
+      "peter-parker"
+    ],
+    "story": [
+      "After an Avengers mission goes wrong, the United Nations wants to control the team through the Sokovia Accords. Tony Stark agrees with the plan and Steve Rogers does not. When Bucky Barnes is blamed for a deadly bombing, Steve protects him, and the Avengers split into two sides."
+    ],
+    "whenItTakesPlace": [
+      "Captain America: Civil War is set in 2016. In the Marvel timeline it comes after Ant-Man and before Black Widow. In release order it is number 13."
+    ],
+    "mainCharacters": [
+      "steve-rogers",
+      "tony-stark",
+      "bucky-barnes",
+      "tchalla",
+      "peter-parker"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Bucky chooses to be frozen again in Wakanda until his brainwashing can be cured."
+      },
+      {
+        "label": null,
+        "text": "Peter Parker tries his new web shooters, which project a Spider-Man signal."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Captain%20America%3A%20Civil%20War"
+      }
+    ],
+    "poster": "/media/posters/captain-america-civil-war.avif",
+    "seoDescription": "Captain America: Civil War is number 15 of 55 in the Marvel timeline. After an Avengers mission goes wrong, the United Nations wants to control the team...",
+    "pageTitle": "Captain America: Civil War (2016): Timeline and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "3",
+      "Set in": "2016",
+      "Directors": "Anthony Russo, Joe Russo",
+      "Runtime": "2h 27m",
+      "India release": "May 6, 2016",
+      "US release": "May 6, 2016"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr2136297989/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2016-05-06",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2016-05-06",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr2136297989/",
+      "note": "BOM: India Fri May 6, 2016; Moviebuff/NowRunning/Zee Business agree"
+    }
+  },
+  {
+    "slug": "black-widow",
+    "order": 16,
+    "title": "Black Widow",
+    "overview": "Natasha confronts her Red Room past.",
+    "mediaType": "MOVIE",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2016",
+    "timelineYear": 2016,
+    "releaseYear": 2021,
+    "releaseDate": "2021-09-03",
+    "runtime": 134,
+    "rating": 6.7,
+    "featuredCharacters": [
+      "natasha-romanoff",
+      "yelena-belova",
+      "red-guardian"
+    ],
+    "story": [
+      "After the events of Civil War, Natasha Romanoff is hiding from the US government. Her past comes back when Yelena Belova, who was once raised as her sister, sends her a cure for the mind control used on the Black Widows. They bring their fake family back together to find and shut down the Red Room, the place that trained them."
+    ],
+    "whenItTakesPlace": [
+      "Black Widow is set in 2016. In the Marvel timeline it comes after Captain America: Civil War and before Black Panther. In release order it is number 27."
+    ],
+    "mainCharacters": [
+      "natasha-romanoff",
+      "yelena-belova",
+      "red-guardian"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Yelena visits Natasha's grave, where Valentina gives her a new target: Clint Barton."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Black%20Widow"
+      }
+    ],
+    "poster": "/media/posters/black-widow.avif",
+    "seoDescription": "Black Widow is number 16 of 55 in the Marvel timeline. After the events of Civil War, Natasha Romanoff is hiding from the US government. Her past comes back...",
+    "pageTitle": "Black Widow (2021): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "4",
+      "Set in": "2016",
+      "Director": "Cate Shortland",
+      "Runtime": "2h 14m",
+      "India release": "September 3, 2021 (Disney+ Hotstar)",
+      "US release": "July 9, 2021"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.theweek.in/news/entertainment/2021/08/21/black-widow-release-india-disney-plus-hotstar.html",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2021-07-09",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2021-09-03",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://www.theweek.in/news/entertainment/2021/08/21/black-widow-release-india-disney-plus-hotstar.html",
+      "note": "Skipped Indian theatres (Bollywood Hungama); streamed on Disney+ Hotstar from Sept 3, 2021 (The Week, TechRadar, Zee Biz). BOM has no India row"
+    }
+  },
+  {
+    "slug": "black-panther",
+    "order": 17,
+    "title": "Black Panther",
+    "overview": "T'Challa defends Wakanda from Killmonger.",
+    "mediaType": "MOVIE",
+    "phase": 3,
+    "saga": "Infinity Saga",
+    "timelineDate": "2016",
+    "timelineYear": 2016,
+    "releaseYear": 2018,
+    "releaseDate": "2018-02-16",
+    "runtime": 134,
+    "rating": 7.3,
+    "featuredCharacters": [
+      "tchalla",
+      "shuri",
+      "okoye",
+      "killmonger"
+    ],
+    "story": [
+      "After his father's death, T'Challa goes home to Wakanda, a hidden and very advanced African nation, to become king. He sets out to catch Ulysses Klaue, who has stolen from Wakanda. Then Erik Killmonger arrives with his own claim to the throne and a plan to send Wakanda's weapons around the world."
+    ],
+    "whenItTakesPlace": [
+      "Black Panther is set in 2016. In the Marvel timeline it comes after Black Widow and before Spider-Man: Homecoming. In release order it is number 18."
+    ],
+    "mainCharacters": [
+      "tchalla",
+      "shuri",
+      "okoye",
+      "killmonger"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "T'Challa tells the United Nations that Wakanda will share what it has with the world."
+      },
+      {
+        "label": null,
+        "text": "Bucky wakes up in a Wakandan village, where Shuri has been helping him recover."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Black%20Panther"
+      }
+    ],
+    "poster": "/media/posters/black-panther.avif",
+    "seoDescription": "Black Panther is number 17 of 55 in the Marvel timeline. After his father's death, T'Challa goes home to Wakanda, a hidden and very advanced African nation...",
+    "pageTitle": "Black Panther (2018): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "3",
+      "Set in": "2016",
+      "Director": "Ryan Coogler",
+      "Runtime": "2h 14m",
+      "India release": "February 16, 2018",
+      "US release": "February 16, 2018"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr3458290181/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2018-02-16",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2018-02-16",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr3458290181/",
+      "note": "BOM: India Fri Feb 16, 2018"
+    }
+  },
+  {
+    "slug": "spider-man-homecoming",
+    "order": 18,
+    "title": "Spider-Man: Homecoming",
+    "overview": "Peter Parker balances high school and hero life.",
+    "mediaType": "MOVIE",
+    "phase": 3,
+    "saga": "Infinity Saga",
+    "timelineDate": "2016",
+    "timelineYear": 2016,
+    "releaseYear": 2017,
+    "releaseDate": "2017-07-07",
+    "runtime": 133,
+    "rating": 7.4,
+    "featuredCharacters": [
+      "peter-parker",
+      "tony-stark",
+      "vulture"
+    ],
+    "story": [
+      "Peter Parker is back at school after fighting beside Tony Stark and wants to be a full-time Avenger. While stopping small crimes, he finds a crew selling weapons made from alien technology. Their leader is Adrian Toomes, who flies in a winged suit, and Peter goes after him even though Tony tells him to stay out of it."
+    ],
+    "whenItTakesPlace": [
+      "Spider-Man: Homecoming is set in 2016. In the Marvel timeline it comes after Black Panther and before Doctor Strange. In release order it is number 16."
+    ],
+    "mainCharacters": [
+      "peter-parker",
+      "tony-stark",
+      "vulture"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "In prison, Mac Gargan asks Toomes who Spider-Man is, and Toomes says he does not know."
+      },
+      {
+        "label": null,
+        "text": "Captain America gives a school video talk about patience."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Spider-Man%3A%20Homecoming"
+      }
+    ],
+    "poster": "/media/posters/spider-man-homecoming.avif",
+    "seoDescription": "Spider-Man: Homecoming is number 18 of 55 in the Marvel timeline. Peter Parker is back at school after fighting beside Tony Stark and wants to be a...",
+    "pageTitle": "Spider-Man: Homecoming (2017): Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "3",
+      "Set in": "2016",
+      "Director": "Jon Watts",
+      "Runtime": "2h 13m",
+      "India release": "July 7, 2017",
+      "US release": "July 7, 2017"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr65032709/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2017-07-07",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2017-07-07",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr65032709/",
+      "note": "BOM: India Fri Jul 7, 2017"
+    }
+  },
+  {
+    "slug": "doctor-strange",
+    "order": 19,
+    "title": "Doctor Strange",
+    "overview": "A surgeon who lost the use of his hands learns magic at Kamar-Taj.",
+    "mediaType": "MOVIE",
+    "phase": 3,
+    "saga": "Infinity Saga",
+    "timelineDate": "2016-2017",
+    "timelineYear": 2017,
+    "releaseYear": 2016,
+    "releaseDate": "2016-11-04",
+    "runtime": 115,
+    "rating": 7.5,
+    "featuredCharacters": [
+      "stephen-strange",
+      "wong",
+      "mordo"
+    ],
+    "story": [
+      "Stephen Strange is a brilliant and proud surgeon who loses the full use of his hands in a car crash. He travels to Kamar-Taj in Nepal to find a cure, and the Ancient One teaches him magic instead. He is soon pulled into a fight with Kaecilius, a former student who wants to open Earth to the Dark Dimension."
+    ],
+    "whenItTakesPlace": [
+      "Doctor Strange is set in 2016-2017. In the Marvel timeline it comes after Spider-Man: Homecoming and before Thor: Ragnarok. In release order it is number 14."
+    ],
+    "mainCharacters": [
+      "stephen-strange",
+      "wong",
+      "mordo"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Strange agrees to help Thor find Odin so that Thor and Loki will leave Earth."
+      },
+      {
+        "label": null,
+        "text": "Mordo takes Jonathan Pangborn's magic and says there are too many sorcerers."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Doctor%20Strange"
+      }
+    ],
+    "poster": "/media/posters/doctor-strange.avif",
+    "seoDescription": "Doctor Strange is number 19 of 55 in the Marvel timeline. Stephen Strange is a brilliant and proud surgeon who loses the full use of his hands in a car...",
+    "pageTitle": "Doctor Strange (2016): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "3",
+      "Set in": "2016-2017",
+      "Director": "Scott Derrickson",
+      "Runtime": "1h 55m",
+      "India release": "November 4, 2016",
+      "US release": "November 4, 2016"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.business-standard.com/article/news-ians/doctor-strange-to-release-in-india-on-same-day-as-us-116100900294_1.html",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2016-11-04",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2016-11-04",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.business-standard.com/article/news-ians/doctor-strange-to-release-in-india-on-same-day-as-us-116100900294_1.html",
+      "note": "IANS: 'Doctor Strange to release in India on same day as US' (Nov 4); BOM India Fri Nov 4, 2016"
+    }
+  },
+  {
+    "slug": "thor-ragnarok",
+    "order": 20,
+    "title": "Thor: Ragnarok",
+    "overview": "Thor escapes Sakaar to stop Hela.",
+    "mediaType": "MOVIE",
+    "phase": 3,
+    "saga": "Infinity Saga",
+    "timelineDate": "2017",
+    "timelineYear": 2017,
+    "releaseYear": 2017,
+    "releaseDate": "2017-11-03",
+    "runtime": 130,
+    "rating": 7.6,
+    "featuredCharacters": [
+      "thor",
+      "loki",
+      "bruce-banner",
+      "valkyrie",
+      "hela"
+    ],
+    "story": [
+      "Thor and Loki learn they have an older sister, Hela, the goddess of death. She breaks Thor's hammer and takes over Asgard, and Thor is thrown across space to the planet Sakaar. There he is forced to fight the Hulk in an arena, and he needs to build a team to get home and save his people."
+    ],
+    "whenItTakesPlace": [
+      "Thor: Ragnarok is set in 2017. In the Marvel timeline it comes after Doctor Strange and before Ant-Man and the Wasp. In release order it is number 17."
+    ],
+    "mainCharacters": [
+      "thor",
+      "loki",
+      "bruce-banner",
+      "valkyrie",
+      "hela"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "A huge ship, which belongs to Thanos, blocks the path of Thor's ship."
+      },
+      {
+        "label": null,
+        "text": "On Sakaar, the Grandmaster comes face to face with the people who rose up against him."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Thor%3A%20Ragnarok"
+      }
+    ],
+    "poster": "/media/posters/thor-ragnarok.avif",
+    "seoDescription": "Thor: Ragnarok is number 20 of 55 in the Marvel timeline. Thor and Loki learn they have an older sister, Hela, the goddess of death. She breaks Thor's...",
+    "pageTitle": "Thor: Ragnarok (2017): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "3",
+      "Set in": "2017",
+      "Director": "Taika Waititi",
+      "Runtime": "2h 10m",
+      "India release": "November 3, 2017",
+      "US release": "November 3, 2017"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr197939717/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2017-11-03",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2017-11-03",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr197939717/",
+      "note": "BOM: India Fri Nov 3, 2017"
+    }
+  },
+  {
+    "slug": "ant-man-and-the-wasp",
+    "order": 21,
+    "title": "Ant-Man and the Wasp",
+    "overview": "Scott and Hope search the Quantum Realm.",
+    "mediaType": "MOVIE",
+    "phase": 3,
+    "saga": "Infinity Saga",
+    "timelineDate": "2018",
+    "timelineYear": 2018,
+    "releaseYear": 2018,
+    "releaseDate": "2018-07-13",
+    "runtime": 118,
+    "rating": 7,
+    "featuredCharacters": [
+      "scott-lang",
+      "hope-van-dyne",
+      "ghost"
+    ],
+    "story": [
+      "Scott Lang has only days left of house arrest after helping Captain America in Civil War. Hank Pym and Hope van Dyne need him, because he may have a link to Hope's mother, Janet, who was lost in the Quantum Realm years ago. They also have to keep Hank's lab away from a black market dealer and from Ghost, a woman who can walk through walls."
+    ],
+    "whenItTakesPlace": [
+      "Ant-Man and the Wasp is set in 2018. In the Marvel timeline it comes after Thor: Ragnarok and before Avengers: Infinity War. In release order it is number 20."
+    ],
+    "mainCharacters": [
+      "scott-lang",
+      "hope-van-dyne",
+      "ghost"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Scott is stuck in the Quantum Realm when Hank, Hope and Janet turn to dust."
+      },
+      {
+        "label": null,
+        "text": "A giant ant plays the drums in Scott's house while an emergency alert runs on TV."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Ant-Man%20and%20the%20Wasp"
+      }
+    ],
+    "poster": "/media/posters/ant-man-and-the-wasp.avif",
+    "seoDescription": "Ant-Man and the Wasp is number 21 of 55 in the Marvel timeline. Scott Lang has only days left of house arrest after helping Captain America in Civil War...",
+    "pageTitle": "Ant-Man and the Wasp (2018): Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "3",
+      "Set in": "2018",
+      "Director": "Peyton Reed",
+      "Runtime": "1h 58m",
+      "India release": "July 13, 2018",
+      "US release": "July 6, 2018"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt5095030/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2018-07-06",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2018-07-13",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt5095030/",
+      "note": "BOM: India Fri Jul 13, 2018 (US Jul 6)"
+    }
+  },
+  {
+    "slug": "avengers-infinity-war",
+    "order": 22,
+    "title": "Avengers: Infinity War",
+    "overview": "Thanos collects the Infinity Stones.",
+    "mediaType": "MOVIE",
+    "phase": 3,
+    "saga": "Infinity Saga",
+    "timelineDate": "2018",
+    "timelineYear": 2018,
+    "releaseYear": 2018,
+    "releaseDate": "2018-04-27",
+    "runtime": 149,
+    "rating": 8.2,
+    "featuredCharacters": [
+      "thanos",
+      "tony-stark",
+      "steve-rogers",
+      "thor",
+      "peter-parker"
+    ],
+    "story": [
+      "Thanos wants all six Infinity Stones so he can wipe out half of all life in the universe. Two of the stones are on Earth, with Doctor Strange and Vision. The Avengers, the Guardians of the Galaxy, Spider-Man and the people of Wakanda fight on several worlds to keep them from him."
+    ],
+    "whenItTakesPlace": [
+      "Avengers: Infinity War is set in 2018. In the Marvel timeline it comes after Ant-Man and the Wasp and before Avengers: Endgame. In release order it is number 19."
+    ],
+    "mainCharacters": [
+      "thanos",
+      "tony-stark",
+      "steve-rogers",
+      "thor",
+      "peter-parker"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Maria Hill and Nick Fury turn to dust, but Fury first sends a call to Captain Marvel on a pager."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Avengers%3A%20Infinity%20War"
+      }
+    ],
+    "poster": "/media/posters/avengers-infinity-war.avif",
+    "seoDescription": "Avengers: Infinity War is number 22 of 55 in the Marvel timeline. Thanos wants all six Infinity Stones so he can wipe out half of all life in the universe...",
+    "pageTitle": "Avengers: Infinity War (2018): Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "3",
+      "Set in": "2018",
+      "Directors": "Anthony Russo, Joe Russo",
+      "Runtime": "2h 29m",
+      "India release": "April 27, 2018",
+      "US release": "April 27, 2018"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr3915469317/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2018-04-27",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2018-04-27",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr3915469317/",
+      "note": "BOM: India Fri Apr 27, 2018"
+    }
+  },
+  {
+    "slug": "avengers-endgame",
+    "order": 23,
+    "title": "Avengers: Endgame",
+    "overview": "The Avengers undo the Snap.",
+    "mediaType": "MOVIE",
+    "phase": 3,
+    "saga": "Infinity Saga",
+    "timelineDate": "2023",
+    "timelineYear": 2023,
+    "releaseYear": 2019,
+    "releaseDate": "2019-04-26",
+    "runtime": 181,
+    "rating": 8.3,
+    "featuredCharacters": [
+      "tony-stark",
+      "steve-rogers",
+      "thor",
+      "natasha-romanoff",
+      "thanos"
+    ],
+    "story": [
+      "Half of all life is gone, and the Avengers who are left are trying to live with it. Five years later, Scott Lang gets out of the Quantum Realm with an idea that could let them travel through time. The team comes back together to collect the Infinity Stones from the past and bring everyone back."
+    ],
+    "whenItTakesPlace": [
+      "Avengers: Endgame is set in 2023. In the Marvel timeline it comes after Avengers: Infinity War and before WandaVision. In release order it is number 22."
+    ],
+    "mainCharacters": [
+      "tony-stark",
+      "steve-rogers",
+      "thor",
+      "natasha-romanoff",
+      "thanos"
+    ],
+    "creditScenes": [
+      {
+        "label": "Only in Encore, the 2026 cut",
+        "text": "Bruce Banner is alone in an underground military base when Doctor Doom comes to collect him."
+      },
+      {
+        "label": "Only in Encore, on Disney+ and in some cinemas",
+        "text": "the Time Variance Authority sees universes crashing into each other."
+      },
+      {
+        "label": "Only in Encore",
+        "text": "the hammering sound at the end of the 2019 credits is shown to be Doom making his mask."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Avengers%3A%20Endgame"
+      }
+    ],
+    "poster": "/media/posters/avengers-endgame.avif",
+    "seoDescription": "Avengers: Endgame is number 23 of 55 in the Marvel timeline. Half of all life is gone, and the Avengers who are left are trying to live with it. Five years...",
+    "pageTitle": "Avengers: Endgame (2019): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "3",
+      "Set in": "2023",
+      "Directors": "Anthony Russo, Joe Russo",
+      "Runtime": "3h 1m",
+      "India release": "April 26, 2019",
+      "US release": "April 26, 2019"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr3511898629/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2019-04-26",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2019-04-26",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr3511898629/",
+      "note": "BOM: India Fri Apr 26, 2019"
+    }
+  },
+  {
+    "slug": "wandavision",
+    "order": 24,
+    "title": "WandaVision",
+    "overview": "Wanda creates a sitcom reality in Westview.",
+    "mediaType": "SERIES",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2023",
+    "timelineYear": 2023,
+    "releaseYear": 2021,
+    "releaseDate": "2021-01-15",
+    "runtime": 360,
+    "rating": 7.9,
+    "featuredCharacters": [
+      "wanda-maximoff",
+      "vision",
+      "monica-rambeau",
+      "agatha-harkness"
+    ],
+    "story": [
+      "Wanda Maximoff and Vision are living a happy suburban life in the town of Westview. Their days look like episodes of old TV sitcoms, and the style jumps forward a decade at a time. As odd things keep happening, Vision starts to ask what is wrong with the town. Outside, the agency S.W.O.R.D. tries to find out who is in control."
+    ],
+    "whenItTakesPlace": [
+      "WandaVision is set in 2023. In the Marvel timeline it comes after Avengers: Endgame and before The Falcon and the Winter Soldier. In release order it is number 24."
+    ],
+    "mainCharacters": [
+      "wanda-maximoff",
+      "vision",
+      "monica-rambeau",
+      "agatha-harkness"
+    ],
+    "creditScenes": [
+      {
+        "label": "Episode 7",
+        "text": "Monica Rambeau finds Agatha's basement and is caught by the fake Pietro."
+      },
+      {
+        "label": "Episode 8",
+        "text": "Director Hayward switches on a rebuilt, all-white Vision."
+      },
+      {
+        "label": "Episode 9, mid-credits",
+        "text": "A Skrull tells Monica that a friend of her mother wants to meet her in space."
+      },
+      {
+        "label": "Episode 9, post-credits",
+        "text": "Wanda studies the Darkhold in a remote cabin and hears her sons call for help."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=WandaVision"
+      }
+    ],
+    "poster": "/media/posters/wandavision.avif",
+    "seoDescription": "WandaVision is number 24 of 55 in the Marvel timeline. Wanda Maximoff and Vision are living a happy suburban life in the town of Westview. Their days look...",
+    "pageTitle": "WandaVision (2021): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Series",
+      "Phase": "4",
+      "Set in": "2023",
+      "US premiere": "January 15, 2021",
+      "Creator or head writer": "Jac Schaeffer",
+      "Episodes": "9",
+      "Runtime, all episodes": "5h 48m",
+      "India release": "January 15, 2021 (Disney+ Hotstar)",
+      "US release": "January 15, 2021"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://republicworld.com/entertainment/what-time-does-wandavision-release-check-out-miniseries-episode-schedule",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2021-01-15",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2021-01-15",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://republicworld.com/entertainment/what-time-does-wandavision-release-check-out-miniseries-episode-schedule",
+      "note": "Republic World: Eps 1-2 Friday 15 Jan, 1:30 PM IST on Disney+ Hotstar"
+    }
+  },
+  {
+    "slug": "falcon-winter-soldier",
+    "order": 25,
+    "title": "The Falcon and the Winter Soldier",
+    "overview": "Sam Wilson grapples with becoming Captain America.",
+    "mediaType": "SERIES",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2024",
+    "timelineYear": 2024,
+    "releaseYear": 2021,
+    "releaseDate": "2021-03-19",
+    "runtime": 360,
+    "rating": 7.2,
+    "featuredCharacters": [
+      "sam-wilson",
+      "bucky-barnes",
+      "zemo",
+      "sharon-carter"
+    ],
+    "story": [
+      "Sam Wilson gives up Captain America's shield, and the government hands it to a soldier named John Walker. Sam and Bucky Barnes team up to stop the Flag Smashers, a group of super soldiers who want a world without borders. Along the way Sam has to decide what the shield means to him as a Black man in America."
+    ],
+    "whenItTakesPlace": [
+      "The Falcon and the Winter Soldier is set in 2024. In the Marvel timeline it comes after WandaVision and before Shang-Chi and the Legend of the Ten Rings. In release order it is number 25."
+    ],
+    "mainCharacters": [
+      "sam-wilson",
+      "bucky-barnes",
+      "zemo",
+      "sharon-carter"
+    ],
+    "creditScenes": [
+      {
+        "label": "Episode 5",
+        "text": "John Walker builds his own copy of the shield, using his medals."
+      },
+      {
+        "label": "Episode 6",
+        "text": "Sharon Carter is pardoned, gets her old job back and plans to sell government secrets."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=The%20Falcon%20and%20the%20Winter%20Soldier"
+      }
+    ],
+    "poster": "/media/posters/falcon-winter-soldier.avif",
+    "seoDescription": "The Falcon and the Winter Soldier is number 25 of 55 in the Marvel timeline. Sam Wilson gives up Captain America's shield, and the government hands it to a...",
+    "pageTitle": "The Falcon and the Winter Soldier (2021): Timeline Order",
+    "facts": {
+      "Type": "Series",
+      "Phase": "4",
+      "Set in": "2024",
+      "US premiere": "March 19, 2021",
+      "Creator or head writer": "Malcolm Spellman",
+      "Episodes": "6",
+      "Runtime, all episodes": "5h 16m",
+      "India release": "March 19, 2021 (Disney+ Hotstar)",
+      "US release": "March 19, 2021"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.republicworld.com/entertainment/what-time-does-the-falcon-and-the-winter-soldier-release-on-disney-plus",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2021-03-19",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2021-03-19",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://www.republicworld.com/entertainment/what-time-does-the-falcon-and-the-winter-soldier-release-on-disney-plus",
+      "note": "Republic World: March 19, ~1:30 PM IST (12 AM PT) on Disney+ Hotstar"
+    }
+  },
+  {
+    "slug": "shang-chi",
+    "order": 26,
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "overview": "Shang-Chi confronts his father Wenwu.",
+    "mediaType": "MOVIE",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2024",
+    "timelineYear": 2024,
+    "releaseYear": 2021,
+    "releaseDate": "2021-09-03",
+    "runtime": 132,
+    "rating": 7.4,
+    "featuredCharacters": [
+      "shang-chi",
+      "wenwu",
+      "katy"
+    ],
+    "story": [
+      "Shang-Chi parks cars in San Francisco and hides his past from his best friend Katy. When fighters attack him on a bus, he has to face the family he ran away from. His father Wenwu leads the Ten Rings, an army named after the ten powerful rings he wears. Wenwu now wants his son and daughter to help him reach their late mother's hidden village."
+    ],
+    "whenItTakesPlace": [
+      "Shang-Chi and the Legend of the Ten Rings is set in 2024. In the Marvel timeline it comes after The Falcon and the Winter Soldier and before Spider-Man: Far From Home. In release order it is number 29."
+    ],
+    "mainCharacters": [
+      "shang-chi",
+      "wenwu",
+      "katy"
+    ],
+    "creditScenes": [
+      {
+        "label": "Mid-credits",
+        "text": "Wong, Bruce Banner and Carol Danvers study the rings and find they are sending out a signal."
+      },
+      {
+        "label": "Post-credits",
+        "text": "Shang-Chi's sister Xialing takes over the Ten Rings."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Shang-Chi%20and%20the%20Legend%20of%20the%20Ten%20Rings"
+      }
+    ],
+    "poster": "/media/posters/shang-chi.avif",
+    "seoDescription": "Shang-Chi and the Legend of the Ten Rings is number 26 of 55 in the Marvel timeline. Shang-Chi parks cars in San Francisco and hides his past from his best...",
+    "pageTitle": "Shang-Chi and the Legend of the Ten Rings (2021): Timeline Order",
+    "facts": {
+      "Type": "Film",
+      "Phase": "4",
+      "Set in": "2024",
+      "Director": "Destin Daniel Cretton",
+      "Runtime": "2h 12m",
+      "India release": "September 3, 2021",
+      "US release": "September 3, 2021"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt9376612/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2021-09-03",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2021-09-03",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt9376612/",
+      "note": "BOM: India Fri Sep 3, 2021; Zee Biz: Shang-Chi hits theatres Sept 3"
+    }
+  },
+  {
+    "slug": "spider-man-far-from-home",
+    "order": 27,
+    "title": "Spider-Man: Far From Home",
+    "overview": "Peter faces Mysterio on a European trip.",
+    "mediaType": "MOVIE",
+    "phase": 3,
+    "saga": "Infinity Saga",
+    "timelineDate": "2024",
+    "timelineYear": 2024,
+    "releaseYear": 2019,
+    "releaseDate": "2019-07-04",
+    "runtime": 129,
+    "rating": 7.4,
+    "featuredCharacters": [
+      "peter-parker",
+      "mysterio",
+      "nick-fury"
+    ],
+    "story": [
+      "Peter Parker misses Tony Stark and wants a normal school trip to Europe, where he hopes to tell MJ how he feels. Nick Fury finds him there and asks for help against giant creatures called the Elementals. Peter teams up with Quentin Beck, known as Mysterio, who says he comes from another Earth."
+    ],
+    "whenItTakesPlace": [
+      "Spider-Man: Far From Home is set in 2024. In the Marvel timeline it comes after Shang-Chi and the Legend of the Ten Rings and before Loki: Season 1. In release order it is number 23."
+    ],
+    "mainCharacters": [
+      "peter-parker",
+      "mysterio",
+      "nick-fury"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "A news video from J. Jonah Jameson blames Spider-Man for Mysterio's death and tells the world he is Peter Parker."
+      },
+      {
+        "label": null,
+        "text": "Fury and Maria Hill turn out to be the Skrulls Talos and Soren, while the real Fury is away in space."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Spider-Man%3A%20Far%20From%20Home"
+      }
+    ],
+    "poster": "/media/posters/spider-man-far-from-home.avif",
+    "seoDescription": "Spider-Man: Far From Home is number 27 of 55 in the Marvel timeline. Peter Parker misses Tony Stark and wants a normal school trip to Europe, where he hopes...",
+    "pageTitle": "Spider-Man: Far From Home (2019): Timeline and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "3",
+      "Set in": "2024",
+      "Director": "Jon Watts",
+      "Runtime": "2h 9m",
+      "India release": "July 4, 2019",
+      "US release": "July 2, 2019"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr1825526277/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2019-07-02",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2019-07-04",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr1825526277/",
+      "note": "BOM: India Thu Jul 4, 2019 (US Tue Jul 2)"
+    }
+  },
+  {
+    "slug": "loki-s1",
+    "order": 28,
+    "title": "Loki: Season 1",
+    "overview": "A Loki variant is caught by the TVA and helps it hunt another Loki.",
+    "mediaType": "SERIES",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "Outside time",
+    "timelineYear": 2024,
+    "releaseYear": 2021,
+    "releaseDate": "2021-06-09",
+    "runtime": 360,
+    "rating": 8.2,
+    "featuredCharacters": [
+      "loki",
+      "sylvie",
+      "mobius",
+      "he-who-remains"
+    ],
+    "story": [
+      "The Loki who escaped with the Tesseract in 2012 is arrested by the Time Variance Authority, a group that guards the flow of time. An agent named Mobius offers him a deal: help catch a dangerous version of himself. The hunt leads him to Sylvie, and together they look for whoever really runs the TVA."
+    ],
+    "whenItTakesPlace": [
+      "Loki: Season 1 is set outside time. In the Marvel timeline it comes after Spider-Man: Far From Home and before What If...?: Season 1. In release order it is number 26."
+    ],
+    "mainCharacters": [
+      "loki",
+      "sylvie",
+      "mobius",
+      "he-who-remains"
+    ],
+    "creditScenes": [
+      {
+        "label": "Episode 4",
+        "text": "Loki wakes up in the Void and meets four other versions of himself."
+      },
+      {
+        "label": "Episode 6",
+        "text": "A stamp on Loki's case file says he will return in season 2."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Loki"
+      }
+    ],
+    "poster": "/media/posters/loki-s1.avif",
+    "seoDescription": "Loki: Season 1 is number 28 of 55 in the Marvel timeline. The Loki who escaped with the Tesseract in 2012 is arrested by the Time Variance Authority, a...",
+    "pageTitle": "Loki: Season 1 (2021): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Series",
+      "Phase": "4",
+      "Set in": "Outside time",
+      "US premiere": "June 9, 2021",
+      "Creator or head writer": "Michael Waldron",
+      "Episodes": "6",
+      "Runtime, all episodes": "4h 51m",
+      "India release": "June 9, 2021 (Disney+ Hotstar)",
+      "US release": "June 9, 2021"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.republicworld.com/entertainment/what-time-does-loki-release-in-india-everything-about-the-upcoming-marvel-miniseries",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2021-06-09",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2021-06-09",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://www.republicworld.com/entertainment/what-time-does-loki-release-in-india-everything-about-the-upcoming-marvel-miniseries",
+      "note": "Republic World: Ep 1 June 9, 12:30 PM IST (12 AM PT) on Disney+ Hotstar"
+    }
+  },
+  {
+    "slug": "what-if-s1",
+    "order": 29,
+    "title": "What If...?: Season 1",
+    "overview": "Alternate MCU realities explored.",
+    "mediaType": "SERIES",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "Other universes",
+    "timelineYear": 2024,
+    "releaseYear": 2021,
+    "releaseDate": "2021-08-11",
+    "runtime": 540,
+    "rating": 7.4,
+    "featuredCharacters": [
+      "ultron",
+      "party-thor",
+      "zombie-strange"
+    ],
+    "story": [
+      "The Watcher looks over countless universes and shows how one small change can rewrite a story we know. Peggy Carter takes the super soldier serum, T'Challa becomes Star-Lord, and zombies overrun the Avengers. Each animated episode visits a different world, until a threat appears that could reach all of them."
+    ],
+    "whenItTakesPlace": [
+      "What If...?: Season 1 is set in other universes. In the Marvel timeline it comes after Loki: Season 1 and before Eternals. In release order it is number 28."
+    ],
+    "mainCharacters": [
+      "ultron",
+      "party-thor",
+      "zombie-strange"
+    ],
+    "creditScenes": [
+      {
+        "label": "Episode 9",
+        "text": "Captain Carter and Natasha Romanoff find the Hydra Stomper armor with someone inside."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=What%20If...%3F"
+      }
+    ],
+    "poster": "/media/posters/what-if-s1.avif",
+    "seoDescription": "What If...?: Season 1 is number 29 of 55 in the Marvel timeline. The Watcher looks over countless universes and shows how one small change can rewrite a...",
+    "pageTitle": "What If...?: Season 1 (2021): Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Series",
+      "Phase": "4",
+      "Set in": "Other universes",
+      "US premiere": "August 11, 2021",
+      "Creator or head writer": "A.C. Bradley",
+      "Episodes": "9",
+      "Runtime, all episodes": "4h 54m",
+      "India release": "August 11, 2021 (Disney+ Hotstar)",
+      "US release": "August 11, 2021"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://zeebiz.com/zeal/trending-news/news-marvel-studios-what-if-release-today-check-where-to-watch-in-india-all-details-here-162555",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2021-08-11",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2021-08-11",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://zeebiz.com/zeal/trending-news/news-marvel-studios-what-if-release-today-check-where-to-watch-in-india-all-details-here-162555",
+      "note": "Zee Business: available on Disney+ Hotstar 'from today, August 11, 2021'; 91mobiles: 12:30 PM IST"
+    }
+  },
+  {
+    "slug": "eternals",
+    "order": 30,
+    "title": "Eternals",
+    "overview": "Ancient protectors face the Emergence.",
+    "mediaType": "MOVIE",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2024",
+    "timelineYear": 2024,
+    "releaseYear": 2021,
+    "releaseDate": "2021-11-05",
+    "runtime": 156,
+    "rating": 6.3,
+    "featuredCharacters": [
+      "sersi",
+      "ikaris",
+      "druig",
+      "thena"
+    ],
+    "story": [
+      "The Eternals are immortal heroes who have lived in secret on Earth for 7,000 years. They were sent to protect people from monsters called Deviants, and they went their separate ways long ago. When the Deviants return, Sersi and Ikaris gather the team again. They then learn the true reason they were sent to Earth."
+    ],
+    "whenItTakesPlace": [
+      "Eternals is set in 2024. In the Marvel timeline it comes after What If...?: Season 1 and before Spider-Man: No Way Home. In release order it is number 30."
+    ],
+    "mainCharacters": [
+      "sersi",
+      "ikaris",
+      "druig",
+      "thena"
+    ],
+    "creditScenes": [
+      {
+        "label": "Mid-credits",
+        "text": "Thanos's brother Eros and his helper Pip the Troll visit Thena, Makkari and Druig."
+      },
+      {
+        "label": "Post-credits",
+        "text": "Dane Whitman reaches for the Ebony Blade and an unseen Blade asks if he is ready."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Eternals"
+      }
+    ],
+    "poster": "/media/posters/eternals.avif",
+    "seoDescription": "Eternals is number 30 of 55 in the Marvel timeline. The Eternals are immortal heroes who have lived in secret on Earth for 7,000 years. They were sent to...",
+    "pageTitle": "Eternals (2021): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "4",
+      "Set in": "2024",
+      "Director": "Chloé Zhao",
+      "Runtime": "2h 36m",
+      "India release": "November 5, 2021",
+      "US release": "November 5, 2021"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt9032400/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2021-11-05",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2021-11-05",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt9032400/",
+      "note": "BOM: India Fri Nov 5, 2021"
+    }
+  },
+  {
+    "slug": "spider-man-no-way-home",
+    "order": 31,
+    "title": "Spider-Man: No Way Home",
+    "overview": "Peter's identity spell breaks the multiverse.",
+    "mediaType": "MOVIE",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2024",
+    "timelineYear": 2024,
+    "releaseYear": 2021,
+    "releaseDate": "2021-12-16",
+    "runtime": 148,
+    "rating": 8,
+    "featuredCharacters": [
+      "peter-parker",
+      "stephen-strange",
+      "ned-leeds"
+    ],
+    "story": [
+      "The whole world now knows that Peter Parker is Spider-Man, and it is hurting the people he loves. He asks Doctor Strange to cast a spell that makes everyone forget. The spell goes wrong and pulls in villains from other universes who know Spider-Man. Peter has to send them home, but he wants to help them first."
+    ],
+    "whenItTakesPlace": [
+      "Spider-Man: No Way Home is set in 2024. In the Marvel timeline it comes after Eternals and before Doctor Strange in the Multiverse of Madness. In release order it is number 32."
+    ],
+    "mainCharacters": [
+      "peter-parker",
+      "stephen-strange",
+      "ned-leeds"
+    ],
+    "creditScenes": [
+      {
+        "label": "Mid-credits",
+        "text": "Eddie Brock is sent back to his own universe, but a small piece of Venom stays behind."
+      },
+      {
+        "label": "Post-credits",
+        "text": "A teaser trailer for Doctor Strange in the Multiverse of Madness."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Spider-Man%3A%20No%20Way%20Home"
+      }
+    ],
+    "poster": "/media/posters/spider-man-no-way-home.avif",
+    "seoDescription": "Spider-Man: No Way Home is number 31 of 55 in the Marvel timeline. The whole world now knows that Peter Parker is Spider-Man, and it is hurting the people...",
+    "pageTitle": "Spider-Man: No Way Home (2021): Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "4",
+      "Set in": "2024",
+      "Director": "Jon Watts",
+      "Runtime": "2h 28m",
+      "India release": "December 16, 2021",
+      "US release": "December 17, 2021"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/releasegroup/gr3957150213/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2021-12-17",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2021-12-16",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/releasegroup/gr3957150213/",
+      "note": "BOM: India Thu Dec 16, 2021 (US Fri Dec 17)"
+    }
+  },
+  {
+    "slug": "doctor-strange-multiverse",
+    "order": 32,
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "overview": "Strange protects America Chavez from Wanda.",
+    "mediaType": "MOVIE",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2024",
+    "timelineYear": 2024,
+    "releaseYear": 2022,
+    "releaseDate": "2022-05-06",
+    "runtime": 126,
+    "rating": 6.3,
+    "featuredCharacters": [
+      "stephen-strange",
+      "wanda-maximoff",
+      "america-chavez",
+      "wong"
+    ],
+    "story": [
+      "Doctor Strange meets America Chavez, a teenager who can travel between universes but cannot control it. Someone is sending demons after her to steal that power. Strange asks Wanda Maximoff for help, but the danger is closer than he thinks. He and America flee across the multiverse to find a way to stop it."
+    ],
+    "whenItTakesPlace": [
+      "Doctor Strange in the Multiverse of Madness is set in 2024. In the Marvel timeline it comes after Spider-Man: No Way Home and before Hawkeye. In release order it is number 34."
+    ],
+    "mainCharacters": [
+      "stephen-strange",
+      "wanda-maximoff",
+      "america-chavez",
+      "wong"
+    ],
+    "creditScenes": [
+      {
+        "label": "Mid-credits",
+        "text": "Clea tells Strange he has caused an incursion and takes him into the Dark Dimension."
+      },
+      {
+        "label": "Post-credits",
+        "text": "The Pizza Poppa vendor finally stops hitting himself and shouts that it is over."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Doctor%20Strange%20in%20the%20Multiverse%20of%20Madness"
+      }
+    ],
+    "poster": "/media/posters/doctor-strange-multiverse.avif",
+    "seoDescription": "Doctor Strange in the Multiverse of Madness is number 32 of 55 in the Marvel timeline. Doctor Strange meets America Chavez, a teenager who can travel...",
+    "pageTitle": "Doctor Strange in the Multiverse of Madness: Timeline Order",
+    "facts": {
+      "Type": "Film",
+      "Phase": "4",
+      "Set in": "2024",
+      "Director": "Sam Raimi",
+      "Runtime": "2h 6m",
+      "India release": "May 6, 2022",
+      "US release": "May 6, 2022"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt9419884/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2022-05-06",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2022-05-06",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt9419884/",
+      "note": "BOM: India Fri May 6, 2022"
+    }
+  },
+  {
+    "slug": "hawkeye",
+    "order": 33,
+    "title": "Hawkeye",
+    "overview": "Clint Barton mentors Kate Bishop at Christmas.",
+    "mediaType": "SERIES",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2024",
+    "timelineYear": 2024,
+    "releaseYear": 2021,
+    "releaseDate": "2021-11-24",
+    "runtime": 360,
+    "rating": 7.5,
+    "featuredCharacters": [
+      "clint-barton",
+      "kate-bishop",
+      "yelena-belova",
+      "kingpin"
+    ],
+    "story": [
+      "Clint Barton is in New York and wants to get home to his family for Christmas. Then Kate Bishop, a young archer who idolizes him, is seen in the Ronin suit he once wore. The suit puts the Tracksuit Mafia on her trail. Clint and Kate have to work together to clear up the mess before the holiday."
+    ],
+    "whenItTakesPlace": [
+      "Hawkeye is set in 2024. In the Marvel timeline it comes after Doctor Strange in the Multiverse of Madness and before Moon Knight. In release order it is number 31."
+    ],
+    "mainCharacters": [
+      "clint-barton",
+      "kate-bishop",
+      "yelena-belova",
+      "kingpin"
+    ],
+    "creditScenes": [
+      {
+        "label": "Episode 6",
+        "text": "The cast of Rogers: The Musical performs the full song Save the City."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Hawkeye"
+      }
+    ],
+    "poster": "/media/posters/hawkeye.avif",
+    "seoDescription": "Hawkeye is number 33 of 55 in the Marvel timeline. Clint Barton is in New York and wants to get home to his family for Christmas. Then Kate Bishop, a young...",
+    "pageTitle": "Hawkeye (2021): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Series",
+      "Phase": "4",
+      "Set in": "2024",
+      "US premiere": "November 24, 2021",
+      "Creator or head writer": "Jonathan Igla",
+      "Episodes": "6",
+      "Runtime, all episodes": "4h 48m",
+      "India release": "November 24, 2021 (Disney+ Hotstar)",
+      "US release": "November 24, 2021"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.republicworld.com/entertainment/hollywood/hawkeye-release-date-and-time-how-to-watch-jeremy-renner-starrer-series-online",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2021-11-24",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2021-11-24",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://www.republicworld.com/entertainment/hollywood/hawkeye-release-date-and-time-how-to-watch-jeremy-renner-starrer-series-online",
+      "note": "Republic World/TechRadar: Eps 1-2 Nov 24, 2021 at 12:30-1:30 PM IST (12 AM PT)"
+    }
+  },
+  {
+    "slug": "moon-knight",
+    "order": 34,
+    "title": "Moon Knight",
+    "overview": "Steven Grant discovers Marc Spector's identity.",
+    "mediaType": "SERIES",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2025",
+    "timelineYear": 2025,
+    "releaseYear": 2022,
+    "releaseDate": "2022-03-30",
+    "runtime": 360,
+    "rating": 7.3,
+    "featuredCharacters": [
+      "moon-knight",
+      "khonshu",
+      "arthur-harrow"
+    ],
+    "story": [
+      "Steven Grant works in a museum gift shop in London and keeps losing hours of his life. He learns that he shares his body with Marc Spector, a mercenary who serves the Egyptian moon god Khonshu. Cult leader Arthur Harrow wants to free the goddess Ammit, who punishes people before they do wrong. Steven and Marc have to work together to stop him."
+    ],
+    "whenItTakesPlace": [
+      "Moon Knight is set in 2025. In the Marvel timeline it comes after Hawkeye and before Black Panther: Wakanda Forever. In release order it is number 33."
+    ],
+    "mainCharacters": [
+      "moon-knight",
+      "khonshu",
+      "arthur-harrow"
+    ],
+    "creditScenes": [
+      {
+        "label": "Episode 6",
+        "text": "Khonshu introduces Harrow to Jake Lockley, Marc's third identity, who shoots him."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Moon%20Knight"
+      }
+    ],
+    "poster": "/media/posters/moon-knight.avif",
+    "seoDescription": "Moon Knight is number 34 of 55 in the Marvel timeline. Steven Grant works in a museum gift shop in London and keeps losing hours of his life. He learns that...",
+    "pageTitle": "Moon Knight (2022): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Series",
+      "Phase": "4",
+      "Set in": "2025",
+      "US premiere": "March 30, 2022",
+      "Creator or head writer": "Jeremy Slater",
+      "Episodes": "6",
+      "Runtime, all episodes": "4h 58m",
+      "India release": "March 30, 2022 (Disney+ Hotstar)",
+      "US release": "March 30, 2022"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://techradar.com/news/when-is-moon-knight-episode-1-released-on-disney-plus",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2022-03-30",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2022-03-30",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://techradar.com/news/when-is-moon-knight-episode-1-released-on-disney-plus",
+      "note": "TechRadar: March 30, 12:30 PM IST; Livemint: Disney+ Hotstar to stream from 30 March"
+    }
+  },
+  {
+    "slug": "black-panther-wakanda-forever",
+    "order": 35,
+    "title": "Black Panther: Wakanda Forever",
+    "overview": "Wakanda mourns T'Challa and faces Namor.",
+    "mediaType": "MOVIE",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2025",
+    "timelineYear": 2025,
+    "releaseYear": 2022,
+    "releaseDate": "2022-11-11",
+    "runtime": 161,
+    "rating": 6.7,
+    "featuredCharacters": [
+      "shuri",
+      "namor",
+      "riri-williams",
+      "okoye"
+    ],
+    "story": [
+      "King T'Challa has died, and Wakanda is grieving while other countries try to get its vibranium. Namor, ruler of the underwater nation of Talokan, wants Wakanda to hand over a young scientist named Riri Williams. Shuri and her mother, Queen Ramonda, refuse. The two hidden nations move toward war."
+    ],
+    "whenItTakesPlace": [
+      "Black Panther: Wakanda Forever is set in 2025. In the Marvel timeline it comes after Moon Knight and before Echo. In release order it is number 39."
+    ],
+    "mainCharacters": [
+      "shuri",
+      "namor",
+      "riri-williams",
+      "okoye"
+    ],
+    "creditScenes": [
+      {
+        "label": "Mid-credits",
+        "text": "Nakia introduces Shuri to Toussaint, the son she had with T'Challa."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Black%20Panther%3A%20Wakanda%20Forever"
+      }
+    ],
+    "poster": "/media/posters/black-panther-wakanda-forever.avif",
+    "seoDescription": "Black Panther: Wakanda Forever is number 35 of 55 in the Marvel timeline. King T'Challa has died, and Wakanda is grieving while other countries try to get...",
+    "pageTitle": "Black Panther: Wakanda Forever (2022): Timeline and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "4",
+      "Set in": "2025",
+      "Director": "Ryan Coogler",
+      "Runtime": "2h 41m",
+      "India release": "November 11, 2022",
+      "US release": "November 11, 2022"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt9114286/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2022-11-11",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2022-11-11",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt9114286/",
+      "note": "BOM: India Fri Nov 11, 2022"
+    }
+  },
+  {
+    "slug": "echo",
+    "order": 36,
+    "title": "Echo",
+    "overview": "Maya Lopez returns to Oklahoma.",
+    "mediaType": "SERIES",
+    "phase": 5,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2025",
+    "timelineYear": 2025,
+    "releaseYear": 2024,
+    "releaseDate": "2024-01-10",
+    "runtime": 300,
+    "rating": 6,
+    "featuredCharacters": [
+      "echo",
+      "kingpin"
+    ],
+    "story": [
+      "Maya Lopez shot crime boss Wilson Fisk, the man who raised her like a daughter, and now his people are after her. She goes back to her hometown in Oklahoma and starts a fight to take apart his business. There she has to face the family she left behind. She also begins to feel a power passed down from her Choctaw ancestors."
+    ],
+    "whenItTakesPlace": [
+      "Echo is set in 2025. In the Marvel timeline it comes after Black Panther: Wakanda Forever and before Ms. Marvel. In release order it is number 46."
+    ],
+    "mainCharacters": [
+      "echo",
+      "kingpin"
+    ],
+    "creditScenes": [
+      {
+        "label": "Episode 5",
+        "text": "On his plane, Fisk hears on the news that New York has no strong candidate for mayor."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Echo"
+      }
+    ],
+    "poster": "/media/posters/echo.avif",
+    "seoDescription": "Echo is number 36 of 55 in the Marvel timeline. Maya Lopez shot crime boss Wilson Fisk, the man who raised her like a daughter, and now his people are after...",
+    "pageTitle": "Echo (2024): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Series",
+      "Phase": "5",
+      "Set in": "2025",
+      "US premiere": "January 9, 2024",
+      "Creator or head writer": "Marion Dayre, Amy Rardin",
+      "Episodes": "5",
+      "Runtime, all episodes": "3h 28m",
+      "India release": "January 10, 2024 (Disney+ Hotstar)",
+      "US release": "January 9, 2024"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.sportskeeda.com/pop-culture/marvel-s-echo-exact-release-time-disney-episode-count-cast",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2024-01-09",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2024-01-10",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://www.sportskeeda.com/pop-culture/marvel-s-echo-exact-release-time-disney-episode-count-cast",
+      "note": "All 5 eps Jan 10, 2024 ~7:30 AM IST (9 PM ET Jan 9) on Disney+ Hotstar"
+    }
+  },
+  {
+    "slug": "ms-marvel",
+    "order": 37,
+    "title": "Ms. Marvel",
+    "overview": "Kamala Khan unlocks her cosmic powers.",
+    "mediaType": "SERIES",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2025",
+    "timelineYear": 2025,
+    "releaseYear": 2022,
+    "releaseDate": "2022-06-08",
+    "runtime": 360,
+    "rating": 6.4,
+    "featuredCharacters": [
+      "kamala-khan",
+      "red-dagger",
+      "bruno"
+    ],
+    "story": [
+      "Kamala Khan is a Pakistani American teenager from Jersey City and a huge fan of Captain Marvel. When she puts on her great-grandmother's bangle, she gains the power to create solid light. She has to hide it from her parents while two groups come after her. Her search for answers takes her to Karachi and into her family's past."
+    ],
+    "whenItTakesPlace": [
+      "Ms. Marvel is set in 2025. In the Marvel timeline it comes after Echo and before She-Hulk: Attorney at Law. In release order it is number 35."
+    ],
+    "mainCharacters": [
+      "kamala-khan",
+      "red-dagger",
+      "bruno"
+    ],
+    "creditScenes": [
+      {
+        "label": "Episode 1",
+        "text": "Two Damage Control agents see a video of Kamala's powers and decide to find her."
+      },
+      {
+        "label": "Episode 6",
+        "text": "Kamala's bangle glows and she swaps places with Carol Danvers."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Ms.%20Marvel"
+      }
+    ],
+    "poster": "/media/posters/ms-marvel.avif",
+    "seoDescription": "Ms. Marvel is number 37 of 55 in the Marvel timeline. Kamala Khan is a Pakistani American teenager from Jersey City and a huge fan of Captain Marvel. When...",
+    "pageTitle": "Ms. Marvel (2022): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Series",
+      "Phase": "4",
+      "Set in": "2025",
+      "US premiere": "June 8, 2022",
+      "Creator or head writer": "Bisha K. Ali",
+      "Episodes": "6",
+      "Runtime, all episodes": "4h 45m",
+      "India release": "June 8, 2022 (Disney+ Hotstar)",
+      "US release": "June 8, 2022"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://bamsmackpow.com/2022/06/07/ms-marvel-release-time-episode-1-india",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2022-06-08",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2022-06-08",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://bamsmackpow.com/2022/06/07/ms-marvel-release-time-episode-1-india",
+      "note": "Ep 1 June 8, 2022 12:30 PM IST on Disney+ Hotstar (multiple Indian outlets)"
+    }
+  },
+  {
+    "slug": "she-hulk",
+    "order": 38,
+    "title": "She-Hulk: Attorney at Law",
+    "overview": "Jennifer Walters navigates life as a Hulk.",
+    "mediaType": "SERIES",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2025",
+    "timelineYear": 2025,
+    "releaseYear": 2022,
+    "releaseDate": "2022-08-18",
+    "runtime": 360,
+    "rating": 5.3,
+    "featuredCharacters": [
+      "jennifer-walters",
+      "bruce-banner",
+      "abomination"
+    ],
+    "story": [
+      "Lawyer Jennifer Walters gets powers like her cousin Bruce Banner after his blood mixes with hers in a car crash. She only wants her normal life back, but a law firm hires her as She-Hulk to run its superhuman division. She takes on strange cases, bad dates and online trolls, and she often talks straight to the viewer."
+    ],
+    "whenItTakesPlace": [
+      "She-Hulk: Attorney at Law is set in 2025. In the Marvel timeline it comes after Ms. Marvel and before Thor: Love and Thunder. In release order it is number 37."
+    ],
+    "mainCharacters": [
+      "jennifer-walters",
+      "bruce-banner",
+      "abomination"
+    ],
+    "creditScenes": [
+      {
+        "label": "Episode 1",
+        "text": "Bruce tells Jennifer that Steve Rogers was not a virgin."
+      },
+      {
+        "label": "Episode 2",
+        "text": "Jennifer's family gets She-Hulk to do heavy chores around the house."
+      },
+      {
+        "label": "Episode 3",
+        "text": "She-Hulk signs Megan Thee Stallion as a client and they dance in her office."
+      },
+      {
+        "label": "Episode 4",
+        "text": "Wong and Madisynn watch This Is Us together."
+      },
+      {
+        "label": "Episode 9",
+        "text": "Wong breaks Emil Blonsky out of prison."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=She-Hulk%3A%20Attorney%20at%20Law"
+      }
+    ],
+    "poster": "/media/posters/she-hulk.avif",
+    "seoDescription": "She-Hulk: Attorney at Law is number 38 of 55 in the Marvel timeline. Lawyer Jennifer Walters gets powers like her cousin Bruce Banner after his blood mixes...",
+    "pageTitle": "She-Hulk: Attorney at Law (2022): Timeline and Credit Scenes",
+    "facts": {
+      "Type": "Series",
+      "Phase": "4",
+      "Set in": "2025",
+      "US premiere": "August 18, 2022",
+      "Creator or head writer": "Jessica Gao",
+      "Episodes": "9",
+      "Runtime, all episodes": "5h 6m",
+      "India release": "August 18, 2022 (Disney+ Hotstar)",
+      "US release": "August 18, 2022"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.zeebiz.com/trending/entertainment/news-she-hulk-attorney-at-law-movie-release-date-time-in-india-episode-1-where-to-watch-cast-disney-hotstar-stream-marvel-studios-ott-194661",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2022-08-18",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2022-08-18",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://www.zeebiz.com/trending/entertainment/news-she-hulk-attorney-at-law-movie-release-date-time-in-india-episode-1-where-to-watch-cast-disney-hotstar-stream-marvel-studios-ott-194661",
+      "note": "Thursday Aug 18, 2022, 12:30 PM IST on Disney+ Hotstar"
+    }
+  },
+  {
+    "slug": "thor-love-and-thunder",
+    "order": 39,
+    "title": "Thor: Love and Thunder",
+    "overview": "Thor teams with Jane Foster against Gorr.",
+    "mediaType": "MOVIE",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2025",
+    "timelineYear": 2025,
+    "releaseYear": 2022,
+    "releaseDate": "2022-07-07",
+    "runtime": 119,
+    "rating": 6.1,
+    "featuredCharacters": [
+      "thor",
+      "jane-foster",
+      "gorr",
+      "valkyrie"
+    ],
+    "story": [
+      "Gorr lost his daughter and has sworn to kill every god. When he attacks New Asgard and takes its children, Thor sets out to stop him with Valkyrie and Korg. They are joined by Jane Foster, Thor's former girlfriend, who now carries his old hammer as the Mighty Thor. She is also hiding a serious illness."
+    ],
+    "whenItTakesPlace": [
+      "Thor: Love and Thunder is set in 2025. In the Marvel timeline it comes after She-Hulk: Attorney at Law and before Ironheart. In release order it is number 36."
+    ],
+    "mainCharacters": [
+      "thor",
+      "jane-foster",
+      "gorr",
+      "valkyrie"
+    ],
+    "creditScenes": [
+      {
+        "label": "Mid-credits",
+        "text": "Zeus is alive and sends his son Hercules to kill Thor."
+      },
+      {
+        "label": "Post-credits",
+        "text": "Heimdall welcomes Jane to Valhalla."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Thor%3A%20Love%20and%20Thunder"
+      }
+    ],
+    "poster": "/media/posters/thor-love-and-thunder.avif",
+    "seoDescription": "Thor: Love and Thunder is number 39 of 55 in the Marvel timeline. Gorr lost his daughter and has sworn to kill every god. When he attacks New Asgard and...",
+    "pageTitle": "Thor: Love and Thunder (2022): Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "4",
+      "Set in": "2025",
+      "Director": "Taika Waititi",
+      "Runtime": "1h 59m",
+      "India release": "July 7, 2022",
+      "US release": "July 8, 2022"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt10648342/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2022-07-08",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2022-07-07",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt10648342/",
+      "note": "BOM: India Thu Jul 7, 2022 (US Jul 8); Telangana Today: 'to release a day early in Indian theatres'"
+    }
+  },
+  {
+    "slug": "ironheart",
+    "order": 40,
+    "title": "Ironheart",
+    "overview": "Riri Williams forges her own armored destiny in Chicago.",
+    "mediaType": "SERIES",
+    "phase": 5,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2025",
+    "timelineYear": 2025,
+    "releaseYear": 2025,
+    "releaseDate": "2025-06-25",
+    "runtime": 300,
+    "rating": 5.3,
+    "featuredCharacters": [
+      "riri-williams"
+    ],
+    "story": [
+      "Riri Williams is thrown out of MIT and goes home to Chicago with an unfinished suit of armor. She needs money to make it better, so she joins a gang of thieves. Its leader is Parker Robbins, known as the Hood, whose cloak gives him dark magic. Riri starts to see how dangerous that magic is."
+    ],
+    "whenItTakesPlace": [
+      "Ironheart is set in 2025. In the Marvel timeline it comes after Thor: Love and Thunder and before Werewolf by Night. In release order it is number 52."
+    ],
+    "mainCharacters": [
+      "riri-williams"
+    ],
+    "creditScenes": [
+      {
+        "label": "Episode 6",
+        "text": "Parker visits a magic shop and asks Zelma Stanton for help."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Ironheart"
+      }
+    ],
+    "poster": "/media/posters/ironheart.avif",
+    "seoDescription": "Ironheart is number 40 of 55 in the Marvel timeline. Riri Williams is thrown out of MIT and goes home to Chicago with an unfinished suit of armor. She needs...",
+    "pageTitle": "Ironheart (2025): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Series",
+      "Phase": "5",
+      "Set in": "2025",
+      "US premiere": "June 24, 2025",
+      "Creator or head writer": "Chinaka Hodge",
+      "Episodes": "6",
+      "Runtime, all episodes": "5h 5m",
+      "India release": "June 25, 2025 (JioHotstar)",
+      "US release": "June 24, 2025"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://filmibeat.com/hollywood/news/2025/ironheart-episode-1-3-release-time-when-will-first-episode-premiere-online-india-jio-hotstar-marvel-466567.html",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2025-06-24",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2025-06-25",
+      "platform": "JioHotstar",
+      "status": "VERIFIED",
+      "source": "https://filmibeat.com/hollywood/news/2025/ironheart-episode-1-3-release-time-when-will-first-episode-premiere-online-india-jio-hotstar-marvel-466567.html",
+      "note": "Filmibeat: Eps 1-3 June 25, 2025 6:30 AM IST on JioHotstar"
+    }
+  },
+  {
+    "slug": "werewolf-by-night",
+    "order": 41,
+    "title": "Werewolf by Night",
+    "overview": "Monster hunters gather at Bloodstone Manor.",
+    "mediaType": "SPECIAL",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2025",
+    "timelineYear": 2025,
+    "releaseYear": 2022,
+    "releaseDate": "2022-10-07",
+    "runtime": 53,
+    "rating": 7,
+    "featuredCharacters": [
+      "jack-slash",
+      "elsa-bloodstone"
+    ],
+    "story": [
+      "Monster hunters gather at Bloodstone Manor after the death of their leader, Ulysses Bloodstone. They must compete in a deadly hunt, and the winner gets the powerful Bloodstone. Jack Russell joins in while hiding a secret of his own. Elsa Bloodstone has come back to claim what belonged to her father."
+    ],
+    "whenItTakesPlace": [
+      "Werewolf by Night is set in 2025. In the Marvel timeline it comes after Ironheart and before The Guardians of the Galaxy Holiday Special. In release order it is number 38."
+    ],
+    "mainCharacters": [
+      "jack-slash",
+      "elsa-bloodstone"
+    ],
+    "creditScenes": [],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Werewolf%20by%20Night"
+      }
+    ],
+    "poster": "/media/posters/werewolf-by-night.avif",
+    "seoDescription": "Werewolf by Night is number 41 of 55 in the Marvel timeline. Monster hunters gather at Bloodstone Manor after the death of their leader, Ulysses Bloodstone...",
+    "pageTitle": "Werewolf by Night (2022): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Special",
+      "Phase": "4",
+      "Set in": "2025",
+      "Director": "Michael Giacchino",
+      "Runtime": "53m",
+      "India release": "October 7, 2022 (Disney+ Hotstar)",
+      "US release": "October 7, 2022"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://bamsmackpow.com/2022/10/06/werewolf-by-night-release-time-disney-plus-us-uk-australia-global",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2022-10-07",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2022-10-07",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://bamsmackpow.com/2022/10/06/werewolf-by-night-release-time-disney-plus-us-uk-australia-global",
+      "note": "Timezone chart: India 1:30 PM IST Friday Oct 7 (12 AM PT). No Hotstar-specific announcement found; weak-ish source"
+    }
+  },
+  {
+    "slug": "guardians-holiday-special",
+    "order": 42,
+    "title": "The Guardians of the Galaxy Holiday Special",
+    "overview": "The Guardians kidnap Kevin Bacon for Peter.",
+    "mediaType": "SPECIAL",
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2025",
+    "timelineYear": 2025,
+    "releaseYear": 2022,
+    "releaseDate": "2022-11-25",
+    "runtime": 42,
+    "rating": 7,
+    "featuredCharacters": [
+      "peter-quill",
+      "mantis",
+      "drax",
+      "nebula"
+    ],
+    "story": [
+      "Christmas is coming and Peter Quill still misses Gamora. Mantis and Drax want to cheer him up, so they fly to Earth to bring him the best gift they can think of: his childhood hero, Kevin Bacon. The actor does not want to go with them."
+    ],
+    "whenItTakesPlace": [
+      "The Guardians of the Galaxy Holiday Special is set in 2025. In the Marvel timeline it comes after Werewolf by Night and before Ant-Man and the Wasp: Quantumania. In release order it is number 40."
+    ],
+    "mainCharacters": [
+      "peter-quill",
+      "mantis",
+      "drax",
+      "nebula"
+    ],
+    "creditScenes": [
+      {
+        "label": null,
+        "text": "Rocket and Cosmo decorate Groot as a Christmas tree until he drops his arms and the decorations fall off."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=The%20Guardians%20of%20the%20Galaxy%20Holiday%20Special"
+      }
+    ],
+    "poster": "/media/posters/guardians-holiday-special.avif",
+    "seoDescription": "The Guardians of the Galaxy Holiday Special is number 42 of 55 in the Marvel timeline. Christmas is coming and Peter Quill still misses Gamora. Mantis and...",
+    "pageTitle": "The Guardians of the Galaxy Holiday Special: Timeline Order",
+    "facts": {
+      "Type": "Special",
+      "Phase": "4",
+      "Set in": "2025",
+      "Director": "James Gunn",
+      "Runtime": "42m",
+      "India release": "November 25, 2022 (Disney+ Hotstar)",
+      "US release": "November 25, 2022"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.outlookindia.com/art-entertainment/thanksgiving-special-heartwarming-films-and-shows-on-disney-hotstar-to-enjoy-a-cosy-lazy-weekend-news-239854",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2022-11-25",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2022-11-25",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://www.outlookindia.com/art-entertainment/thanksgiving-special-heartwarming-films-and-shows-on-disney-hotstar-to-enjoy-a-cosy-lazy-weekend-news-239854",
+      "note": "Outlook India: arrives Nov 25 on Disney+ Hotstar (12 AM PT drop = ~1:30 PM IST same day)"
+    }
+  },
+  {
+    "slug": "ant-man-quantumania",
+    "order": 43,
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "overview": "The family faces Kang in the Quantum Realm.",
+    "mediaType": "MOVIE",
+    "phase": 5,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2026",
+    "timelineYear": 2026,
+    "releaseYear": 2023,
+    "releaseDate": "2023-02-17",
+    "runtime": 124,
+    "rating": 6.1,
+    "featuredCharacters": [
+      "scott-lang",
+      "hope-van-dyne",
+      "kang",
+      "cassie-lang"
+    ],
+    "story": [
+      "Scott Lang's daughter Cassie builds a device that sends signals into the Quantum Realm. It pulls the whole family in, along with Hope, Hank and Janet. They find a hidden world ruled by Kang the Conqueror, who is trapped there. He needs Scott's help to escape, and he threatens Cassie to get it."
+    ],
+    "whenItTakesPlace": [
+      "Ant-Man and the Wasp: Quantumania is set in 2026. In the Marvel timeline it comes after The Guardians of the Galaxy Holiday Special and before Guardians of the Galaxy Vol. 3. In release order it is number 41."
+    ],
+    "mainCharacters": [
+      "scott-lang",
+      "hope-van-dyne",
+      "kang",
+      "cassie-lang"
+    ],
+    "creditScenes": [
+      {
+        "label": "Mid-credits",
+        "text": "A huge council of Kang variants meets to plan against the Avengers."
+      },
+      {
+        "label": "Post-credits",
+        "text": "Loki and Mobius watch a Kang variant named Victor Timely speak on stage in the past."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Ant-Man%20and%20the%20Wasp%3A%20Quantumania"
+      }
+    ],
+    "poster": "/media/posters/ant-man-quantumania.avif",
+    "seoDescription": "Ant-Man and the Wasp: Quantumania is number 43 of 55 in the Marvel timeline. Scott Lang's daughter Cassie builds a device that sends signals into the...",
+    "pageTitle": "Ant-Man and the Wasp: Quantumania (2023): Timeline Order",
+    "facts": {
+      "Type": "Film",
+      "Phase": "5",
+      "Set in": "2026",
+      "Director": "Peyton Reed",
+      "Runtime": "2h 4m",
+      "India release": "February 17, 2023",
+      "US release": "February 17, 2023"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt10954600/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2023-02-17",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2023-02-17",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt10954600/",
+      "note": "BOM: India Fri Feb 17, 2023"
+    }
+  },
+  {
+    "slug": "guardians-vol-3",
+    "order": 44,
+    "title": "Guardians of the Galaxy Vol. 3",
+    "overview": "The Guardians rescue Rocket from the High Evolutionary.",
+    "mediaType": "MOVIE",
+    "phase": 5,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2026",
+    "timelineYear": 2026,
+    "releaseYear": 2023,
+    "releaseDate": "2023-05-05",
+    "runtime": 150,
+    "rating": 7.9,
+    "featuredCharacters": [
+      "peter-quill",
+      "gamora",
+      "rocket",
+      "high-evolutionary"
+    ],
+    "story": [
+      "Adam Warlock attacks the Guardians and leaves Rocket close to death. A device in Rocket's body stops them from treating him, so they go after the company that made him. That leads them to the High Evolutionary, the cruel scientist who experimented on Rocket. Along the way we see Rocket's painful early life."
+    ],
+    "whenItTakesPlace": [
+      "Guardians of the Galaxy Vol. 3 is set in 2026. In the Marvel timeline it comes after Ant-Man and the Wasp: Quantumania and before Secret Invasion. In release order it is number 42."
+    ],
+    "mainCharacters": [
+      "peter-quill",
+      "gamora",
+      "rocket",
+      "high-evolutionary"
+    ],
+    "creditScenes": [
+      {
+        "label": "Mid-credits",
+        "text": "Rocket leads a new team of Guardians that includes Groot, Cosmo, Kraglin and Adam Warlock."
+      },
+      {
+        "label": "Post-credits",
+        "text": "Peter Quill eats breakfast with his grandfather on Earth."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Guardians%20of%20the%20Galaxy%20Vol.%203"
+      }
+    ],
+    "poster": "/media/posters/guardians-vol-3.avif",
+    "seoDescription": "Guardians of the Galaxy Vol. 3 is number 44 of 55 in the Marvel timeline. Adam Warlock attacks the Guardians and leaves Rocket close to death. A device in...",
+    "pageTitle": "Guardians of the Galaxy Vol. 3 (2023): Timeline and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "5",
+      "Set in": "2026",
+      "Director": "James Gunn",
+      "Runtime": "2h 30m",
+      "India release": "May 5, 2023",
+      "US release": "May 5, 2023"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt6791350/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2023-05-05",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2023-05-05",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt6791350/",
+      "note": "BOM: India Fri May 5, 2023"
+    }
+  },
+  {
+    "slug": "secret-invasion",
+    "order": 45,
+    "title": "Secret Invasion",
+    "overview": "Nick Fury returns to face a Skrull rebellion.",
+    "mediaType": "SERIES",
+    "phase": 5,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2026",
+    "timelineYear": 2026,
+    "releaseYear": 2023,
+    "releaseDate": "2023-06-21",
+    "runtime": 360,
+    "rating": 5.9,
+    "featuredCharacters": [
+      "nick-fury",
+      "gravik",
+      "talos"
+    ],
+    "story": [
+      "Nick Fury returns to Earth after years in space. A group of Skrulls led by Gravik has been replacing people in power and wants to take the planet. Fury has few allies left, and he cannot be sure who is human. He works with his old Skrull friend Talos to stop Gravik from starting a war."
+    ],
+    "whenItTakesPlace": [
+      "Secret Invasion is set in 2026. In the Marvel timeline it comes after Guardians of the Galaxy Vol. 3 and before Loki: Season 2. In release order it is number 43."
+    ],
+    "mainCharacters": [
+      "nick-fury",
+      "gravik",
+      "talos"
+    ],
+    "creditScenes": [],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Secret%20Invasion"
+      }
+    ],
+    "poster": "/media/posters/secret-invasion.avif",
+    "seoDescription": "Secret Invasion is number 45 of 55 in the Marvel timeline. Nick Fury returns to Earth after years in space. A group of Skrulls led by Gravik has been...",
+    "pageTitle": "Secret Invasion (2023): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Series",
+      "Phase": "5",
+      "Set in": "2026",
+      "US premiere": "June 21, 2023",
+      "Creator or head writer": "Kyle Bradstreet",
+      "Episodes": "6",
+      "Runtime, all episodes": "4h 32m",
+      "India release": "June 21, 2023 (Disney+ Hotstar)",
+      "US release": "June 21, 2023"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://bamsmackpow.com/2023/06/20/secret-invasion-release-time-india",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2023-06-21",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2023-06-21",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://bamsmackpow.com/2023/06/20/secret-invasion-release-time-india",
+      "note": "June 21, 2023 12:30 PM IST; Telangana Today: started streaming on Disney+ Hotstar"
+    }
+  },
+  {
+    "slug": "loki-s2",
+    "order": 46,
+    "title": "Loki: Season 2",
+    "overview": "Loki stabilizes the multiverse at the TVA.",
+    "mediaType": "SERIES",
+    "phase": 5,
+    "saga": "Multiverse Saga",
+    "timelineDate": "Outside time",
+    "timelineYear": 2026,
+    "releaseYear": 2023,
+    "releaseDate": "2023-10-06",
+    "runtime": 360,
+    "rating": 7.8,
+    "featuredCharacters": [
+      "loki",
+      "mobius",
+      "sylvie"
+    ],
+    "story": [
+      "Loki is being pulled back and forth through time, and the TVA is falling apart. The machine that turns raw time into timelines cannot handle all the new branches. Loki, Mobius and a repair expert named Ouroboros look for a fix. They also need to find Sylvie and a man named Victor Timely before everything is lost."
+    ],
+    "whenItTakesPlace": [
+      "Loki: Season 2 is set outside time. In the Marvel timeline it comes after Secret Invasion and before The Marvels. In release order it is number 44."
+    ],
+    "mainCharacters": [
+      "loki",
+      "mobius",
+      "sylvie"
+    ],
+    "creditScenes": [
+      {
+        "label": "Episode 1",
+        "text": "Sylvie steps out in 1982 Oklahoma and walks into a McDonald's."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Loki"
+      }
+    ],
+    "poster": "/media/posters/loki-s2.avif",
+    "seoDescription": "Loki: Season 2 is number 46 of 55 in the Marvel timeline. Loki is being pulled back and forth through time, and the TVA is falling apart. The machine that...",
+    "pageTitle": "Loki: Season 2 (2023): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Series",
+      "Phase": "5",
+      "Set in": "Outside time",
+      "US premiere": "October 5, 2023",
+      "Creator or head writer": "Eric Martin",
+      "Episodes": "6",
+      "Runtime, all episodes": "5h 7m",
+      "India release": "October 6, 2023 (Disney+ Hotstar)",
+      "US release": "October 5, 2023"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://bamsmackpow.com/2023/10/04/loki-season-2-release-time-india",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2023-10-05",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2023-10-06",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://bamsmackpow.com/2023/10/04/loki-season-2-release-time-india",
+      "note": "US Thu Oct 5 6 PM PT = Fri Oct 6, 6:30 AM IST on Disney+ Hotstar"
+    }
+  },
+  {
+    "slug": "the-marvels",
+    "order": 47,
+    "title": "The Marvels",
+    "overview": "Carol, Kamala and Monica's powers entangle.",
+    "mediaType": "MOVIE",
+    "phase": 5,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2026",
+    "timelineYear": 2026,
+    "releaseYear": 2023,
+    "releaseDate": "2023-11-10",
+    "runtime": 105,
+    "rating": 5.6,
+    "featuredCharacters": [
+      "carol-danvers",
+      "kamala-khan",
+      "monica-rambeau",
+      "dar-benn"
+    ],
+    "story": [
+      "Carol Danvers, Monica Rambeau and Kamala Khan suddenly swap places every time they use their powers. The Kree leader Dar-Benn is the cause, and she is opening holes in space to save her dying world. The three have to learn to fight as a team before she destroys places that Carol cares about."
+    ],
+    "whenItTakesPlace": [
+      "The Marvels is set in 2026. In the Marvel timeline it comes after Loki: Season 2 and before Deadpool & Wolverine. In release order it is number 45."
+    ],
+    "mainCharacters": [
+      "carol-danvers",
+      "kamala-khan",
+      "monica-rambeau",
+      "dar-benn"
+    ],
+    "creditScenes": [
+      {
+        "label": "Mid-credits",
+        "text": "Monica wakes up in another universe and meets Beast and a version of her mother called Binary."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=The%20Marvels"
+      }
+    ],
+    "poster": "/media/posters/the-marvels.avif",
+    "seoDescription": "The Marvels is number 47 of 55 in the Marvel timeline. Carol Danvers, Monica Rambeau and Kamala Khan suddenly swap places every time they use their powers...",
+    "pageTitle": "The Marvels (2023): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "5",
+      "Set in": "2026",
+      "Director": "Nia DaCosta",
+      "Runtime": "1h 45m",
+      "India release": "November 10, 2023",
+      "US release": "November 10, 2023"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt10676048/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2023-11-10",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2023-11-10",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt10676048/",
+      "note": "BOM: India Fri Nov 10, 2023"
+    }
+  },
+  {
+    "slug": "deadpool-wolverine",
+    "order": 48,
+    "title": "Deadpool & Wolverine",
+    "overview": "Deadpool and Wolverine team across the multiverse.",
+    "mediaType": "MOVIE",
+    "phase": 5,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2024",
+    "timelineYear": 2024,
+    "releaseYear": 2024,
+    "releaseDate": "2024-07-26",
+    "runtime": 128,
+    "rating": 7.6,
+    "featuredCharacters": [
+      "deadpool",
+      "wolverine",
+      "cassandra-nova"
+    ],
+    "story": [
+      "Wade Wilson has given up being Deadpool. Then the Time Variance Authority tells him that his universe is dying because its Wolverine is dead. He finds another Wolverine from a different world, one with a bad past, and drags him along. Both end up in the Void, a wasteland ruled by Cassandra Nova."
+    ],
+    "whenItTakesPlace": [
+      "Deadpool & Wolverine is set in 2024. In the Marvel timeline it comes after The Marvels and before Agatha All Along. In release order it is number 47."
+    ],
+    "mainCharacters": [
+      "deadpool",
+      "wolverine",
+      "cassandra-nova"
+    ],
+    "creditScenes": [
+      {
+        "label": "During the credits",
+        "text": "A montage of behind-the-scenes footage from older Fox Marvel movies."
+      },
+      {
+        "label": "Post-credits",
+        "text": "Deadpool plays a recording to prove that Johnny Storm really did insult Cassandra Nova."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Deadpool%20%26%20Wolverine"
+      }
+    ],
+    "poster": "/media/posters/deadpool-wolverine.avif",
+    "seoDescription": "Deadpool & Wolverine is number 48 of 55 in the Marvel timeline. Wade Wilson has given up being Deadpool. Then the Time Variance Authority tells him that his...",
+    "pageTitle": "Deadpool & Wolverine (2024): Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "5",
+      "Set in": "2024",
+      "Director": "Shawn Levy",
+      "Runtime": "2h 8m",
+      "India release": "July 26, 2024",
+      "US release": "July 26, 2024"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt6263850/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2024-07-26",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2024-07-26",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt6263850/",
+      "note": "BOM: India Fri Jul 26, 2024"
+    }
+  },
+  {
+    "slug": "agatha-all-along",
+    "order": 49,
+    "title": "Agatha All Along",
+    "overview": "Agatha assembles a new witchy crew.",
+    "mediaType": "SERIES",
+    "phase": 5,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2026",
+    "timelineYear": 2026,
+    "releaseYear": 2024,
+    "releaseDate": "2024-09-19",
+    "runtime": 360,
+    "rating": 6.5,
+    "featuredCharacters": [
+      "agatha-harkness",
+      "teen",
+      "rio-vidal"
+    ],
+    "story": [
+      "Agatha Harkness is stuck in Westview without her magic until a mysterious teenager helps her break free. He wants to walk the Witches' Road, a series of trials that gives survivors what they want most. Agatha needs her power back and has old enemies after her. She puts together a small coven and they set off."
+    ],
+    "whenItTakesPlace": [
+      "Agatha All Along is set in 2026. In the Marvel timeline it comes after Deadpool & Wolverine and before Captain America: Brave New World. In release order it is number 48."
+    ],
+    "mainCharacters": [
+      "agatha-harkness",
+      "teen",
+      "rio-vidal"
+    ],
+    "creditScenes": [],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Agatha%20All%20Along"
+      }
+    ],
+    "poster": "/media/posters/agatha-all-along.avif",
+    "seoDescription": "Agatha All Along is number 49 of 55 in the Marvel timeline. Agatha Harkness is stuck in Westview without her magic until a mysterious teenager helps her...",
+    "pageTitle": "Agatha All Along (2024): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Series",
+      "Phase": "5",
+      "Set in": "2026",
+      "US premiere": "September 18, 2024",
+      "Creator or head writer": "Jac Schaeffer",
+      "Episodes": "9",
+      "Runtime, all episodes": "6h 15m",
+      "India release": "September 19, 2024 (Disney+ Hotstar)",
+      "US release": "September 18, 2024"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://akhilarora.com/2024/09/agatha-all-along-release-date-time/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2024-09-18",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2024-09-19",
+      "platform": "Disney+ Hotstar",
+      "status": "VERIFIED",
+      "source": "https://akhilarora.com/2024/09/agatha-all-along-release-date-time/",
+      "note": "Eps 1-2 Thu Sept 19, 2024 6:30 AM IST on Disney+ Hotstar (US Sept 18 6 PM PT)"
+    }
+  },
+  {
+    "slug": "captain-america-brave-new-world",
+    "order": 50,
+    "title": "Captain America: Brave New World",
+    "overview": "Sam Wilson defends the world as Captain America.",
+    "mediaType": "MOVIE",
+    "phase": 5,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2026-2027",
+    "timelineYear": 2027,
+    "releaseYear": 2025,
+    "releaseDate": "2025-02-14",
+    "runtime": 118,
+    "rating": 5.6,
+    "featuredCharacters": [
+      "sam-wilson",
+      "red-hulk",
+      "thunderbolt-ross"
+    ],
+    "story": [
+      "Sam Wilson is now Captain America, and Thaddeus Ross is the new President. Ross asks Sam to rebuild the Avengers. Then Sam's friend Isaiah Bradley is made to shoot at the President and has no memory of it. Sam has to find out who is controlling people before a fight over a new metal called adamantium turns into a war."
+    ],
+    "whenItTakesPlace": [
+      "Captain America: Brave New World is set in 2026-2027. In the Marvel timeline it comes after Agatha All Along and before Daredevil: Born Again. In release order it is number 49."
+    ],
+    "mainCharacters": [
+      "sam-wilson",
+      "red-hulk",
+      "thunderbolt-ross"
+    ],
+    "creditScenes": [
+      {
+        "label": "Post-credits",
+        "text": "Samuel Sterns, now in prison, warns Sam that other worlds are coming."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Captain%20America%3A%20Brave%20New%20World"
+      }
+    ],
+    "poster": "/media/posters/captain-america-brave-new-world.avif",
+    "seoDescription": "Captain America: Brave New World is number 50 of 55 in the Marvel timeline. Sam Wilson is now Captain America, and Thaddeus Ross is the new President. Ross...",
+    "pageTitle": "Captain America: Brave New World (2025): Story and Timeline Order",
+    "facts": {
+      "Type": "Film",
+      "Phase": "5",
+      "Set in": "2026-2027",
+      "Director": "Julius Onah",
+      "Runtime": "1h 58m",
+      "India release": "February 14, 2025",
+      "US release": "February 14, 2025"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt14513804/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2025-02-14",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2025-02-14",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt14513804/",
+      "note": "BOM: India Fri Feb 14, 2025"
+    }
+  },
+  {
+    "slug": "daredevil-born-again",
+    "order": 51,
+    "title": "Daredevil: Born Again",
+    "overview": "Matt Murdock returns to the streets of New York as Daredevil.",
+    "mediaType": "SERIES",
+    "phase": 5,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2026-2027",
+    "timelineYear": 2026,
+    "releaseYear": 2025,
+    "releaseDate": "2025-03-05",
+    "runtime": 540,
+    "rating": 8.2,
+    "featuredCharacters": [
+      "matt-murdock",
+      "kingpin"
+    ],
+    "story": [
+      "This covers season 1. After a terrible loss, Matt Murdock stops being Daredevil and works only as a lawyer. His old enemy Wilson Fisk says he has left crime behind and runs for mayor of New York. As Fisk gains power and a killer named Muse targets the city, Matt finds it harder to stay out of the suit."
+    ],
+    "whenItTakesPlace": [
+      "Daredevil: Born Again is set in 2026-2027. In the Marvel timeline it comes after Captain America: Brave New World and before Thunderbolts*. In release order it is number 50."
+    ],
+    "mainCharacters": [
+      "matt-murdock",
+      "kingpin"
+    ],
+    "creditScenes": [
+      {
+        "label": "Season 1, episode 9",
+        "text": "Frank Castle breaks a guard's arm and escapes from Fisk's secret prison."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Daredevil%3A%20Born%20Again"
+      }
+    ],
+    "poster": "/media/posters/daredevil-born-again.avif",
+    "seoDescription": "Daredevil: Born Again is number 51 of 55 in the Marvel timeline. This covers season 1. After a terrible loss, Matt Murdock stops being Daredevil and works...",
+    "pageTitle": "Daredevil: Born Again (2025): Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Series",
+      "Phase": "5",
+      "Set in": "2026-2027",
+      "US premiere": "March 4, 2025",
+      "Creator or head writer": "Dario Scardapane, Matt Corman, Chris Ord",
+      "Episodes": "9",
+      "Runtime, all episodes": "7h 15m",
+      "India release": "March 5, 2025 (JioHotstar)",
+      "US release": "March 4, 2025"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://business-standard.com/amp/entertainment/daredevil-born-again-release-date-in-india-date-time-and-where-to-watch-nc-125030400756_1.html",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2025-03-04",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2025-03-05",
+      "platform": "JioHotstar",
+      "status": "VERIFIED",
+      "source": "https://business-standard.com/amp/entertainment/daredevil-born-again-release-date-in-india-date-time-and-where-to-watch-nc-125030400756_1.html",
+      "note": "JioHotstar Mar 5, 2025 ~7:30 AM IST, one day after US Mar 4 (Business Standard, Digit, Smartprix)"
+    }
+  },
+  {
+    "slug": "thunderbolts",
+    "order": 52,
+    "title": "Thunderbolts*",
+    "overview": "A team of antiheroes is sent on a deadly mission.",
+    "mediaType": "MOVIE",
+    "phase": 5,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2027",
+    "timelineYear": 2027,
+    "releaseYear": 2025,
+    "releaseDate": "2025-05-01",
+    "runtime": 127,
+    "rating": 7.3,
+    "featuredCharacters": [
+      "yelena-belova",
+      "bucky-barnes",
+      "sentry",
+      "ghost",
+      "john-walker",
+      "red-guardian"
+    ],
+    "story": [
+      "Yelena Belova does secret jobs for CIA director Valentina Allegra de Fontaine. On what should be her last one, she finds John Walker, Ghost and others who were all sent to kill each other. They escape together with Bob, a confused man who does not remember how he got there. With Bucky Barnes and Red Guardian, they go after Valentina and learn what was done to Bob."
+    ],
+    "whenItTakesPlace": [
+      "Thunderbolts* is set in 2027. In the Marvel timeline it comes after Daredevil: Born Again and before The Fantastic Four: First Steps. In release order it is number 51."
+    ],
+    "mainCharacters": [
+      "yelena-belova",
+      "bucky-barnes",
+      "sentry",
+      "ghost",
+      "john-walker",
+      "red-guardian"
+    ],
+    "creditScenes": [
+      {
+        "label": "Mid-credits",
+        "text": "Red Guardian tries to get a shopper to buy a cereal box with his team on it."
+      },
+      {
+        "label": "Post-credits",
+        "text": "Fourteen months later, the team sees a ship with a number 4 on it arrive from another universe."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Thunderbolts*"
+      }
+    ],
+    "poster": "/media/posters/thunderbolts.avif",
+    "seoDescription": "Thunderbolts* is number 52 of 55 in the Marvel timeline. Yelena Belova does secret jobs for CIA director Valentina Allegra de Fontaine. On what should be...",
+    "pageTitle": "Thunderbolts* (2025): Story, Timeline Order and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "5",
+      "Set in": "2027",
+      "Director": "Jake Schreier",
+      "Runtime": "2h 7m",
+      "India release": "May 1, 2025",
+      "US release": "May 2, 2025"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt20969586/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2025-05-02",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2025-05-01",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt20969586/",
+      "note": "BOM: India Thu May 1, 2025; Bollywood Hungama: releases in India May 1, a day before global"
+    }
+  },
+  {
+    "slug": "fantastic-four-first-steps",
+    "order": 53,
+    "title": "The Fantastic Four: First Steps",
+    "overview": "Marvel's First Family faces Galactus in a retro-futuristic world.",
+    "mediaType": "MOVIE",
+    "phase": 6,
+    "saga": "Multiverse Saga",
+    "timelineDate": "1964, Earth-828",
+    "timelineYear": 1964,
+    "releaseYear": 2025,
+    "releaseDate": "2025-07-25",
+    "runtime": 114,
+    "rating": 7,
+    "featuredCharacters": [
+      "reed-richards",
+      "sue-storm",
+      "johnny-storm",
+      "ben-grimm"
+    ],
+    "story": [
+      "In a 1960s world of flying cars and robots, the Fantastic Four are Earth's only superheroes. Reed Richards and Sue Storm are expecting their first child. Then the Silver Surfer arrives to say that Galactus is coming to eat the planet. Galactus offers to spare Earth, but the price is one the family cannot accept."
+    ],
+    "whenItTakesPlace": [
+      "The Fantastic Four: First Steps is set in 1964, Earth-828. In the Marvel timeline it comes after Thunderbolts* and before Spider-Man: Brand New Day. In release order it is number 53."
+    ],
+    "mainCharacters": [
+      "reed-richards",
+      "sue-storm",
+      "johnny-storm",
+      "ben-grimm"
+    ],
+    "creditScenes": [
+      {
+        "label": "Mid-credits",
+        "text": "Four years later, Sue finds a man in a green cloak, holding a metal mask, next to her son Franklin."
+      },
+      {
+        "label": "Post-credits",
+        "text": "The opening of a 1960s style cartoon about the Fantastic Four plays."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=The%20Fantastic%20Four%3A%20First%20Steps"
+      }
+    ],
+    "poster": "/media/posters/fantastic-four-first-steps.avif",
+    "seoDescription": "The Fantastic Four: First Steps is number 53 of 55 in the Marvel timeline. In a 1960s world of flying cars and robots, the Fantastic Four are Earth's only...",
+    "pageTitle": "The Fantastic Four: First Steps (2025): Story and Timeline Order",
+    "facts": {
+      "Type": "Film",
+      "Phase": "6",
+      "Set in": "1964, Earth-828",
+      "Director": "Matt Shakman",
+      "Runtime": "1h 54m",
+      "India release": "July 25, 2025",
+      "US release": "July 25, 2025"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.boxofficemojo.com/title/tt10676052/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2025-07-25",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2025-07-25",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.boxofficemojo.com/title/tt10676052/",
+      "note": "BOM: India Fri Jul 25, 2025"
+    }
+  },
+  {
+    "slug": "spider-man-brand-new-day",
+    "order": 54,
+    "title": "Spider-Man: Brand New Day",
+    "overview": "Peter Parker fights crime in a world that no longer remembers him.",
+    "mediaType": "MOVIE",
+    "phase": 6,
+    "saga": "Multiverse Saga",
+    "timelineDate": "2028",
+    "timelineYear": 2028,
+    "releaseYear": 2026,
+    "releaseDate": "2026-07-30",
+    "runtime": 145,
+    "rating": 8,
+    "featuredCharacters": [
+      "peter-parker"
+    ],
+    "story": [
+      "Four years after Doctor Strange's spell, nobody remembers Peter Parker. He protects New York as Spider-Man and stays away from MJ and Ned to keep them safe. Then his powers start to change in ways he cannot control. At the same time, a telepath who can take over other people's bodies attacks Damage Control, and Peter has to find out why."
+    ],
+    "whenItTakesPlace": [
+      "Spider-Man: Brand New Day is set in 2028. In the Marvel timeline it comes after The Fantastic Four: First Steps and before Avengers: Doomsday. In release order it is number 54."
+    ],
+    "mainCharacters": [
+      "peter-parker"
+    ],
+    "creditScenes": [
+      {
+        "label": "Post-credits",
+        "text": "Ned's Spidey Tracker app finds Spider-Man far away from Earth and starts to glitch."
+      },
+      {
+        "label": "Extended cut only, mid-credits",
+        "text": "Bill Metzger leaves New York with the power inhibitor Peter made."
+      },
+      {
+        "label": "Extended cut only, post-credits",
+        "text": "Doctor Strange warns Wong that Doom is taking away heroes, and a green portal opens."
+      }
+    ],
+    "watch": [
+      {
+        "label": "Find on Disney+",
+        "url": "https://www.disneyplus.com/browse/search?q=Spider-Man%3A%20Brand%20New%20Day"
+      }
+    ],
+    "poster": "/media/posters/spider-man-brand-new-day.avif",
+    "seoDescription": "Spider-Man: Brand New Day is number 54 of 55 in the Marvel timeline. Four years after Doctor Strange's spell, nobody remembers Peter Parker. He protects New...",
+    "pageTitle": "Spider-Man: Brand New Day (2026): Timeline and Credit Scenes",
+    "facts": {
+      "Type": "Film",
+      "Phase": "6",
+      "Set in": "2028",
+      "Director": "Destin Daniel Cretton",
+      "Runtime": "2h 25m",
+      "India release": "July 30, 2026",
+      "US release": "July 31, 2026"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.koimoi.com/hollywood-news/spider-man-brand-new-day-india-release-date-tom-holland-film-to-hit-indian-cinemas-on-july-30-advance-sales-begin-soon/",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2026-07-31",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2026-07-30",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.koimoi.com/hollywood-news/spider-man-brand-new-day-india-release-date-tom-holland-film-to-hit-indian-cinemas-on-july-30-advance-sales-begin-soon/",
+      "note": "Sony Pictures India: July 30, 2026, a day before global July 31 (Koimoi, Outlook, Filmibeat)"
+    }
+  },
+  {
+    "slug": "avengers-doomsday",
+    "order": 55,
+    "title": "Avengers: Doomsday",
+    "overview": "Heroes from across universes collide against Doctor Doom.",
+    "mediaType": "MOVIE",
+    "phase": 6,
+    "saga": "Multiverse Saga",
+    "timelineDate": "About 2029",
+    "timelineYear": 2029,
+    "releaseYear": 2026,
+    "releaseDate": "2026-12-17",
+    "runtime": 151,
+    "rating": 0,
+    "featuredCharacters": [
+      "doctor-doom",
+      "reed-richards",
+      "sue-storm",
+      "thor"
+    ],
+    "story": [
+      "This is the fifth Avengers movie, and it opens in Indian theaters on December 17, 2026, a day before the US. Anthony and Joe Russo are back as directors for the first time since Avengers: Endgame. Robert Downey Jr. plays Doctor Doom."
+    ],
+    "whenItTakesPlace": [],
+    "mainCharacters": [
+      "doctor-doom",
+      "reed-richards",
+      "sue-storm",
+      "thor"
+    ],
+    "creditScenes": [],
+    "watch": [],
+    "poster": "/media/posters/avengers-doomsday.avif",
+    "seoDescription": "Avengers: Doomsday is number 55 of 55 in the Marvel timeline. It opens in US cinemas on December 18, 2026. See the countdown and what to watch first.",
+    "pageTitle": "Avengers: Doomsday (2026): Release Date and What to Watch First",
+    "facts": {
+      "Type": "Film",
+      "Phase": "6",
+      "Directors": "Anthony Russo, Joe Russo",
+      "Runtime": "2h 31m",
+      "India release": "December 17, 2026",
+      "US release": "December 18, 2026"
+    },
+    "releaseVerified": {
+      "checked": "2026-12-15",
+      "india": "https://www.deccanchronicle.com/entertainment/avengers-doomsday-to-release-in-india-on-december-17-a-day-before-us-1999578",
+      "us": "Wikipedia: List of MCU films / television series"
+    },
+    "releaseDateUS": "2026-12-18",
+    "releaseRegion": "IN",
+    "releaseIndia": {
+      "date": "2026-12-17",
+      "platform": "Theatrical",
+      "status": "VERIFIED",
+      "source": "https://www.deccanchronicle.com/entertainment/avengers-doomsday-to-release-in-india-on-december-17-a-day-before-us-1999578",
+      "note": "Released in India Dec 17, 2026, a day before US (Pinkvilla, Deccan Chronicle, Outlook, Sacnilk)"
+    }
+  }
+]

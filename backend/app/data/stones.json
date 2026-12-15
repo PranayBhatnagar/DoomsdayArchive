@@ -1,0 +1,565 @@
+{
+  "heading": "Infinity Stones explained",
+  "intro": "Six stones, each with power over one part of the universe. Here is what each one does, who held it, and where it ended up.",
+  "spoilerNote": "Spoilers: this page gives away Avengers: Infinity War and Avengers: Endgame.",
+  "figure": {
+    "image": "/media/lore/infinity-gauntlet.avif",
+    "caption": "A replica, photographed at Atlanta Comic Con. Stone colors changed to match the films.",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Infinity_Gauntlet_-_2018_Atlanta_Comic_Con.jpg",
+    "labels": [
+      {
+        "stone": "space-stone",
+        "label": "Space",
+        "position": "top:18.81188118811881%;left:83.33333333333334%"
+      },
+      {
+        "stone": "mind-stone",
+        "label": "Mind",
+        "position": "top:66.33663366336634%;right:81.25%"
+      },
+      {
+        "stone": "reality-stone",
+        "label": "Reality",
+        "position": "top:22.277227722772277%;right:81.25%"
+      },
+      {
+        "stone": "power-stone",
+        "label": "Power",
+        "position": "top:34.65346534653465%;left:83.33333333333334%"
+      },
+      {
+        "stone": "time-stone",
+        "label": "Time",
+        "position": "top:73.26732673267327%;left:83.33333333333334%"
+      },
+      {
+        "stone": "soul-stone",
+        "label": "Soul",
+        "position": "top:48.01980198019802%;right:81.25%"
+      }
+    ]
+  },
+  "overviewTable": [
+    {
+      "stone": "Space",
+      "heldIn": "Tesseract",
+      "whoHadIt": "Odin, Red Skull, S.H.I.E.L.D., Mar-Vell, S.H.I.E.L.D. again, Loki, Asgard, Loki again, Thanos"
+    },
+    {
+      "stone": "Mind",
+      "heldIn": "Scepter",
+      "whoHadIt": "Thanos, Loki, S.H.I.E.L.D. and Hydra, the Avengers, Ultron, Vision, Thanos again"
+    },
+    {
+      "stone": "Reality",
+      "heldIn": "Aether",
+      "whoHadIt": "Malekith, Asgard (hidden), Jane Foster, Malekith again, the Collector, Thanos"
+    },
+    {
+      "stone": "Power",
+      "heldIn": "Orb",
+      "whoHadIt": "Hidden on Morag, Peter Quill, Ronan, the Guardians, the Nova Corps, Thanos"
+    },
+    {
+      "stone": "Time",
+      "heldIn": "Eye of Agamotto",
+      "whoHadIt": "Agamotto, the Ancient One, Doctor Strange, Thanos"
+    },
+    {
+      "stone": "Soul",
+      "heldIn": "None (found on Vormir)",
+      "whoHadIt": "No owner on Vormir (guarded by Red Skull), Thanos"
+    }
+  ],
+  "thanosOrder": [
+    {
+      "position": 1,
+      "stone": "Power Stone",
+      "label": "1. power"
+    },
+    {
+      "position": 2,
+      "stone": "Space Stone",
+      "label": "2. space"
+    },
+    {
+      "position": 3,
+      "stone": "Reality Stone",
+      "label": "3. reality"
+    },
+    {
+      "position": 4,
+      "stone": "Soul Stone",
+      "label": "4. soul"
+    },
+    {
+      "position": 5,
+      "stone": "Time Stone",
+      "label": "5. time"
+    },
+    {
+      "position": 6,
+      "stone": "Mind Stone",
+      "label": "6. mind"
+    }
+  ],
+  "stones": [
+    {
+      "id": "space-stone",
+      "name": "Space Stone",
+      "color": "#2766ff",
+      "textColor": "#ffffff",
+      "does": "Opens portals and moves people or things anywhere in the universe. It is also a huge source of energy.",
+      "hiddenIn": "Tesseract",
+      "holders": [
+        {
+          "who": "Odin",
+          "character": "odin",
+          "when": "Long ago",
+          "text": "The Tesseract was part of his treasure. It was left on Earth, hidden in the town of Tønsberg, Norway.",
+          "film": "captain-america-the-first-avenger",
+          "films": [
+            "captain-america-the-first-avenger"
+          ]
+        },
+        {
+          "who": "Red Skull",
+          "character": "red-skull",
+          "when": "1942",
+          "text": "He steals it from Tønsberg and uses it to power Hydra's weapons. When he grabs it in 1945, it throws him across space.",
+          "film": "captain-america-the-first-avenger",
+          "films": [
+            "captain-america-the-first-avenger"
+          ]
+        },
+        {
+          "who": "S.H.I.E.L.D.",
+          "character": null,
+          "when": "After 1945",
+          "text": "Howard Stark finds it on the ocean floor. It later goes to the agency he helps start.",
+          "film": "captain-america-the-first-avenger",
+          "films": [
+            "captain-america-the-first-avenger"
+          ]
+        },
+        {
+          "who": "Mar-Vell",
+          "character": null,
+          "when": "1980s",
+          "text": "A Kree scientist living as Dr. Wendy Lawson. She uses it to build a light-speed engine and hides it in her lab in orbit.",
+          "film": "captain-marvel",
+          "films": [
+            "captain-marvel"
+          ]
+        },
+        {
+          "who": "S.H.I.E.L.D. again",
+          "character": null,
+          "when": "1995",
+          "text": "Goose the Flerken swallows it in the lab, then coughs it up on Nick Fury's desk.",
+          "film": "captain-marvel",
+          "films": [
+            "captain-marvel"
+          ]
+        },
+        {
+          "who": "Loki",
+          "character": "loki",
+          "when": "2012",
+          "text": "He steals it from a S.H.I.E.L.D. base and uses it to bring the Chitauri army to New York.",
+          "film": "the-avengers",
+          "films": [
+            "the-avengers"
+          ]
+        },
+        {
+          "who": "Asgard",
+          "character": null,
+          "when": "2012",
+          "text": "After the battle, Thor takes it home with Loki as his prisoner. It is kept in Odin's vault.",
+          "film": "the-avengers",
+          "films": [
+            "the-avengers"
+          ]
+        },
+        {
+          "who": "Loki again",
+          "character": "loki",
+          "when": "2017",
+          "text": "He passes it in the vault while Asgard is falling. The next film shows that he took it.",
+          "film": "thor-ragnarok",
+          "films": [
+            "thor-ragnarok"
+          ]
+        },
+        {
+          "who": "Thanos",
+          "character": "thanos",
+          "when": "2018",
+          "text": "He attacks the Asgardian ship. Loki gives up the Tesseract to save Thor, and Thanos crushes the cube to get the Stone.",
+          "film": "avengers-infinity-war",
+          "films": [
+            "avengers-infinity-war"
+          ]
+        }
+      ],
+      "holdersSummary": "Odin, Red Skull, S.H.I.E.L.D., Mar-Vell, S.H.I.E.L.D. again, Loki, Asgard, Loki again, Thanos",
+      "firstSeen": "captain-america-the-first-avenger",
+      "nowAt": "Destroyed by Thanos in 2018.",
+      "endgameCopy": "The Avengers lose the 2012 Tesseract when Loki escapes with it. Tony Stark and Steve Rogers take the 1970 one from Camp Lehigh instead.",
+      "otherFacts": {},
+      "image": "/media/stones/space-stone.avif"
+    },
+    {
+      "id": "mind-stone",
+      "name": "Mind Stone",
+      "color": "#ffd400",
+      "textColor": "#1a1a1a",
+      "does": "Controls minds, fires energy blasts and can wake up artificial life. Hydra's tests with it also gave Pietro Maximoff his speed and made Wanda's magic stronger.",
+      "hiddenIn": "Scepter",
+      "holders": [
+        {
+          "who": "Thanos",
+          "character": "thanos",
+          "when": "Before 2012",
+          "text": "He already has it, inside the Scepter. How he found it is never shown.",
+          "film": "the-avengers",
+          "films": [
+            "the-avengers"
+          ]
+        },
+        {
+          "who": "Loki",
+          "character": "loki",
+          "when": "2012",
+          "text": "He is lent the Scepter so he can take Earth and bring back the Tesseract.",
+          "film": "the-avengers",
+          "films": [
+            "the-avengers"
+          ]
+        },
+        {
+          "who": "S.H.I.E.L.D., then Hydra",
+          "character": null,
+          "when": "2012",
+          "text": "It is handed to S.H.I.E.L.D. after the battle, but the agents are secretly Hydra. Baron Strucker ends up testing it on people.",
+          "film": "captain-america-the-winter-soldier",
+          "films": [
+            "captain-america-the-winter-soldier"
+          ]
+        },
+        {
+          "who": "The Avengers",
+          "character": null,
+          "when": "2015",
+          "text": "They raid Strucker's base in Sokovia. Tony Stark and Bruce Banner then use what is inside it to make Ultron.",
+          "film": "avengers-age-of-ultron",
+          "films": [
+            "avengers-age-of-ultron"
+          ]
+        },
+        {
+          "who": "Ultron",
+          "character": "ultron",
+          "when": "2015",
+          "text": "He steals the Scepter, breaks it open and puts the Stone into a new body.",
+          "film": "avengers-age-of-ultron",
+          "films": [
+            "avengers-age-of-ultron"
+          ]
+        },
+        {
+          "who": "Vision",
+          "character": "vision",
+          "when": "2015 to 2018",
+          "text": "The Avengers take that body and bring it to life as Vision. The Stone stays in his forehead.",
+          "film": "avengers-age-of-ultron",
+          "films": [
+            "avengers-age-of-ultron"
+          ]
+        },
+        {
+          "who": "Thanos again",
+          "character": "thanos",
+          "when": "2018",
+          "text": "Wanda destroys the Stone and Vision with it. Thanos turns back time and pulls the Stone from Vision's head.",
+          "film": "avengers-infinity-war",
+          "films": [
+            "avengers-infinity-war"
+          ]
+        }
+      ],
+      "holdersSummary": "Thanos, Loki, S.H.I.E.L.D. and Hydra, the Avengers, Ultron, Vision, Thanos again",
+      "firstSeen": "the-avengers",
+      "nowAt": "Destroyed by Thanos in 2018. It was the last Stone he collected.",
+      "endgameCopy": "Steve Rogers takes the 2012 Scepter from Hydra agents by pretending to be one of them.",
+      "otherFacts": {},
+      "image": "/media/stones/mind-stone.avif"
+    },
+    {
+      "id": "reality-stone",
+      "name": "Reality Stone",
+      "color": "#e11d2e",
+      "textColor": "#ffffff",
+      "does": "Changes matter and creates illusions that feel real. As the Aether it is a red liquid that can live inside a person and slowly kill them.",
+      "hiddenIn": "Aether",
+      "holders": [
+        {
+          "who": "Malekith",
+          "character": "malekith",
+          "when": "Long ago",
+          "text": "The leader of the Dark Elves plans to use the Aether to plunge the Nine Realms into darkness.",
+          "film": "thor-the-dark-world",
+          "films": [
+            "thor-the-dark-world"
+          ]
+        },
+        {
+          "who": "Asgard",
+          "character": null,
+          "when": "Long ago",
+          "text": "Bor, Odin's father, beats the Dark Elves and has the Aether hidden where no one should find it.",
+          "film": "thor-the-dark-world",
+          "films": [
+            "thor-the-dark-world"
+          ]
+        },
+        {
+          "who": "Jane Foster",
+          "character": "jane-foster",
+          "when": "2013",
+          "text": "She falls through a portal to the hiding place and the Aether enters her body.",
+          "film": "thor-the-dark-world",
+          "films": [
+            "thor-the-dark-world"
+          ]
+        },
+        {
+          "who": "Malekith again",
+          "character": "malekith",
+          "when": "2013",
+          "text": "He draws it out of Jane and takes its power. Thor stops him in London.",
+          "film": "thor-the-dark-world",
+          "films": [
+            "thor-the-dark-world"
+          ]
+        },
+        {
+          "who": "The Collector",
+          "character": null,
+          "when": "2013 to 2018",
+          "text": "Sif and Volstagg bring it to Taneleer Tivan on Knowhere. Asgard already has the Tesseract and thinks two Stones in one place is a risk.",
+          "film": "thor-the-dark-world",
+          "films": [
+            "thor-the-dark-world"
+          ]
+        },
+        {
+          "who": "Thanos",
+          "character": "thanos",
+          "when": "2018",
+          "text": "He takes it from the Collector before the Guardians arrive, then hides the ruins behind an illusion.",
+          "film": "avengers-infinity-war",
+          "films": [
+            "avengers-infinity-war"
+          ]
+        }
+      ],
+      "holdersSummary": "Malekith, Asgard (hidden), Jane Foster, Malekith again, the Collector, Thanos",
+      "firstSeen": "thor-the-dark-world",
+      "nowAt": "Destroyed by Thanos in 2018.",
+      "endgameCopy": "Rocket and Thor go to Asgard in 2013, where Rocket draws the Aether out of Jane Foster.",
+      "otherFacts": {},
+      "image": "/media/stones/reality-stone.avif"
+    },
+    {
+      "id": "power-stone",
+      "name": "Power Stone",
+      "color": "#8b3fd9",
+      "textColor": "#ffffff",
+      "does": "Gives great strength and can wipe out life on a whole planet. Most people who touch it are destroyed at once.",
+      "hiddenIn": "Orb",
+      "holders": [
+        {
+          "who": "Hidden on Morag",
+          "character": null,
+          "when": "Until 2014",
+          "text": "The Orb sits in a temple on an empty planet. The Collector shows that giant beings called Celestials once used the Stone.",
+          "film": "guardians-of-the-galaxy",
+          "films": [
+            "guardians-of-the-galaxy"
+          ]
+        },
+        {
+          "who": "Peter Quill",
+          "character": "peter-quill",
+          "when": "2014",
+          "text": "He steals the Orb to sell it, without knowing what is inside.",
+          "film": "guardians-of-the-galaxy",
+          "films": [
+            "guardians-of-the-galaxy"
+          ]
+        },
+        {
+          "who": "Ronan",
+          "character": "ronan",
+          "when": "2014",
+          "text": "His fighters take the Orb from the Guardians. He was meant to give it to Thanos, but keeps the Stone and puts it in his hammer.",
+          "film": "guardians-of-the-galaxy",
+          "films": [
+            "guardians-of-the-galaxy"
+          ]
+        },
+        {
+          "who": "The Guardians",
+          "character": null,
+          "when": "2014",
+          "text": "They break the hammer, hold the Stone together and use it to destroy Ronan.",
+          "film": "guardians-of-the-galaxy",
+          "films": [
+            "guardians-of-the-galaxy"
+          ]
+        },
+        {
+          "who": "The Nova Corps",
+          "character": null,
+          "when": "2014 to 2018",
+          "text": "The Guardians give it to the police force of Xandar to lock away.",
+          "film": "guardians-of-the-galaxy",
+          "films": [
+            "guardians-of-the-galaxy"
+          ]
+        },
+        {
+          "who": "Thanos",
+          "character": "thanos",
+          "when": "2018",
+          "text": "He attacks Xandar and takes it. This happens off screen, just before the film starts.",
+          "film": "avengers-infinity-war",
+          "films": [
+            "avengers-infinity-war"
+          ]
+        }
+      ],
+      "holdersSummary": "Hidden on Morag, Peter Quill, Ronan, the Guardians, the Nova Corps, Thanos",
+      "firstSeen": "guardians-of-the-galaxy",
+      "nowAt": "Destroyed by Thanos in 2018. It was the first one he put in the Gauntlet.",
+      "endgameCopy": "James Rhodes and Nebula go to Morag in 2014, knock out Peter Quill and take the Orb before he can.",
+      "otherFacts": {},
+      "image": "/media/stones/power-stone.avif"
+    },
+    {
+      "id": "time-stone",
+      "name": "Time Stone",
+      "color": "#12a150",
+      "textColor": "#1a1a1a",
+      "does": "Turns time back or forward, traps people in a loop and lets the user look at possible futures.",
+      "hiddenIn": "Eye of Agamotto",
+      "holders": [
+        {
+          "who": "Agamotto",
+          "character": null,
+          "when": "Long ago",
+          "text": "The first Sorcerer Supreme makes the Eye to hold the Stone. His order of sorcerers guards it after him.",
+          "film": "doctor-strange",
+          "films": [
+            "doctor-strange"
+          ]
+        },
+        {
+          "who": "The Ancient One",
+          "character": null,
+          "when": "Until about 2017",
+          "text": "She leads the sorcerers at Kamar-Taj, where the Eye is kept. Endgame shows her wearing it in New York in 2012.",
+          "film": "avengers-endgame",
+          "films": [
+            "avengers-endgame"
+          ]
+        },
+        {
+          "who": "Doctor Strange",
+          "character": "stephen-strange",
+          "when": "About 2017 to 2018",
+          "text": "He learns to use the Eye at Kamar-Taj and traps Dormammu in a time loop. Later he wears it as its guardian.",
+          "film": "doctor-strange",
+          "films": [
+            "doctor-strange"
+          ]
+        },
+        {
+          "who": "Thanos",
+          "character": "thanos",
+          "when": "2018",
+          "text": "Strange gives him the Stone on Titan in return for Tony Stark's life.",
+          "film": "avengers-infinity-war",
+          "films": [
+            "avengers-infinity-war"
+          ]
+        }
+      ],
+      "holdersSummary": "Agamotto, the Ancient One, Doctor Strange, Thanos",
+      "firstSeen": "doctor-strange",
+      "nowAt": "Destroyed by Thanos in 2018.",
+      "endgameCopy": "Bruce Banner asks the Ancient One for it in 2012. She agrees after he promises to bring it back and tells her that Strange gave his away.",
+      "otherFacts": {},
+      "image": "/media/stones/time-stone.avif"
+    },
+    {
+      "id": "soul-stone",
+      "name": "Soul Stone",
+      "color": "#ff8a1f",
+      "textColor": "#1a1a1a",
+      "does": "Deals with souls, and is the one we learn least about. To get it, a person must give up someone they love. That death cannot be undone.",
+      "hiddenIn": "None (found on Vormir)",
+      "holders": [
+        {
+          "who": "No owner",
+          "character": null,
+          "when": "Until 2018",
+          "text": "The Stone waits on the planet Vormir. Red Skull has been stuck there as its guide since 1945, but can never have it.",
+          "film": "avengers-infinity-war",
+          "films": [
+            "avengers-infinity-war"
+          ]
+        },
+        {
+          "who": "Thanos",
+          "character": "thanos",
+          "when": "2018",
+          "text": "Gamora knows where it is. He makes her take him there, then throws her off the cliff to earn it.",
+          "film": "avengers-infinity-war",
+          "films": [
+            "avengers-infinity-war"
+          ]
+        }
+      ],
+      "holdersSummary": "No owner on Vormir (guarded by Red Skull), Thanos",
+      "firstSeen": "avengers-infinity-war",
+      "nowAt": "Destroyed by Thanos in 2018.",
+      "endgameCopy": "Natasha Romanoff and Clint Barton go to Vormir in 2014. Natasha gives her life so Clint can bring it back.",
+      "otherFacts": {},
+      "image": "/media/stones/soul-stone.avif"
+    }
+  ],
+  "whereNowHeading": "Where are the Stones now?",
+  "whereNow": [
+    "The Stones of the main timeline are gone. Thanos used their own power to destroy them in 2018, soon after the Snap.",
+    "The ones used in Endgame came from the past. Tony Stark used them to beat Thanos in 2023, and then Steve Rogers took them back to the times they came from."
+  ],
+  "outsideMainTimelineHeading": "Stones outside the main timeline",
+  "outsideMainTimeline": [
+    {
+      "title": "loki-s1",
+      "text": "Loki: Season 1: the Time Variance Authority keeps drawers full of Stones. They do not work there, so the staff use some as paperweights."
+    },
+    {
+      "title": "what-if-s1",
+      "text": "What If...?: Season 1: one version of Ultron gets all six."
+    },
+    {
+      "title": "deadpool-wolverine",
+      "text": "Deadpool & Wolverine: Cassandra Nova has a ring set with a Time Stone and a Reality Stone."
+    }
+  ],
+  "nextNote": "Next: see the major MCU events in order."
+}

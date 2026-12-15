@@ -1,0 +1,2172 @@
+{
+  "countdownTarget": "2026-12-17T00:00:00+05:30",
+  "countdownNote": "Midnight IST on 17 December 2026, the India release day (US: 18 December).",
+  "countdownDayByTimezone": {
+    "Europe/London": 16,
+    "Europe/Belfast": 16,
+    "Europe/Paris": 16,
+    "Europe/Berlin": 16,
+    "Europe/Busingen": 16,
+    "Europe/Rome": 16,
+    "Asia/Shanghai": 16,
+    "Asia/Urumqi": 16,
+    "Asia/Seoul": 16,
+    "Asia/Dubai": 16,
+    "Asia/Kolkata": 17,
+    "Asia/Calcutta": 17,
+    "Pacific/Auckland": 17,
+    "Australia/*": 17,
+    "default": 18
+  },
+  "releasedLabel": "Doomsday is in cinemas now",
+  "heading": "He is coming",
+  "heroLine": "Robert Downey Jr. is Victor von Doom, better known as Doctor Doom, in Avengers: Doomsday.",
+  "heroLines": [
+    "Robert Downey Jr. is Victor von Doom, better known as Doctor Doom, in Avengers: Doomsday.",
+    "In Indian cinemas 17 December 2026, a day before the US (18 December)."
+  ],
+  "heroImage": "/media/doom/doom-figure.avif",
+  "nav": [
+    {
+      "label": "Who he is",
+      "href": "#who"
+    },
+    {
+      "label": "Powers",
+      "href": "#powers"
+    },
+    {
+      "label": "Backstory",
+      "href": "#origin"
+    },
+    {
+      "label": "Theories",
+      "href": "#theories"
+    },
+    {
+      "label": "Trailers",
+      "href": "#trailers"
+    },
+    {
+      "label": "Rivals",
+      "href": "#rivals"
+    },
+    {
+      "label": "Comics",
+      "href": "#legacy"
+    },
+    {
+      "label": "What to watch",
+      "href": "#next"
+    }
+  ],
+  "sections": [
+    {
+      "id": "who",
+      "heading": "Who is Doctor Doom?",
+      "intro": "Only what the filmmakers have said, or what has already been on screen. No theories in this part.",
+      "paragraphs": [
+        "Is he a version of Tony Stark?",
+        "“The answer is no. He’s Victor Von Doom.”",
+        "Kevin Feige, head of Marvel Studios, to Empire Yahoo, 12 November 2026"
+      ],
+      "bullets": [],
+      "links": [
+        {
+          "label": "Yahoo, 12 November 2026",
+          "href": "https://www.yahoo.com/entertainment/articles/kevin-feige-says-doctor-doom-224703983.html"
+        }
+      ],
+      "images": [
+        "/media/doom/doom-mask.avif"
+      ],
+      "subsections": [
+        {
+          "heading": "Played by",
+          "id": null,
+          "paragraphs": [
+            "Robert Downey Jr.",
+            "He played Tony Stark, better known as Iron Man, from 2008 to 2019. Disney calls this “a new role”. So it is the same actor, playing a different man."
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "The Walt Disney Company, 26 March 2025",
+              "href": "https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/"
+            }
+          ]
+        },
+        {
+          "heading": "His past",
+          "id": null,
+          "paragraphs": [
+            "“He’s a father who’s a victim of trauma. He has lost a child.”",
+            "Joe Russo, co-director, to Empire"
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "9to5Marvel, 12 November 2026",
+              "href": "https://www.9to5marvel.com/doctor-doom-gothic-russo-avengers-doomsday/"
+            }
+          ]
+        },
+        {
+          "heading": "One Doom, not many",
+          "id": null,
+          "paragraphs": [
+            "“Robert Downey is the only Victor von Doom in the film.”",
+            "Joe Russo, co-director, on Avengers: Doomsday"
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "Gizmodo, 8 December 2026",
+              "href": "https://gizmodo.com/we-now-have-one-fact-about-doctor-doom-in-avengers-doomsday-2000850038"
+            }
+          ]
+        },
+        {
+          "heading": "Where he has appeared so far",
+          "id": null,
+          "paragraphs": [
+            "In release order. Each scene spoils its own film or show, so it stays closed until you open it."
+          ],
+          "bullets": [],
+          "links": [],
+          "subsections": [
+            {
+              "heading": "The Fantastic Four: First Steps",
+              "id": null,
+              "paragraphs": [
+                "25 July 2025",
+                "Mid-credits scene",
+                "Four years after the main story, Sue Storm leaves her son Franklin alone for a moment to fetch a book. When she comes back, a man in a green cloak is with him, holding a metal mask. We do not see his face."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "The Fantastic Four: First Steps",
+                  "href": "/movies/fantastic-four-first-steps"
+                },
+                {
+                  "label": "Wikipedia: First Steps",
+                  "href": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps"
+                }
+              ],
+              "times": [
+                "2025-07-25"
+              ]
+            },
+            {
+              "heading": "Avengers Endgame: Encore",
+              "id": null,
+              "paragraphs": [
+                "25 September 2026",
+                "New scenes in the credits of the 2026 cut",
+                "Bruce Banner has shut himself away in an underground military base. Doom says he is there to “collect” him, and teleports him out of his cell. After the credits, the sound of hammered metal turns out to be Doom making his mask."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Avengers Endgame: Encore",
+                  "href": "/movies/avengers-endgame"
+                },
+                {
+                  "label": "Wikipedia: Endgame Encore",
+                  "href": "https://en.wikipedia.org/wiki/Avengers:_Endgame_Encore"
+                }
+              ],
+              "times": [
+                "2026-09-25"
+              ]
+            },
+            {
+              "heading": "VisionQuest",
+              "id": null,
+              "paragraphs": [
+                "10 November 2026",
+                "Credits scene of episode 8, the finale",
+                "Doom finds Wanda Maximoff under the rubble of Mount Wundagore and wakes her. “Scarlet Witch... awaken. Your powers will be mine.” She opens her eyes. Showrunner Terry Matalas has confirmed the voice is Downey’s."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Mary & Blake, on the scene",
+                  "href": "https://maryandblake.com/visionquest-wanda-doctor-doom-ending-explained/"
+                },
+                {
+                  "label": "ScreenRant, on the voice",
+                  "href": "https://screenrant.com/visionquest-finale-post-credits-scene-rdj-doctor-doom-voice-clarified-terry-matalas/"
+                }
+              ],
+              "times": [
+                "2026-11-10"
+              ]
+            },
+            {
+              "heading": "Spider-Man: Brand New Day",
+              "id": null,
+              "paragraphs": [
+                "4 December 2026",
+                "New credits scene in the cinema re-release",
+                "Doctor Strange and Wong are at the Sanctum when a green portal opens and takes them both. Doom is not clearly seen. The scene points to him, but this one is a hint, not a full appearance."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Spider-Man: Brand New Day",
+                  "href": "/movies/spider-man-brand-new-day"
+                },
+                {
+                  "label": "Variety, 5 December 2026",
+                  "href": "https://au.variety.com/2026/film/news/spider-man-brand-new-day-doctor-strange-doom-x-men-43252/"
+                },
+                {
+                  "label": "BroBible, on the re-release",
+                  "href": "https://brobible.com/culture/article/spider-man-brand-new-brand-new-day-post-credit-scenes/"
+                }
+              ],
+              "times": [
+                "2026-12-04"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "powers",
+      "heading": "His powers",
+      "intro": "Doom was not born with powers. He learned them, built them or took them. Each one below says whether the films and trailers have shown it, or whether it only comes from the comics.",
+      "paragraphs": [],
+      "bullets": [
+        "1 Comics only so far 1. Genius mind Scientist, inventor, body swapper",
+        "2 Hinted on screen 2. Sorcery Spells, demons, other dimensions",
+        "3 Hinted on screen 3. Control of machines Wakes an army of Sentinels",
+        "4 Seen on screen 4. Armor and strength Stops Thor's axe with his fingers",
+        "5 Seen on screen 5. Energy blasts A green beam sends Thor flying",
+        "6 Seen on screen 6. King of Latveria A whole country, and its army",
+        "7 Comics only so far 7. Flight Jets built into the armor"
+      ],
+      "links": [
+        {
+          "label": "1",
+          "href": "#power-mind"
+        },
+        {
+          "label": "Comics only so far 1. Genius mind Scientist, inventor, body swapper",
+          "href": "#power-mind"
+        },
+        {
+          "label": "2",
+          "href": "#power-sorcery"
+        },
+        {
+          "label": "Hinted on screen 2. Sorcery Spells, demons, other dimensions",
+          "href": "#power-sorcery"
+        },
+        {
+          "label": "3",
+          "href": "#power-machines"
+        },
+        {
+          "label": "Hinted on screen 3. Control of machines Wakes an army of Sentinels",
+          "href": "#power-machines"
+        },
+        {
+          "label": "4",
+          "href": "#power-armor"
+        },
+        {
+          "label": "Seen on screen 4. Armor and strength Stops Thor's axe with his fingers",
+          "href": "#power-armor"
+        },
+        {
+          "label": "5",
+          "href": "#power-blasts"
+        },
+        {
+          "label": "Seen on screen 5. Energy blasts A green beam sends Thor flying",
+          "href": "#power-blasts"
+        },
+        {
+          "label": "6",
+          "href": "#power-latveria"
+        },
+        {
+          "label": "Seen on screen 6. King of Latveria A whole country, and its army",
+          "href": "#power-latveria"
+        },
+        {
+          "label": "7",
+          "href": "#power-flight"
+        },
+        {
+          "label": "Comics only so far 7. Flight Jets built into the armor",
+          "href": "#power-flight"
+        }
+      ],
+      "images": [
+        "/media/doom/doom-figure.avif"
+      ],
+      "subsections": [
+        {
+          "heading": "Genius mind",
+          "id": "power-mind",
+          "paragraphs": [
+            "Mask",
+            "Comics only so far"
+          ],
+          "bullets": [],
+          "links": [],
+          "subsections": [
+            {
+              "heading": "In the films and trailers",
+              "id": null,
+              "paragraphs": [
+                "The trailers have not shown his inventions or a body swap."
+              ],
+              "bullets": [],
+              "links": []
+            },
+            {
+              "heading": "In the comics",
+              "id": null,
+              "paragraphs": [
+                "One of the smartest people alive. He builds robot doubles called Doombots, and he built a time machine in his very first issue. Aliens called the Ovoids also taught him to swap bodies with someone by looking them in the eye."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Wikipedia: Doctor Doom",
+                  "href": "https://en.wikipedia.org/wiki/Doctor_Doom"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Sorcery",
+          "id": "power-sorcery",
+          "paragraphs": [
+            "Raised hand",
+            "Hinted on screen"
+          ],
+          "bullets": [],
+          "links": [],
+          "subsections": [
+            {
+              "heading": "In the films and trailers",
+              "id": null,
+              "paragraphs": [
+                "Some 2026 credit scenes point to magic. They are spoilers, so they stay closed in the “Who is Doctor Doom?” part above."
+              ],
+              "bullets": [],
+              "links": []
+            },
+            {
+              "heading": "In the comics",
+              "id": null,
+              "paragraphs": [
+                "His mother was a witch. He trained with monks in Tibet and later with Morgan le Fay. His spells can throw and soak up energy, heal, call demons and open ways to other dimensions. Doctor Strange has said Doom could be Sorcerer Supreme."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Wikipedia: Doctor Doom",
+                  "href": "https://en.wikipedia.org/wiki/Doctor_Doom"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Control of machines",
+          "id": "power-machines",
+          "paragraphs": [
+            "Raised gauntlet",
+            "Hinted on screen"
+          ],
+          "bullets": [],
+          "links": [],
+          "subsections": [
+            {
+              "heading": "In the films and trailers",
+              "id": null,
+              "paragraphs": [
+                "He strikes the ground and fallen Sentinels, giant robots built to hunt mutants, rise again. The trailer does not say if that is technology or magic.",
+                "Comic Basics: August trailer"
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Comic Basics: August trailer",
+                  "href": "https://www.comicbasics.com/hell-answers-to-me-for-i-am-doom-avengers-doomsday-trailer-reveals-thors-brutal-defeat-at-d23/"
+                }
+              ]
+            },
+            {
+              "heading": "In the comics",
+              "id": null,
+              "paragraphs": [
+                "He can control machines with his mind. The word for it is technopathy. He uses it to command his Doombots."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "The Direct: Doom's powers",
+                  "href": "https://thedirect.com/article/avengers-doomsday-doctor-doom-powers-threat"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Armor and strength",
+          "id": "power-armor",
+          "paragraphs": [
+            "Chest armor",
+            "Seen on screen"
+          ],
+          "bullets": [],
+          "links": [],
+          "subsections": [
+            {
+              "heading": "In the films and trailers",
+              "id": null,
+              "paragraphs": [
+                "He stops Stormbreaker, Thor's axe, with his fingers and does not move. We do not know yet if that is strength, a force field or magic.",
+                "Gizmodo: final trailer"
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Gizmodo: final trailer",
+                  "href": "https://gizmodo.com/everything-we-noticed-in-the-final-trailer-for-avengers-doomsday-2000843986"
+                }
+              ]
+            },
+            {
+              "heading": "In the comics",
+              "id": null,
+              "paragraphs": [
+                "The suit is close to unbreakable and makes him strong enough to fight the Thing. Its force field stops almost any attack, but he cannot attack through it while it is up."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "CBR: Doom's armor",
+                  "href": "https://www.cbr.com/dr-doom-body-armor-weird-facts/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Energy blasts",
+          "id": "power-blasts",
+          "paragraphs": [
+            "Lowered gauntlet",
+            "Seen on screen"
+          ],
+          "bullets": [],
+          "links": [],
+          "subsections": [
+            {
+              "heading": "In the films and trailers",
+              "id": null,
+              "paragraphs": [
+                "Right after he blocks Stormbreaker, he hits Thor with a beam of green energy and throws him back.",
+                "Variety: August trailer"
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Variety: August trailer",
+                  "href": "https://au.variety.com/2026/film/news/avengers-doomsday-trailer-d23-39418/"
+                }
+              ]
+            },
+            {
+              "heading": "In the comics",
+              "id": null,
+              "paragraphs": [
+                "The armor has lasers, a small blaster in one finger, and a shock for anyone who grabs him."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "BGR: five armor abilities",
+                  "href": "https://www.bgr.com/2223949/doctor-doom-armor-abilities-avengers-doomsday-villain/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "King of Latveria",
+          "id": "power-latveria",
+          "paragraphs": [
+            "Cloak",
+            "Seen on screen"
+          ],
+          "bullets": [],
+          "links": [],
+          "subsections": [
+            {
+              "heading": "In the films and trailers",
+              "id": null,
+              "paragraphs": [
+                "Latveria has an empty seat at Sue Storm's world council in The Fantastic Four: First Steps. The final trailer shows Doom in a palace with followers.",
+                "SlashFilm: the empty seat Gizmodo: the palace"
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "SlashFilm: the empty seat",
+                  "href": "https://www.slashfilm.com/1922928/doctor-doom-easter-egg-the-fantastic-four-first-steps-explained"
+                },
+                {
+                  "label": "Gizmodo: the palace",
+                  "href": "https://gizmodo.com/everything-we-noticed-in-the-final-trailer-for-avengers-doomsday-2000843986"
+                }
+              ]
+            },
+            {
+              "heading": "In the comics",
+              "id": null,
+              "paragraphs": [
+                "No spell needed for this one. He is the absolute ruler of Latveria, so its money, army and laws are his. As head of state he also has diplomatic immunity, so other countries can rarely put him on trial."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Wikipedia: Doctor Doom",
+                  "href": "https://en.wikipedia.org/wiki/Doctor_Doom"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Flight",
+          "id": "power-flight",
+          "paragraphs": [
+            "Boots",
+            "Comics only so far"
+          ],
+          "bullets": [],
+          "links": [],
+          "subsections": [
+            {
+              "heading": "In the films and trailers",
+              "id": null,
+              "paragraphs": [
+                "We have found no trailer shot of him flying."
+              ],
+              "bullets": [],
+              "links": []
+            },
+            {
+              "heading": "In the comics",
+              "id": null,
+              "paragraphs": [
+                "Jets carry him. Early comics put a pair on his waist and later ones moved them to his back. When he took over the Iron Man name, they were in his boots."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "CBR: Doom's armor",
+                  "href": "https://www.cbr.com/dr-doom-body-armor-weird-facts/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How strong is he?",
+          "id": null,
+          "paragraphs": [
+            "In the comics, he has three times taken a power far bigger than his own. This is all from the comics, not the films."
+          ],
+          "bullets": [],
+          "links": [],
+          "subsections": [
+            {
+              "heading": "He steals the Silver Surfer's power",
+              "id": null,
+              "paragraphs": [
+                "1966",
+                "Doom invites the Surfer to his castle, hooks him up to a machine and drains his cosmic power. Then he takes the board too.",
+                "How he loses it (spoiler)",
+                "Galactus had locked the Surfer's power to Earth. Doom flies too far up, hits that barrier and the power is gone.",
+                "Fantastic Four #57 to #60 Marvel: the stolen board"
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Marvel: the stolen board",
+                  "href": "https://www.marvel.com/articles/comics/what-happened-when-doctor-doom-stole-the-silver-surfer-s-board"
+                }
+              ]
+            },
+            {
+              "heading": "He steals the Beyonder's power",
+              "id": null,
+              "paragraphs": [
+                "1985",
+                "The Beyonder is a being so strong he builds a planet just to watch heroes and villains fight on it. Doom takes that power for himself.",
+                "How he loses it (spoiler)",
+                "Doom cannot keep it under control. The Beyonder, hiding inside the villain Klaw, takes it back.",
+                "Secret Wars #10 to #12 Wikipedia: Secret Wars"
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Wikipedia: Secret Wars",
+                  "href": "https://en.wikipedia.org/wiki/Secret_Wars"
+                }
+              ]
+            },
+            {
+              "heading": "He becomes God Emperor",
+              "id": null,
+              "paragraphs": [
+                "2015",
+                "The multiverse dies. Doom takes the power of the Beyonders, saves the last pieces of it, and joins them into one planet called Battleworld. He rules it as a god.",
+                "How he loses it (spoiler)",
+                "Reed Richards makes him admit that Reed would have done better with the power. It passes to Reed, and Battleworld ends.",
+                "Secret Wars (2015) #1 to #9 Wikipedia: Secret Wars (2015)"
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Wikipedia: Secret Wars (2015)",
+                  "href": "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "His weakness is pride",
+          "id": null,
+          "paragraphs": [
+            "In college, Reed Richards told him the numbers for his machine were slightly off. Doom would not listen. The machine blew up, scarred his face, and he blamed Reed.",
+            "That grudge has cost him ever since. He needs to win, and he needs Reed to see it. So he stops to gloat when he should finish the job.",
+            "SlashFilm: the feud with Reed ComicBook.com: his ego"
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "SlashFilm: the feud with Reed",
+              "href": "https://www.slashfilm.com/2070202/reed-richards-doctor-doom-feud-explained"
+            },
+            {
+              "label": "ComicBook.com: his ego",
+              "href": "https://comicbook.com/comics/news/doctor-doom-just-revealed-his-biggest-weaknes-which-must-be-in-the-mcu/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "origin",
+      "heading": "His backstory in the comics",
+      "intro": "This is the comics version, and the film version may be different. Doom first appeared in 1962. His full origin came two years later, in Fantastic Four Annual #2, and later comics added to it. Wikipedia",
+      "paragraphs": [
+        "Confirmed for the film: this Doom is a father who lost a child. That is not part of the origin above."
+      ],
+      "bullets": [],
+      "links": [
+        {
+          "label": "Read the fan theories",
+          "href": "#theories"
+        },
+        {
+          "label": "Source: 9to5Marvel, 12 Nov 2026",
+          "href": "https://www.9to5marvel.com/doctor-doom-gothic-russo-avengers-doomsday/"
+        }
+      ],
+      "subsections": [
+        {
+          "heading": "He loses both parents",
+          "id": null,
+          "paragraphs": [
+            "Latveria",
+            "Victor von Doom is born to a Romani family in Latveria, a small kingdom with a cruel baron. His mother, Cynthia, is a witch. She dies when he is very young.",
+            "His father, Werner, is a healer. When he cannot save the baron's wife, he has to run. He takes Victor into the freezing wild and dies of the cold.",
+            "Comics differ. How Cynthia dies changes. In Books of Doom, she summons a demon she cannot control.",
+            "Wikipedia Nerdist Inverse"
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "Wikipedia",
+              "href": "https://en.wikipedia.org/wiki/Doctor_Doom"
+            },
+            {
+              "label": "Nerdist",
+              "href": "https://nerdist.com/article/doctor-doom-complete-marvel-comics-history/"
+            },
+            {
+              "label": "Inverse",
+              "href": "https://www.inverse.com/entertainment/doctor-doom-mravel-comics-history-origin-explained"
+            }
+          ]
+        },
+        {
+          "heading": "He meets Reed Richards",
+          "id": null,
+          "paragraphs": [
+            "Empire State University",
+            "Victor grows up to be a brilliant inventor and wins a scholarship in America. There he meets the one student as clever as he is: Reed Richards, who will later lead the Fantastic Four.",
+            "Wikipedia Nerdist"
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "Wikipedia",
+              "href": "https://en.wikipedia.org/wiki/Doctor_Doom"
+            },
+            {
+              "label": "Nerdist",
+              "href": "https://nerdist.com/article/doctor-doom-complete-marvel-comics-history/"
+            }
+          ]
+        },
+        {
+          "heading": "The machine blows up",
+          "id": null,
+          "paragraphs": [
+            "The lab",
+            "Victor believes his mother's soul is trapped in Hell. He builds a machine to reach her. Reed spots a mistake in the plans, but Victor is too proud to listen.",
+            "The machine explodes and scars his face. The university throws him out. He blames Reed.",
+            "Comics differ. The size of the scar changes. Artist Jack Kirby, who helped create Doom, pictured one tiny mark that Victor could not bear to see.",
+            "Wikipedia Nerdist SlashFilm"
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "Wikipedia",
+              "href": "https://en.wikipedia.org/wiki/Doctor_Doom"
+            },
+            {
+              "label": "Nerdist",
+              "href": "https://nerdist.com/article/doctor-doom-complete-marvel-comics-history/"
+            },
+            {
+              "label": "SlashFilm",
+              "href": "https://www.slashfilm.com/2328174/doctor-doom-marvel-character-explained/"
+            }
+          ]
+        },
+        {
+          "heading": "He puts on the mask",
+          "id": null,
+          "paragraphs": [
+            "Tibet",
+            "Monks take him in and teach him magic. With their help he makes a suit of armor and an iron mask. From then on he calls himself Doctor Doom.",
+            "Comics differ. In John Byrne's 1985 comic, Victor puts the mask on while the metal is still hot. That ruins his face, not the explosion.",
+            "Wikipedia Inverse SlashFilm"
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "Wikipedia",
+              "href": "https://en.wikipedia.org/wiki/Doctor_Doom"
+            },
+            {
+              "label": "Inverse",
+              "href": "https://www.inverse.com/entertainment/doctor-doom-mravel-comics-history-origin-explained"
+            },
+            {
+              "label": "SlashFilm",
+              "href": "https://www.slashfilm.com/2328174/doctor-doom-marvel-character-explained/"
+            }
+          ]
+        },
+        {
+          "heading": "He takes the throne",
+          "id": null,
+          "paragraphs": [
+            "The film's Doom, not a comics panel",
+            "Latveria again",
+            "Doom goes home, throws out the baron and makes himself ruler. The boy who had to run from Latveria now owns it.",
+            "He cares about his people, but nobody is allowed to tell him no.",
+            "Comics differ. Some tellings say he kills the baron. Others only say he leads a revolution.",
+            "Wikipedia Nerdist Inverse"
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "Wikipedia",
+              "href": "https://en.wikipedia.org/wiki/Doctor_Doom"
+            },
+            {
+              "label": "Nerdist",
+              "href": "https://nerdist.com/article/doctor-doom-complete-marvel-comics-history/"
+            },
+            {
+              "label": "Inverse",
+              "href": "https://www.inverse.com/entertainment/doctor-doom-mravel-comics-history-origin-explained"
+            }
+          ],
+          "images": [
+            "/images/doom/doom-throne-hall.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theories",
+      "heading": "His speculated backstory",
+      "intro": "Fan theories only. None of them is confirmed. Each one comes with the case for it and the case against it.",
+      "paragraphs": [],
+      "bullets": [],
+      "links": [],
+      "subsections": [
+        {
+          "heading": "Why does he have Tony Stark's face?",
+          "id": null,
+          "paragraphs": [
+            "Three answers, and they cannot all be right.",
+            "He is inside Tony's body",
+            "Doom moved his own mind into Tony Stark's body, to stop Tony's universe from falling apart.",
+            "Why people think so",
+            "What speaks against it",
+            "He is the boy the Starks never adopted",
+            "In one universe, the Starks adopt a baby from Latveria and he grows up as Tony. In another, the same baby stays home and becomes Doom.",
+            "Why people think so",
+            "What speaks against it",
+            "They only look alike",
+            "Two men from two universes share a face, and that is all there is to it.",
+            "Why people think so",
+            "What speaks against it"
+          ],
+          "bullets": [
+            "Deadpool & Wolverine says a universe can depend on one person, its anchor being. Fans think Tony was that person for the main Marvel universe.",
+            "Doom has done it in print. In What If? Iron Man: Demon in an Armor (2010) he swaps minds with Tony.",
+            "Marvel has never said that Tony was an anchor being. Asked about it, Kevin Feige did not say yes or no.",
+            "In the comics, Tony really is adopted. Howard and Maria Stark had another son, Arno.",
+            "Fans also point to Iron Man 2, where Howard calls Tony his greatest creation.",
+            "This would make Doom another version of Tony. Asked if he is one, Feige said: “The answer is no. He's Victor Von Doom.”",
+            "It has happened before. Chris Evans plays both Steve Rogers and Johnny Storm. Feige used that same example when he said Doom is not Tony.",
+            "Joe Russo was asked why they look the same. He said: “It will all make sense when you watch the movies.” That sounds like there is a reason."
+          ],
+          "links": [
+            {
+              "label": "Tom's Guide, 11 Jun 2026",
+              "href": "https://www.yahoo.com/entertainment/movies/articles/5-best-avengers-doomsday-theories-073000234.html"
+            },
+            {
+              "label": "The comic, SlashFilm",
+              "href": "https://www.slashfilm.com/2110828/tony-stark-doctor-doom-marvel-comics-infamous-iron-man/"
+            },
+            {
+              "label": "Feige's answer, Inverse, 18 Mar 2025",
+              "href": "https://www.inverse.com/entertainment/avengers-doomsday-tony-stark-doctor-doom-anchor-being-theory"
+            },
+            {
+              "label": "JustWatch, 19 Feb 2026",
+              "href": "https://guides.justwatch.com/uk/adoption-theory-why-robert-downey-jr-back-avengers-doomsday"
+            },
+            {
+              "label": "The comics, Wikipedia",
+              "href": "https://en.wikipedia.org/wiki/Howard_Stark"
+            },
+            {
+              "label": "Empire quotes, via ComicBookMovie, 12 Nov 2026",
+              "href": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-filmmakers-reveal-doctor-dooms-tragic-past-and-confirm-whether-hes-a-tony-stark-variant-a230962"
+            },
+            {
+              "label": "Empire quotes, via ComicBookMovie, 12 Nov 2026",
+              "href": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-filmmakers-reveal-doctor-dooms-tragic-past-and-confirm-whether-hes-a-tony-stark-variant-a230962"
+            },
+            {
+              "label": "Joe Russo, via GamesRadar",
+              "href": "https://www.gamesradar.com/entertainment/marvel-movies/doctor-doom-and-tony-stark-looking-the-same-will-all-make-sense-when-you-see-avengers-doomsday-says-joe-russo/"
+            }
+          ]
+        },
+        {
+          "heading": "How did he lose his child?",
+          "id": null,
+          "paragraphs": [
+            "“Everything he loved was taken from him.”",
+            "Sue Storm, about Victor, in the Avengers: Doomsday trailer",
+            "His wife and son died in an incursion",
+            "An incursion is when two universes crash into each other. Fans think one of them took his family.",
+            "Why people think so",
+            "What speaks against it"
+          ],
+          "bullets": [
+            "The loss itself is real. Director Joe Russo said: “He has lost a child.”",
+            "While Sue speaks in the trailer, Doom looks up at a tapestry of a woman and a child.",
+            "Marvel has not said how the child died.",
+            "The tapestry may show Doom himself as a boy, with his mother. In the comics, losing her is what starts his story."
+          ],
+          "links": [
+            {
+              "label": "Empire quotes, via ComicBookMovie, 12 Nov 2026",
+              "href": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-filmmakers-reveal-doctor-dooms-tragic-past-and-confirm-whether-hes-a-tony-stark-variant-a230962"
+            },
+            {
+              "label": "SYFY Wire, 17 Aug 2026",
+              "href": "https://www.syfy.com/syfy-wire/new-avengers-doomsday-footage-hints-at-doctor-doom-motivation"
+            },
+            {
+              "label": "Inverse, 17 Aug 2026",
+              "href": "https://www.inverse.com/entertainment/mcu-doom-origin-reboot-theory-steve-rogers"
+            }
+          ]
+        },
+        {
+          "heading": "What happened to his own universe?",
+          "id": null,
+          "paragraphs": [
+            "It is gone, and he blames the Avengers",
+            "The time travel in Avengers: Endgame set off the incursion that ended his world.",
+            "Why people think so",
+            "What speaks against it",
+            "or",
+            "It survived, and the Fantastic Four live in it",
+            "Doom comes from Earth-828, the same world as Reed and Sue, so his home was not destroyed.",
+            "Why people think so",
+            "What speaks against it"
+          ],
+          "bullets": [
+            "In the trailer Doom tells the heroes they have “lived stolen lives” and must give them back.",
+            "Reed stands in the wreckage and asks him: “Victor, did you do this?”",
+            "Nothing on screen shows how their trip could have reached his world. Inverse says the idea needs “a lot of finagling” to work.",
+            "In The Fantastic Four: First Steps, Sue speaks to a room of world leaders. The seat marked Latveria is empty.",
+            "In the trailer Sue talks about Victor like someone she knew before. She says he used to be kind.",
+            "An empty seat only proves that the country is there. It does not prove that this Doom rules it.",
+            "We found no Marvel statement that names his universe."
+          ],
+          "links": [
+            {
+              "label": "Inverse, 17 Aug 2026",
+              "href": "https://www.inverse.com/entertainment/mcu-doom-origin-reboot-theory-steve-rogers"
+            },
+            {
+              "label": "Trailer shots, Laughing Place",
+              "href": "https://www.laughingplace.com/entertainment/breaking-down-the-avengers-doomsday-sdcc-trailer/"
+            },
+            {
+              "label": "SlashFilm, 26 Jul 2025",
+              "href": "https://www.slashfilm.com/1922928/doctor-doom-easter-egg-the-fantastic-four-first-steps-explained"
+            },
+            {
+              "label": "Trailer shots, Laughing Place",
+              "href": "https://www.laughingplace.com/entertainment/breaking-down-the-avengers-doomsday-sdcc-trailer/"
+            }
+          ]
+        },
+        {
+          "heading": "Did Franklin Richards fix his scarred face?",
+          "id": null,
+          "paragraphs": [
+            "Open this theory Close this theory Spoils The Fantastic Four: First Steps",
+            "A child gave him that face",
+            "Doom was scarred, as he is in the comics. He got Franklin Richards to heal him, and the new face was Tony Stark's.",
+            "Why people think so",
+            "What speaks against it"
+          ],
+          "bullets": [
+            "At the end of First Steps, baby Franklin brings his mother back to life.",
+            "In the credit scene he is four. He reaches for the face of a visitor in a green cloak, who has a metal mask with him.",
+            "In the comic Secret Wars (2015), Franklin's father Reed heals Doom's face.",
+            "The scene never shows the visitor's face, so we do not know if there are any scars.",
+            "Nothing explains why Franklin would choose Tony Stark. He has never met him on screen."
+          ],
+          "links": [
+            {
+              "label": "Tom's Guide, 11 Jun 2026",
+              "href": "https://www.yahoo.com/entertainment/movies/articles/5-best-avengers-doomsday-theories-073000234.html"
+            },
+            {
+              "label": "The scene, SlashFilm",
+              "href": "https://www.slashfilm.com/1920492/the-fantastic-four-first-steps-post-credits-scenes-explained"
+            },
+            {
+              "label": "The comic, Book Riot",
+              "href": "https://bookriot.com/beginning-doom-secret-wars-hubris/"
+            }
+          ]
+        },
+        {
+          "heading": "What does he want from the heroes?",
+          "id": null,
+          "paragraphs": [
+            "These four start from an ending or a credit scene, so they stay closed until you open them."
+          ],
+          "bullets": [],
+          "links": [],
+          "subsections": [
+            {
+              "heading": "Franklin's power",
+              "id": null,
+              "paragraphs": [
+                "Franklin's power Spoils The Fantastic Four: First Steps Open Close",
+                "He needs a child who can change reality",
+                "Doom wants Franklin to build him a new world. Or he holds Franklin so that Reed has to help him.",
+                "Why people think so",
+                "What speaks against it"
+              ],
+              "bullets": [
+                "Galactus wanted Franklin for his power, and Franklin then brought Sue back to life. In the credit scene Doom is alone with him.",
+                "In the comics, Franklin can make whole universes.",
+                "The boy is calm in that scene, and we do not see Doom take him. In the trailer, Franklin is in Johnny Storm's arms."
+              ],
+              "links": [
+                {
+                  "label": "ScreenRant, 10 Aug 2025",
+                  "href": "https://screenrant.com/avengers-doomsday-doctor-doom-franklin-richards-theories/"
+                },
+                {
+                  "label": "The scene, SlashFilm",
+                  "href": "https://www.slashfilm.com/1920492/the-fantastic-four-first-steps-post-credits-scenes-explained"
+                },
+                {
+                  "label": "Trailer shots, Laughing Place",
+                  "href": "https://www.laughingplace.com/entertainment/breaking-down-the-avengers-doomsday-sdcc-trailer/"
+                }
+              ]
+            },
+            {
+              "heading": "Wanda's magic and Battleworld",
+              "id": null,
+              "paragraphs": [
+                "Wanda's magic and Battleworld Spoils VisionQuest Open Close",
+                "Her magic will build his new world",
+                "Battleworld is a planet that Doom rules in the comics, made from pieces of dead universes.",
+                "Why people think so",
+                "What speaks against it"
+              ],
+              "bullets": [
+                "In the last scene of VisionQuest he wakes Wanda and says: “Your powers will be mine.”",
+                "In WandaVision she turned a whole town into her own world.",
+                "In the comic The Children's Crusade, Doom does take her powers for himself.",
+                "He does not say what he wants her powers for.",
+                "In the comics he builds Battleworld with the power of the Beyonders, not with Wanda's."
+              ],
+              "links": [
+                {
+                  "label": "The Direct, 16 Nov 2026",
+                  "href": "https://thedirect.com/article/avengers-doomsday-doctor-doom-scarlet-witch-battleworld"
+                },
+                {
+                  "label": "The scene, Mary & Blake",
+                  "href": "https://maryandblake.com/visionquest-wanda-doctor-doom-ending-explained/"
+                },
+                {
+                  "label": "The Children's Crusade",
+                  "href": "https://en.wikipedia.org/wiki/Avengers:_The_Children%27s_Crusade"
+                },
+                {
+                  "label": "Secret Wars (2015)",
+                  "href": "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)"
+                }
+              ]
+            },
+            {
+              "heading": "A collection of powers",
+              "id": null,
+              "paragraphs": [
+                "A collection of powers Spoils Avengers: Endgame Encore and VisionQuest Open Close",
+                "He is taking heroes one by one",
+                "Doom gathers the strongest people he can find, so that he can rule whatever is left of the multiverse.",
+                "Why people think so",
+                "What speaks against it"
+              ],
+              "bullets": [
+                "In Endgame Encore he tells Bruce Banner that he is there to “collect” him. In VisionQuest he goes to Wanda.",
+                "The round clasps on his cloak look like the symbols of Captain Marvel and Thor. Some fans call them trophies.",
+                "In the comic Secret Wars (1984) he steals the Beyonder's power.",
+                "Marvel has not said why he wants Banner. 9to5Marvel calls the idea its “best reading of the comics”, not a fact.",
+                "The clasps are only a guess from costume photos and trailer shots."
+              ],
+              "links": [
+                {
+                  "label": "9to5Marvel, 31 Oct 2026",
+                  "href": "https://www.9to5marvel.com/why-is-doctor-doom-collecting-heroes-avengers-doomsday/"
+                },
+                {
+                  "label": "Endgame Encore, Wikipedia",
+                  "href": "https://en.wikipedia.org/wiki/Avengers:_Endgame_Encore"
+                },
+                {
+                  "label": "The clasps, SYFY Wire, 20 Aug 2026",
+                  "href": "https://www.syfy.com/syfy-wire/doctor-doom-cloak-fasteners-in-avengers-doomsday-explored"
+                },
+                {
+                  "label": "Secret Wars (1984)",
+                  "href": "https://en.wikipedia.org/wiki/Secret_Wars"
+                }
+              ]
+            },
+            {
+              "heading": "Steve Rogers and the “stolen lives”",
+              "id": null,
+              "paragraphs": [
+                "Steve Rogers and the “stolen lives” Spoils Avengers: Endgame and Endgame Encore Open Close",
+                "Steve took a life that was not his",
+                "Steve stayed in the past with Peggy. Fans think this broke the multiverse, and that Doom wants him to pay for it.",
+                "Why people think so",
+                "What speaks against it"
+              ],
+              "bullets": [
+                "The trailers show Steve as a father while Doom talks about “stolen lives”.",
+                "Endgame Encore adds a visit from Loki to Steve and Peggy. Director Anthony Russo said of that moment: “That's where Doomsday is born.”",
+                "Doom says “all of you”, not only Steve. Another theory says he means everyone the Avengers brought back after Thanos.",
+                "The directors and the writers of Endgame did not agree on whether Steve made a new timeline at all."
+              ],
+              "links": [
+                {
+                  "label": "LADbible, 9 Dec 2026",
+                  "href": "https://www.ladbible.com/entertainment/film/avengers-doomsday-rumours-theories-611847-20261209"
+                },
+                {
+                  "label": "Anthony Russo, via Nerdist, 25 Sep 2026",
+                  "href": "https://nerdist.com/article/steve-rogers-going-back-in-time-causes-avengers-doomsday-anthony-russo/"
+                },
+                {
+                  "label": "The other theory, SuperHeroHype, 30 Jul 2026",
+                  "href": "https://www.superherohype.com/news/682692-avengers-doomsday-doctor-doom-theory-steve-child"
+                },
+                {
+                  "label": "The timeline, SlashFilm, 15 Feb 2021",
+                  "href": "https://www.slashfilm.com/avengers-endgame-timeline-steve-rogers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Already ruled out",
+          "id": null,
+          "paragraphs": [
+            "Kevin Feige said no in November 2026.",
+            "Joe Russo in December 2026: “Robert Downey is the only Victor von Doom in the film.”"
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "Empire quotes, via ComicBookMovie, 12 Nov 2026",
+              "href": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-filmmakers-reveal-doctor-dooms-tragic-past-and-confirm-whether-hes-a-tony-stark-variant-a230962"
+            },
+            {
+              "label": "Gizmodo, 8 Dec 2026",
+              "href": "https://gizmodo.com/we-now-have-one-fact-about-doctor-doom-in-avengers-doomsday-2000850038"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trailers",
+      "heading": "What the trailers show",
+      "intro": "His own words, in the order Marvel released them. Official trailers only, no leaks.",
+      "paragraphs": [
+        "“Hell answers to me. For I am Doom.”",
+        "Special Look, 14 August 2026. Thor has just told Doom that he will beg for hell. This is the reply. Sources: Consequence Variety"
+      ],
+      "bullets": [],
+      "links": [
+        {
+          "label": "Consequence",
+          "href": "https://consequence.net/2026/08/avengers-doomsday-trailer-d23-doctor-doom/"
+        },
+        {
+          "label": "Variety",
+          "href": "https://au.variety.com/2026/film/global/avengers-doomsday-trailer-d23-39418/"
+        }
+      ],
+      "images": [
+        "/images/doom/doom-sorcery.webp"
+      ],
+      "subsections": [
+        {
+          "heading": "Official trailer",
+          "id": null,
+          "paragraphs": [
+            "20 July 2026",
+            "Watch on YouTube, 2:26",
+            "“Something’s coming. Something we may not be able to deter. Before this day is done, we shall be faced with an unthinkable decision.”",
+            "His voice opens the trailer. Sources: TechRadar GamesRadar"
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "Watch on YouTube, 2:26",
+              "href": "https://www.youtube.com/watch?v=irVNGjRFZGk"
+            },
+            {
+              "label": "TechRadar",
+              "href": "https://www.techradar.com/news/live/avengers-doomsday-official-trailer-breakdown"
+            },
+            {
+              "label": "GamesRadar",
+              "href": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-trailer-breakdown-marvel-mcu/"
+            }
+          ],
+          "times": [
+            "2026-07-20"
+          ]
+        },
+        {
+          "heading": "Special Look",
+          "id": null,
+          "paragraphs": [
+            "14 August 2026",
+            "Watch on YouTube, 2:10",
+            "“All of you have lived stolen lives. But now you must give them back.”",
+            "He says it to the heroes. The final trailer uses this line again. Sources: The Credits ClutchPoints"
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "Watch on YouTube, 2:10",
+              "href": "https://www.youtube.com/watch?v=X1aFkAkFASk"
+            },
+            {
+              "label": "The Credits",
+              "href": "https://www.motionpictures.org/2026/08/robert-downey-jr-s-dr-doom-finally-speaks-in-new-avengers-doomsday-trailer/"
+            },
+            {
+              "label": "ClutchPoints",
+              "href": "https://clutchpoints.com/entertainment/avengers-news-final-doomsday-trailer-fills-gaps-after-endgame"
+            }
+          ],
+          "times": [
+            "2026-08-14"
+          ]
+        },
+        {
+          "heading": "Final trailer",
+          "id": null,
+          "paragraphs": [
+            "23 November 2026",
+            "Watch on YouTube, 3:16",
+            "“Let’s get started.”",
+            "Then the Sentinels rise, and the heroes stand together to face them. Sources: ABC30 Gizmodo"
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "Watch on YouTube, 3:16",
+              "href": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
+            },
+            {
+              "label": "ABC30",
+              "href": "https://abc30.com/post/avengers-doomsday-final-trailer-reveals-steve-rogers-son-cyclops-iconic-men-line-epic-marvel-team/20070629/"
+            },
+            {
+              "label": "Gizmodo",
+              "href": "https://gizmodo.com/everything-we-noticed-in-the-final-trailer-for-avengers-doomsday-2000843986"
+            }
+          ],
+          "times": [
+            "2026-11-23"
+          ]
+        },
+        {
+          "heading": "What you see him do",
+          "id": null,
+          "paragraphs": [],
+          "bullets": [],
+          "links": [],
+          "subsections": [
+            {
+              "heading": "He stops Stormbreaker with two fingers",
+              "id": null,
+              "paragraphs": [
+                "Thor swings the axe that once cut into Thanos. Doom holds the blade still."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "TechRadar",
+                  "href": "https://www.techradar.com/news/live/avengers-doomsday-official-trailer-breakdown"
+                },
+                {
+                  "label": "Den of Geek",
+                  "href": "https://www.denofgeek.com/movies/avengers-doomsday-trailer-breakdown-doctor-doom-x-men-captain-america-returns/"
+                }
+              ]
+            },
+            {
+              "heading": "He blasts Thor away with green energy",
+              "id": null,
+              "paragraphs": [
+                "The Special Look shows more of the same fight. One green beam sends Thor flying."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Variety",
+                  "href": "https://au.variety.com/2026/film/global/avengers-doomsday-trailer-d23-39418/"
+                },
+                {
+                  "label": "Hypebeast",
+                  "href": "https://hypebeast.com/2026/8/disney-d23-mcu-robert-downey-jr-doctor-doom-unleashes-sentinels-explosive-new-avengers-doomsday-trailer-chris-evans-pedro-pascal-chris-hemsworth"
+                }
+              ]
+            },
+            {
+              "heading": "He raises an army of Sentinels",
+              "id": null,
+              "paragraphs": [
+                "Sentinels are the giant robots that hunt mutants in the X-Men films. Here they rise when Doom calls them."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "The Credits",
+                  "href": "https://www.motionpictures.org/2026/08/robert-downey-jr-s-dr-doom-finally-speaks-in-new-avengers-doomsday-trailer/"
+                },
+                {
+                  "label": "Variety",
+                  "href": "https://au.variety.com/2026/film/global/avengers-doomsday-trailer-d23-39418/"
+                }
+              ]
+            },
+            {
+              "heading": "He sits on a throne",
+              "id": null,
+              "paragraphs": [
+                "The Special Look opens on it, while Sue Storm talks about the man he used to be. ScreenRant calls it his Latverian throne."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "ScreenRant",
+                  "href": "https://screenrant.com/avengers-doomsday-trailers-released-watch-now/"
+                },
+                {
+                  "label": "VGTimes",
+                  "href": "https://vgtimes.com/movies-and-tv-series/164261-marvel-releases-a-new-special-look-at-avengers-doomsday-ahead-of-december-18-premiere.html"
+                }
+              ]
+            },
+            {
+              "heading": "Three masked figures stand with him",
+              "id": null,
+              "paragraphs": [
+                "You see them in the final trailer. Marvel calls them the Latverian Witches. The trailers do not show who is under the masks."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Gizmodo",
+                  "href": "https://gizmodo.com/everything-we-noticed-in-the-final-trailer-for-avengers-doomsday-2000843986"
+                },
+                {
+                  "label": "High On Films",
+                  "href": "https://www.highonfilms.com/avengers-doomsday-trailer-doctor-doom-major-mystery-revealed/"
+                },
+                {
+                  "label": "Dark Horizons",
+                  "href": "https://www.darkhorizons.com/avengers-doomsday-poster-teases-witches/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rivals",
+      "heading": "Who stands against him",
+      "intro": "33 announced actors, sorted by team. Being on this list means they are in the film. It does not say how big the part is. Names with a picture open a character page.",
+      "paragraphs": [
+        "The Haazareth",
+        "Three masked witches from Latveria: Emerald, Amethyst and Heliodor. Disney says they carry out his orders without question. Disney Parks Blog",
+        "The Sentinels",
+        "Giant robots, built to hunt mutants in the X-Men comics. In the final trailer he brings an army of them to life. Gizmodo",
+        "Sam Wilson's new team, as named in Empire magazine.",
+        "The team from Thunderbolts*.",
+        "Reed and Doom were close friends at university.",
+        "The team from the 20th Century Fox films.",
+        "The two nations from Black Panther: Wakanda Forever.",
+        "Announced, but not on one of the teams above.",
+        "Added after the first list",
+        "Marvel named 26 actors next to Robert Downey Jr. on 26 March 2025. These seven came later. Doctor Strange, Spider-Man, Scarlet Witch, Deadpool and Wolverine are not on Marvel's cast list.",
+        "Chris Evans",
+        "Variety",
+        "The first official teaser, December 2025.",
+        "Mabel Cadena",
+        "The Direct",
+        "Seen as Namora in the fourth teaser, January 2026.",
+        "Kathryn Newton",
+        "TheWrap",
+        "Her own video, 17 April 2026, the day after a trailer at CinemaCon showed Cassie.",
+        "Hayley Atwell",
+        "ComicBook.com",
+        "Marvel's San Diego Comic-Con panel, July 2026.",
+        "Hailee Steinfeld",
+        "Comic Book Movie",
+        "A video on social media, 22 November 2026.",
+        "Iman Vellani",
+        "SlashFilm",
+        "The last episode of Marvel's own countdown podcast, December 2026.",
+        "Alex Livinalli",
+        "Marvel",
+        "Named in the cast list on Marvel's film page.",
+        "Sources, checked 13 December 2026: First cast list, March 2025 (Disney) Cast list today (Marvel) Who plays who (Gulf News) Sam Wilson's team (SlashFilm) Reed and Doom (The Direct)"
+      ],
+      "bullets": [
+        "Sam Wilson / Captain America Anthony Mackie",
+        "Thor Chris Hemsworth",
+        "Scott Lang / Ant-Man Paul Rudd",
+        "Shang-Chi Simu Liu",
+        "Yelena Belova Florence Pugh",
+        "Bucky Barnes / Winter Soldier Sebastian Stan",
+        "Alexei Shostakov / Red Guardian David Harbour",
+        "John Walker / U.S. Agent Wyatt Russell",
+        "Ava Starr / Ghost Hannah John-Kamen",
+        "Bob Reynolds / Sentry Lewis Pullman",
+        "Reed Richards / Mister Fantastic Pedro Pascal",
+        "Sue Storm / Invisible Woman Vanessa Kirby",
+        "Johnny Storm / Human Torch Joseph Quinn",
+        "Ben Grimm / The Thing Ebon Moss-Bachrach",
+        "Shuri / Black Panther Letitia Wright",
+        "Namor Tenoch Huerta Mejía",
+        "Steve Rogers Chris Evans",
+        "Peggy Carter Hayley Atwell",
+        "Loki Tom Hiddleston",
+        "Cassie Lang Kathryn Newton",
+        "Kate Bishop Hailee Steinfeld",
+        "Kamala Khan / Ms. Marvel Iman Vellani"
+      ],
+      "links": [
+        {
+          "label": "Disney Parks Blog",
+          "href": "https://disneyparksblog.com/disney-experiences/avengers-doomsday-at-disney-parks/"
+        },
+        {
+          "label": "Gizmodo",
+          "href": "https://gizmodo.com/everything-we-noticed-in-the-final-trailer-for-avengers-doomsday-2000843986"
+        },
+        {
+          "label": "Sam Wilson / Captain America Anthony Mackie",
+          "href": "/characters/sam-wilson"
+        },
+        {
+          "label": "Thor Chris Hemsworth",
+          "href": "/characters/thor"
+        },
+        {
+          "label": "Scott Lang / Ant-Man Paul Rudd",
+          "href": "/characters/scott-lang"
+        },
+        {
+          "label": "Shang-Chi Simu Liu",
+          "href": "/characters/shang-chi"
+        },
+        {
+          "label": "Yelena Belova Florence Pugh",
+          "href": "/characters/yelena-belova"
+        },
+        {
+          "label": "Bucky Barnes / Winter Soldier Sebastian Stan",
+          "href": "/characters/bucky-barnes"
+        },
+        {
+          "label": "Alexei Shostakov / Red Guardian David Harbour",
+          "href": "/characters/red-guardian"
+        },
+        {
+          "label": "John Walker / U.S. Agent Wyatt Russell",
+          "href": "/characters/john-walker"
+        },
+        {
+          "label": "Ava Starr / Ghost Hannah John-Kamen",
+          "href": "/characters/ghost"
+        },
+        {
+          "label": "Bob Reynolds / Sentry Lewis Pullman",
+          "href": "/characters/sentry"
+        },
+        {
+          "label": "Reed Richards / Mister Fantastic Pedro Pascal",
+          "href": "/characters/reed-richards"
+        },
+        {
+          "label": "Sue Storm / Invisible Woman Vanessa Kirby",
+          "href": "/characters/sue-storm"
+        },
+        {
+          "label": "Johnny Storm / Human Torch Joseph Quinn",
+          "href": "/characters/johnny-storm"
+        },
+        {
+          "label": "Ben Grimm / The Thing Ebon Moss-Bachrach",
+          "href": "/characters/ben-grimm"
+        },
+        {
+          "label": "Shuri / Black Panther Letitia Wright",
+          "href": "/characters/shuri"
+        },
+        {
+          "label": "Namor Tenoch Huerta Mejía",
+          "href": "/characters/namor"
+        },
+        {
+          "label": "Steve Rogers Chris Evans",
+          "href": "/characters/steve-rogers"
+        },
+        {
+          "label": "Peggy Carter Hayley Atwell",
+          "href": "/characters/peggy-carter"
+        },
+        {
+          "label": "Loki Tom Hiddleston",
+          "href": "/characters/loki"
+        },
+        {
+          "label": "Cassie Lang Kathryn Newton",
+          "href": "/characters/cassie-lang"
+        },
+        {
+          "label": "Kate Bishop Hailee Steinfeld",
+          "href": "/characters/kate-bishop"
+        },
+        {
+          "label": "Kamala Khan / Ms. Marvel Iman Vellani",
+          "href": "/characters/kamala-khan"
+        },
+        {
+          "label": "Variety",
+          "href": "https://au.variety.com/2025/film/news/chris-evans-avengers-doomsday-teaser-captain-america-31395/"
+        },
+        {
+          "label": "The Direct",
+          "href": "https://thedirect.com/article/avengers-doomsday-mabel-cadena-actor-cast-listing"
+        },
+        {
+          "label": "TheWrap",
+          "href": "https://www.thewrap.com/creative-content/movies/kathryn-newton-avengers-doomsday-cast-cassie/"
+        },
+        {
+          "label": "ComicBook.com",
+          "href": "https://comicbook.com/movies/news/avengers-doomsday-officially-confirms-more-cast-members/"
+        },
+        {
+          "label": "Comic Book Movie",
+          "href": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-hailee-steinfeld-officially-announces-her-return-as-kate-bishop-a231138"
+        },
+        {
+          "label": "SlashFilm",
+          "href": "https://www.slashfilm.com/2342229/avengers-doomsday-cast-iman-vellani-ms-marvel-new-avengers-team/"
+        },
+        {
+          "label": "Marvel",
+          "href": "https://www.marvel.com/movies/avengers-doomsday"
+        },
+        {
+          "label": "First cast list, March 2025 (Disney)",
+          "href": "https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/"
+        },
+        {
+          "label": "Cast list today (Marvel)",
+          "href": "https://www.marvel.com/movies/avengers-doomsday"
+        },
+        {
+          "label": "Who plays who (Gulf News)",
+          "href": "https://gulfnews.com/entertainment/avengers-doomsday-cast-guide-every-actor-and-who-they-play-across-the-x-men-fantastic-four-and-wakanda-1.500777973"
+        },
+        {
+          "label": "Sam Wilson's team (SlashFilm)",
+          "href": "https://www.slashfilm.com/2316675/marvel-sam-wilson-avengers-roster-doomsday/"
+        },
+        {
+          "label": "Reed and Doom (The Direct)",
+          "href": "https://thedirect.com/article/avengers-doomsday-robert-downey-jr-doctor-doom-pedro-pascal-reed-richards-relationship"
+        }
+      ],
+      "images": [
+        "/images/doom/doomsday-heroes.webp",
+        "/media/thumbs/sam-wilson.webp",
+        "/media/thumbs/thor.webp",
+        "/media/thumbs/scott-lang.webp",
+        "/media/thumbs/shang-chi.webp",
+        "/media/thumbs/yelena-belova.webp",
+        "/media/thumbs/bucky-barnes.webp",
+        "/media/thumbs/red-guardian.webp",
+        "/media/thumbs/john-walker.webp",
+        "/media/thumbs/ghost.webp",
+        "/media/thumbs/sentry.webp",
+        "/media/thumbs/reed-richards.webp",
+        "/media/thumbs/sue-storm.webp",
+        "/media/thumbs/johnny-storm.webp",
+        "/media/thumbs/ben-grimm.webp",
+        "/media/thumbs/shuri.webp",
+        "/media/thumbs/namor.webp",
+        "/media/thumbs/steve-rogers.webp",
+        "/media/thumbs/peggy-carter.webp",
+        "/media/thumbs/loki.webp",
+        "/media/thumbs/cassie-lang.webp",
+        "/media/thumbs/kate-bishop.webp",
+        "/media/thumbs/kamala-khan.webp"
+      ],
+      "subsections": [
+        {
+          "heading": "On his side",
+          "id": null,
+          "paragraphs": [],
+          "bullets": [],
+          "links": []
+        },
+        {
+          "heading": "Avengers",
+          "id": null,
+          "paragraphs": [
+            "5"
+          ],
+          "bullets": [],
+          "links": []
+        },
+        {
+          "heading": "New Avengers",
+          "id": null,
+          "paragraphs": [
+            "6"
+          ],
+          "bullets": [],
+          "links": []
+        },
+        {
+          "heading": "Fantastic Four",
+          "id": null,
+          "paragraphs": [
+            "4"
+          ],
+          "bullets": [],
+          "links": []
+        },
+        {
+          "heading": "X-Men",
+          "id": null,
+          "paragraphs": [
+            "7"
+          ],
+          "bullets": [],
+          "links": []
+        },
+        {
+          "heading": "Wakanda and Talokan",
+          "id": null,
+          "paragraphs": [
+            "5"
+          ],
+          "bullets": [],
+          "links": []
+        },
+        {
+          "heading": "Others",
+          "id": null,
+          "paragraphs": [
+            "6"
+          ],
+          "bullets": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "legacy",
+      "heading": "Doom before this film",
+      "intro": "More than sixty years of comics, and three film actors before Robert Downey Jr.",
+      "paragraphs": [],
+      "bullets": [],
+      "links": [],
+      "subsections": [
+        {
+          "heading": "The comics to read first",
+          "id": null,
+          "paragraphs": [
+            "Start with Books of Doom. If you only have one evening, read Triumph and Torment, which is a single book. These are comics stories, not hints about the plot of the film.",
+            "See all our comic reading lists"
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "See all our comic reading lists",
+              "href": "/comics"
+            }
+          ],
+          "subsections": [
+            {
+              "heading": "Fantastic Four #5",
+              "id": null,
+              "paragraphs": [
+                "1962",
+                "1 issue",
+                "Writer",
+                "Stan Lee",
+                "Art",
+                "Jack Kirby",
+                "His first appearance: he takes Sue Storm hostage and sends the others back in time to steal Blackbeard’s treasure."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Marvel",
+                  "href": "https://www.marvel.com/comics/issue/13255/fantastic-four-1961-5"
+                },
+                {
+                  "label": "Wikipedia",
+                  "href": "https://en.wikipedia.org/wiki/Doctor_Doom"
+                }
+              ]
+            },
+            {
+              "heading": "Marvel Super Heroes Secret Wars",
+              "id": null,
+              "paragraphs": [
+                "1984 to 1985",
+                "12 issues",
+                "Writer",
+                "Jim Shooter",
+                "Art",
+                "Mike Zeck and Bob Layton",
+                "A being called the Beyonder makes heroes and villains fight on a far planet, and Doom decides to take the Beyonder’s power for himself.",
+                "How it ends (spoilers)",
+                "Doom does take the Beyonder’s power and calls himself the supreme being. He cannot control it, and he loses it all."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "EBSCO",
+                  "href": "https://www.ebsco.com/research-starters/literature-and-writing/secret-wars"
+                },
+                {
+                  "label": "Wikipedia",
+                  "href": "https://en.wikipedia.org/wiki/Secret_Wars"
+                }
+              ]
+            },
+            {
+              "heading": "Doctor Strange and Doctor Doom: Triumph and Torment",
+              "id": null,
+              "paragraphs": [
+                "1989",
+                "1 book",
+                "Writer",
+                "Roger Stern",
+                "Art",
+                "Mike Mignola and Mark Badger",
+                "Doom asks Doctor Strange to help him free his mother’s soul from Hell, which shows both his magic and the person behind the mask.",
+                "How it ends (spoilers)",
+                "Doom seems to trade Strange’s soul to Mephisto, the demon who holds his mother. She is horrified and turns her back on her son, and that is what frees her."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "SlashFilm",
+                  "href": "https://www.slashfilm.com/2324827/doctor-doom-doctor-strange-team-up-best-marvel-comics/"
+                },
+                {
+                  "label": "ScreenRant",
+                  "href": "https://screenrant.com/doctor-strange-saved-doctor-dooms-mom-marvel-comics/"
+                }
+              ]
+            },
+            {
+              "heading": "Books of Doom",
+              "id": null,
+              "paragraphs": [
+                "2005 to 2006",
+                "6 issues",
+                "Start here",
+                "Writer",
+                "Ed Brubaker",
+                "Art",
+                "Pablo Raimondi",
+                "His whole early life in one story, from a childhood in Latveria to the day he takes the country, so you need to know nothing before you open it."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Marvel",
+                  "href": "https://www.marvel.com/comics/series/850/books_of_doom_2005_2006"
+                },
+                {
+                  "label": "CBR",
+                  "href": "https://www.cbr.com/books-of-doom-6-review/"
+                }
+              ]
+            },
+            {
+              "heading": "Secret Wars",
+              "id": null,
+              "paragraphs": [
+                "2015 to 2016",
+                "9 issues",
+                "Writer",
+                "Jonathan Hickman",
+                "Art",
+                "Esad Ribić",
+                "The multiverse has ended, and Doom rules the pieces that are left, a planet called Battleworld, as its god.",
+                "How it ends (spoilers)",
+                "Reed Richards beats Doom and is given the power Doom held. He starts to rebuild the multiverse, and he heals Doom’s scarred face.",
+                "On our comics page, in Multiverse Saga Starters"
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "On our comics page, in Multiverse Saga Starters",
+                  "href": "/comics"
+                },
+                {
+                  "label": "Popverse",
+                  "href": "https://www.thepopverse.com/comics-marvel-secret-wars-1984-2015-ending-explained-ultimate-universe-god-emperor-doom-jonathan-hickman"
+                },
+                {
+                  "label": "Wikipedia",
+                  "href": "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)"
+                }
+              ]
+            },
+            {
+              "heading": "Infamous Iron Man",
+              "id": null,
+              "paragraphs": [
+                "2016 to 2017",
+                "12 issues",
+                "Writer",
+                "Brian Michael Bendis",
+                "Art",
+                "Alex Maleev",
+                "With Tony Stark in a coma, Doom takes over as Iron Man and tries to make up for his past. Read it after Secret Wars from 2015.",
+                "How it ends (spoilers)",
+                "The demon Mephisto has been working against Doom all along, to stop him from becoming a better man. Doom and Doctor Strange beat him together."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "SlashFilm",
+                  "href": "https://www.slashfilm.com/1798315/marvel-combined-doctor-doom-iron-man-before-avengers-doomsday"
+                },
+                {
+                  "label": "Wikipedia",
+                  "href": "https://en.wikipedia.org/wiki/Infamous_Iron_Man"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Doctor Doom on screen before Downey",
+          "id": null,
+          "paragraphs": [
+            "Live-action films only. Cartoons and games are not counted.",
+            "Sources:"
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "All four actors (Wikipedia)",
+              "href": "https://en.wikipedia.org/wiki/Doctor_Doom_in_other_media"
+            },
+            {
+              "label": "The 1994 film (Wikipedia)",
+              "href": "https://en.wikipedia.org/wiki/The_Fantastic_Four_(unreleased_film)"
+            },
+            {
+              "label": "The films compared (Comic Basics)",
+              "href": "https://www.comicbasics.com/every-live-action-dr-doom-ranked/"
+            }
+          ],
+          "subsections": [
+            {
+              "heading": "Joseph Culp",
+              "id": null,
+              "paragraphs": [
+                "1994",
+                "The Fantastic Four",
+                "Never officially released. A premiere was set for January 1994, then the film was pulled."
+              ],
+              "bullets": [],
+              "links": []
+            },
+            {
+              "heading": "Julian McMahon",
+              "id": null,
+              "paragraphs": [
+                "2005",
+                "Fantastic Four",
+                "A rich company boss. A storm in space turns his body to metal and gives him electric powers."
+              ],
+              "bullets": [],
+              "links": []
+            },
+            {
+              "heading": "Julian McMahon",
+              "id": null,
+              "paragraphs": [
+                "2007",
+                "Fantastic Four: Rise of the Silver Surfer",
+                "Doom comes back and goes after the Silver Surfer’s board."
+              ],
+              "bullets": [],
+              "links": []
+            },
+            {
+              "heading": "Toby Kebbell",
+              "id": null,
+              "paragraphs": [
+                "2015",
+                "Fantastic Four",
+                "A young programmer who is changed by a trip to another dimension and can move things with his mind."
+              ],
+              "bullets": [],
+              "links": []
+            },
+            {
+              "heading": "Robert Downey Jr.",
+              "id": null,
+              "paragraphs": [
+                "2026",
+                "Avengers: Doomsday",
+                "The first Doctor Doom of the Marvel Cinematic Universe. In US cinemas 18 December 2026."
+              ],
+              "bullets": [],
+              "links": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "heading": "Before you meet him",
+      "intro": "Short on time? Watch Endgame and Loki. Those are the two titles co-director Joe Russo named. Then add First Steps, our pick for Doom himself.",
+      "paragraphs": [
+        "Got more time? Our watch guides put the films and shows in order. The planner turns your picks into a daily schedule."
+      ],
+      "bullets": [],
+      "links": [
+        {
+          "label": "See the watch guides",
+          "href": "/guides"
+        },
+        {
+          "label": "Plan it day by day",
+          "href": "/planner"
+        }
+      ],
+      "subsections": [
+        {
+          "heading": "Avengers Endgame: Encore",
+          "id": null,
+          "paragraphs": [
+            "2019 film, 2026 cut, about 3 hours",
+            "Joe Russo called seeing it again “required viewing” for the story in Doomsday. Encore is the newer cut on Disney+, with about four extra minutes. Stay until the very end."
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "",
+              "href": "/movies/avengers-endgame"
+            },
+            {
+              "label": "Avengers Endgame: Encore",
+              "href": "/movies/avengers-endgame"
+            }
+          ],
+          "images": [
+            "/media/posters/avengers-endgame.avif"
+          ]
+        },
+        {
+          "heading": "Loki",
+          "id": null,
+          "paragraphs": [
+            "2 seasons, 12 episodes, about 10 hours",
+            "The show that explains how the multiverse works. Tom Hiddleston is in the Doomsday cast too."
+          ],
+          "bullets": [
+            "Season 1",
+            "Season 2"
+          ],
+          "links": [
+            {
+              "label": "",
+              "href": "/movies/loki-s1"
+            },
+            {
+              "label": "Loki",
+              "href": "/movies/loki-s1"
+            },
+            {
+              "label": "Season 1",
+              "href": "/movies/loki-s1"
+            },
+            {
+              "label": "Season 2",
+              "href": "/movies/loki-s2"
+            }
+          ],
+          "images": [
+            "/media/posters/loki-s1.avif"
+          ]
+        },
+        {
+          "heading": "The Fantastic Four: First Steps",
+          "id": null,
+          "paragraphs": [
+            "The one to watch for Doom",
+            "2025 film, 1h 54m",
+            "In the comics, Doom’s story starts with this family and his grudge against Reed Richards. All four are in the Doomsday cast. Do not leave when the credits start."
+          ],
+          "bullets": [],
+          "links": [
+            {
+              "label": "",
+              "href": "/movies/fantastic-four-first-steps"
+            },
+            {
+              "label": "The Fantastic Four: First Steps",
+              "href": "/movies/fantastic-four-first-steps"
+            }
+          ],
+          "images": [
+            "/media/posters/fantastic-four-first-steps.avif"
+          ]
+        },
+        {
+          "heading": "Quick answers",
+          "id": null,
+          "paragraphs": [],
+          "bullets": [],
+          "links": [],
+          "subsections": [
+            {
+              "heading": "Is Doctor Doom Tony Stark?",
+              "id": null,
+              "paragraphs": [
+                "No. The same actor plays both, but they are different people. Marvel Studios boss Kevin Feige was asked if Doom is another version of Stark and said: “The answer is no. He’s Victor Von Doom.”"
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Kevin Feige, November 2026",
+                  "href": "https://www.yahoo.com/entertainment/articles/kevin-feige-says-doctor-doom-224703983.html"
+                }
+              ]
+            },
+            {
+              "heading": "Who plays Doctor Doom in Avengers: Doomsday?",
+              "id": null,
+              "paragraphs": [
+                "Robert Downey Jr. He was revealed on stage at San Diego Comic-Con in July 2024. He played Tony Stark, also known as Iron Man, from 2008 to 2019."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Marvel, July 2024",
+                  "href": "https://www.marvel.com/articles/live-events/sdcc-2024-robert-downey-jr-doom-avengers-doomsday-marvel-studios-hall-h-panel"
+                }
+              ]
+            },
+            {
+              "heading": "Is Doctor Doom a villain?",
+              "id": null,
+              "paragraphs": [
+                "Mostly, yes. In the comics he is the Fantastic Four’s greatest enemy. But he also rules a country, often thinks he is doing the right thing, and has even spent time as a hero. In the Doomsday trailers he fights Thor."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Doctor Doom on Wikipedia",
+                  "href": "https://en.wikipedia.org/wiki/Doctor_Doom"
+                }
+              ]
+            },
+            {
+              "heading": "Is Doctor Doom stronger than Thanos?",
+              "id": null,
+              "paragraphs": [
+                "It depends on what each of them is holding. Thanos has more raw strength. Doom has his armor, his science and his magic. In the comic Secret Wars (2015), Doom has the power of a god and beats Thanos easily, but Thanos does not have the Infinity Gauntlet in that fight. They have not fought in the films."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Secret Wars on Wikipedia",
+                  "href": "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)"
+                }
+              ]
+            },
+            {
+              "heading": "Why does Doctor Doom wear a mask?",
+              "id": null,
+              "paragraphs": [
+                "In the comics, a machine he built blew up and scarred his face. He hides it behind the mask. Writers disagree on how bad the scars are: co-creator Jack Kirby thought it was one small mark that Doom was too proud to live with."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Doctor Doom on Wikipedia",
+                  "href": "https://en.wikipedia.org/wiki/Doctor_Doom"
+                }
+              ]
+            },
+            {
+              "heading": "When does Avengers: Doomsday open?",
+              "id": "release-dates",
+              "paragraphs": [
+                "It opens on 16 December 2026 in the United Kingdom, France, Germany, Italy, the UAE, China and South Korea; 17 December 2026 in India, Australia and New Zealand; 18 December 2026 in the United States and Japan. For other countries, check your local cinema."
+              ],
+              "bullets": [],
+              "links": [
+                {
+                  "label": "Marvel, US date",
+                  "href": "https://www.marvel.com/movies/avengers-doomsday"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Doctor Doom Tony Stark?",
+      "a": "No. The same actor plays both, but they are different people. Marvel Studios boss Kevin Feige was asked if Doom is another version of Stark and said: “The answer is no. He’s Victor Von Doom.”"
+    },
+    {
+      "q": "Who plays Doctor Doom in Avengers: Doomsday?",
+      "a": "Robert Downey Jr. He was revealed on stage at San Diego Comic-Con in July 2024. He played Tony Stark, also known as Iron Man, from 2008 to 2019."
+    },
+    {
+      "q": "Is Doctor Doom a villain?",
+      "a": "Mostly, yes. In the comics he is the Fantastic Four’s greatest enemy. But he also rules a country, often thinks he is doing the right thing, and has even spent time as a hero. In the Doomsday trailers he fights Thor."
+    },
+    {
+      "q": "Is Doctor Doom stronger than Thanos?",
+      "a": "It depends on what each of them is holding. Thanos has more raw strength. Doom has his armor, his science and his magic. In the comic Secret Wars (2015), Doom has the power of a god and beats Thanos easily, but Thanos does not have the Infinity Gauntlet in that fight. They have not fought in the films."
+    },
+    {
+      "q": "Why does Doctor Doom wear a mask?",
+      "a": "In the comics, a machine he built blew up and scarred his face. He hides it behind the mask. Writers disagree on how bad the scars are: co-creator Jack Kirby thought it was one small mark that Doom was too proud to live with."
+    },
+    {
+      "q": "When does Avengers: Doomsday open?",
+      "a": "It opens on 16 December 2026 in the United Kingdom, France, Germany, Italy, the UAE, China and South Korea; 17 December 2026 in India, Australia and New Zealand; 18 December 2026 in the United States and Japan. For other countries, check your local cinema."
+    }
+  ],
+  "relatedTitles": [
+    "fantastic-four-first-steps",
+    "avengers-endgame",
+    "spider-man-brand-new-day",
+    "loki-s1",
+    "loki-s2"
+  ],
+  "seoTitle": "Doctor Doom: Powers, Backstory and Theories | Marvel Timeline",
+  "seoDescription": "He is coming. Who Doctor Doom is in Avengers: Doomsday, his powers, his comics backstory, the best fan theories, and a live countdown."
+}

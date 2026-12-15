@@ -1,0 +1,1593 @@
+{
+  "heading": "Watch guides",
+  "intro": "Pick a list and tick titles off as you go. Your ticks are shared with the timeline and saved in this browser.",
+  "groups": [
+    {
+      "name": "New to Marvel",
+      "guides": [
+        "essentials"
+      ],
+      "otherLinks": []
+    },
+    {
+      "name": "The whole story",
+      "guides": [
+        "release-order",
+        "infinity-saga",
+        "multiverse-saga"
+      ],
+      "otherLinks": [
+        {
+          "title": "Chronological order",
+          "meta": "The main timeline",
+          "description": "For anyone who wants every title in the order the story happens. This one is our home page.",
+          "href": "/"
+        }
+      ]
+    },
+    {
+      "name": "Follow one character",
+      "guides": [
+        "iron-man",
+        "captain-america",
+        "thor",
+        "guardians-of-the-galaxy",
+        "spider-man",
+        "black-widow",
+        "loki"
+      ],
+      "otherLinks": []
+    }
+  ],
+  "guides": [
+    {
+      "slug": "essentials",
+      "title": "Essentials",
+      "heading": "Essential Marvel Movies for Beginners",
+      "description": "For anyone new to Marvel who wants the main story without watching everything. Ten films, in the order they came out.",
+      "intro": [
+        "A few characters, such as Wanda and Doctor Strange, first show up in films that are not here. You can add those later."
+      ],
+      "summary": "10 titles · 23h 12m",
+      "items": [
+        "iron-man",
+        "captain-america-the-first-avenger",
+        "the-avengers",
+        "captain-america-the-winter-soldier",
+        "guardians-of-the-galaxy",
+        "captain-america-civil-war",
+        "thor-ragnarok",
+        "black-panther",
+        "avengers-infinity-war",
+        "avengers-endgame"
+      ],
+      "parts": [
+        {
+          "name": "Watch in this order",
+          "items": [
+            "iron-man",
+            "captain-america-the-first-avenger",
+            "the-avengers",
+            "captain-america-the-winter-soldier",
+            "guardians-of-the-galaxy",
+            "captain-america-civil-war",
+            "thor-ragnarok",
+            "black-panther",
+            "avengers-infinity-war",
+            "avengers-endgame"
+          ]
+        }
+      ],
+      "itemNotes": [
+        {
+          "slug": "iron-man",
+          "line": "2008 · Film",
+          "note": "The first film, and still the best place to start."
+        },
+        {
+          "slug": "captain-america-the-first-avenger",
+          "line": "2011 · Film",
+          "note": "Meet Steve Rogers, and the Tesseract that The Avengers is about."
+        },
+        {
+          "slug": "the-avengers",
+          "line": "2012 · Film",
+          "note": "The team comes together for the first time."
+        },
+        {
+          "slug": "captain-america-the-winter-soldier",
+          "line": "2014 · Film",
+          "note": "Changes S.H.I.E.L.D. for good and brings in Sam Wilson."
+        },
+        {
+          "slug": "guardians-of-the-galaxy",
+          "line": "2014 · Film",
+          "note": "Opens up space and explains the Infinity Stones."
+        },
+        {
+          "slug": "captain-america-civil-war",
+          "line": "2016 · Film",
+          "note": "Splits the team. Black Panther and Spider-Man join the story."
+        },
+        {
+          "slug": "thor-ragnarok",
+          "line": "2017 · Film",
+          "note": "Sets up Thor, Loki and Hulk for Infinity War."
+        },
+        {
+          "slug": "black-panther",
+          "line": "2018 · Film",
+          "note": "Shows Wakanda, where part of Infinity War takes place."
+        },
+        {
+          "slug": "avengers-infinity-war",
+          "line": "2018 · Film",
+          "note": "Everyone against Thanos. The big one the others lead to."
+        },
+        {
+          "slug": "avengers-endgame",
+          "line": "2019 · Film",
+          "note": "Finishes the story that began with Iron Man."
+        }
+      ],
+      "extraNotes": [
+        "Getting ready for Avengers: Doomsday?"
+      ],
+      "extraLinks": [
+        {
+          "label": "See what to watch before Doomsday",
+          "href": "/doctor-doom#next"
+        }
+      ]
+    },
+    {
+      "slug": "release-order",
+      "title": "Release order",
+      "heading": "Marvel Movies in Release Order",
+      "description": "For anyone who wants to watch Marvel the way it came out in cinemas and on Disney+. Good for a first watch, because surprises stay in place.",
+      "intro": [
+        "Covers every released film, series and special on this site. Series are placed by the date of their first episode."
+      ],
+      "summary": "54 titles · 156h 49m",
+      "items": [
+        "iron-man",
+        "the-incredible-hulk",
+        "iron-man-2",
+        "thor",
+        "captain-america-the-first-avenger",
+        "the-avengers",
+        "iron-man-3",
+        "thor-the-dark-world",
+        "captain-america-the-winter-soldier",
+        "guardians-of-the-galaxy",
+        "avengers-age-of-ultron",
+        "ant-man",
+        "captain-america-civil-war",
+        "doctor-strange",
+        "guardians-of-the-galaxy-vol-2",
+        "spider-man-homecoming",
+        "thor-ragnarok",
+        "black-panther",
+        "avengers-infinity-war",
+        "ant-man-and-the-wasp",
+        "captain-marvel",
+        "avengers-endgame",
+        "spider-man-far-from-home",
+        "wandavision",
+        "falcon-winter-soldier",
+        "loki-s1",
+        "black-widow",
+        "what-if-s1",
+        "shang-chi",
+        "eternals",
+        "hawkeye",
+        "spider-man-no-way-home",
+        "moon-knight",
+        "doctor-strange-multiverse",
+        "ms-marvel",
+        "thor-love-and-thunder",
+        "she-hulk",
+        "werewolf-by-night",
+        "black-panther-wakanda-forever",
+        "guardians-holiday-special",
+        "ant-man-quantumania",
+        "guardians-vol-3",
+        "secret-invasion",
+        "loki-s2",
+        "the-marvels",
+        "echo",
+        "deadpool-wolverine",
+        "agatha-all-along",
+        "captain-america-brave-new-world",
+        "daredevil-born-again",
+        "thunderbolts",
+        "ironheart",
+        "fantastic-four-first-steps",
+        "spider-man-brand-new-day"
+      ],
+      "parts": [
+        {
+          "name": "Watch in this order",
+          "items": [
+            "iron-man",
+            "the-incredible-hulk",
+            "iron-man-2",
+            "thor",
+            "captain-america-the-first-avenger",
+            "the-avengers",
+            "iron-man-3",
+            "thor-the-dark-world",
+            "captain-america-the-winter-soldier",
+            "guardians-of-the-galaxy",
+            "avengers-age-of-ultron",
+            "ant-man",
+            "captain-america-civil-war",
+            "doctor-strange",
+            "guardians-of-the-galaxy-vol-2",
+            "spider-man-homecoming",
+            "thor-ragnarok",
+            "black-panther",
+            "avengers-infinity-war",
+            "ant-man-and-the-wasp",
+            "captain-marvel",
+            "avengers-endgame",
+            "spider-man-far-from-home",
+            "wandavision",
+            "falcon-winter-soldier",
+            "loki-s1",
+            "black-widow",
+            "what-if-s1",
+            "shang-chi",
+            "eternals",
+            "hawkeye",
+            "spider-man-no-way-home",
+            "moon-knight",
+            "doctor-strange-multiverse",
+            "ms-marvel",
+            "thor-love-and-thunder",
+            "she-hulk",
+            "werewolf-by-night",
+            "black-panther-wakanda-forever",
+            "guardians-holiday-special",
+            "ant-man-quantumania",
+            "guardians-vol-3",
+            "secret-invasion",
+            "loki-s2",
+            "the-marvels",
+            "echo",
+            "deadpool-wolverine",
+            "agatha-all-along",
+            "captain-america-brave-new-world",
+            "daredevil-born-again",
+            "thunderbolts",
+            "ironheart",
+            "fantastic-four-first-steps",
+            "spider-man-brand-new-day"
+          ]
+        }
+      ],
+      "itemNotes": [
+        {
+          "slug": "iron-man",
+          "line": "2008 · Film",
+          "note": null
+        },
+        {
+          "slug": "the-incredible-hulk",
+          "line": "2008 · Film",
+          "note": null
+        },
+        {
+          "slug": "iron-man-2",
+          "line": "2010 · Film",
+          "note": null
+        },
+        {
+          "slug": "thor",
+          "line": "2011 · Film",
+          "note": null
+        },
+        {
+          "slug": "captain-america-the-first-avenger",
+          "line": "2011 · Film",
+          "note": null
+        },
+        {
+          "slug": "the-avengers",
+          "line": "2012 · Film",
+          "note": null
+        },
+        {
+          "slug": "iron-man-3",
+          "line": "2013 · Film",
+          "note": null
+        },
+        {
+          "slug": "thor-the-dark-world",
+          "line": "2013 · Film",
+          "note": null
+        },
+        {
+          "slug": "captain-america-the-winter-soldier",
+          "line": "2014 · Film",
+          "note": null
+        },
+        {
+          "slug": "guardians-of-the-galaxy",
+          "line": "2014 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-age-of-ultron",
+          "line": "2015 · Film",
+          "note": null
+        },
+        {
+          "slug": "ant-man",
+          "line": "2015 · Film",
+          "note": null
+        },
+        {
+          "slug": "captain-america-civil-war",
+          "line": "2016 · Film",
+          "note": null
+        },
+        {
+          "slug": "doctor-strange",
+          "line": "2016 · Film",
+          "note": null
+        },
+        {
+          "slug": "guardians-of-the-galaxy-vol-2",
+          "line": "2017 · Film",
+          "note": null
+        },
+        {
+          "slug": "spider-man-homecoming",
+          "line": "2017 · Film",
+          "note": null
+        },
+        {
+          "slug": "thor-ragnarok",
+          "line": "2017 · Film",
+          "note": null
+        },
+        {
+          "slug": "black-panther",
+          "line": "2018 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-infinity-war",
+          "line": "2018 · Film",
+          "note": null
+        },
+        {
+          "slug": "ant-man-and-the-wasp",
+          "line": "2018 · Film",
+          "note": null
+        },
+        {
+          "slug": "captain-marvel",
+          "line": "2019 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-endgame",
+          "line": "2019 · Film",
+          "note": null
+        },
+        {
+          "slug": "spider-man-far-from-home",
+          "line": "2019 · Film",
+          "note": null
+        },
+        {
+          "slug": "wandavision",
+          "line": "2021 · Series",
+          "note": null
+        },
+        {
+          "slug": "falcon-winter-soldier",
+          "line": "2021 · Series",
+          "note": null
+        },
+        {
+          "slug": "loki-s1",
+          "line": "2021 · Series",
+          "note": null
+        },
+        {
+          "slug": "black-widow",
+          "line": "2021 · Film",
+          "note": null
+        },
+        {
+          "slug": "what-if-s1",
+          "line": "2021 · Series",
+          "note": null
+        },
+        {
+          "slug": "shang-chi",
+          "line": "2021 · Film",
+          "note": null
+        },
+        {
+          "slug": "eternals",
+          "line": "2021 · Film",
+          "note": null
+        },
+        {
+          "slug": "hawkeye",
+          "line": "2021 · Series",
+          "note": null
+        },
+        {
+          "slug": "spider-man-no-way-home",
+          "line": "2021 · Film",
+          "note": null
+        },
+        {
+          "slug": "moon-knight",
+          "line": "2022 · Series",
+          "note": null
+        },
+        {
+          "slug": "doctor-strange-multiverse",
+          "line": "2022 · Film",
+          "note": null
+        },
+        {
+          "slug": "ms-marvel",
+          "line": "2022 · Series",
+          "note": null
+        },
+        {
+          "slug": "thor-love-and-thunder",
+          "line": "2022 · Film",
+          "note": null
+        },
+        {
+          "slug": "she-hulk",
+          "line": "2022 · Series",
+          "note": null
+        },
+        {
+          "slug": "werewolf-by-night",
+          "line": "2022 · Special",
+          "note": null
+        },
+        {
+          "slug": "black-panther-wakanda-forever",
+          "line": "2022 · Film",
+          "note": null
+        },
+        {
+          "slug": "guardians-holiday-special",
+          "line": "2022 · Special",
+          "note": null
+        },
+        {
+          "slug": "ant-man-quantumania",
+          "line": "2023 · Film",
+          "note": null
+        },
+        {
+          "slug": "guardians-vol-3",
+          "line": "2023 · Film",
+          "note": null
+        },
+        {
+          "slug": "secret-invasion",
+          "line": "2023 · Series",
+          "note": null
+        },
+        {
+          "slug": "loki-s2",
+          "line": "2023 · Series",
+          "note": null
+        },
+        {
+          "slug": "the-marvels",
+          "line": "2023 · Film",
+          "note": null
+        },
+        {
+          "slug": "echo",
+          "line": "2024 · Series",
+          "note": null
+        },
+        {
+          "slug": "deadpool-wolverine",
+          "line": "2024 · Film",
+          "note": null
+        },
+        {
+          "slug": "agatha-all-along",
+          "line": "2024 · Series",
+          "note": null
+        },
+        {
+          "slug": "captain-america-brave-new-world",
+          "line": "2025 · Film",
+          "note": null
+        },
+        {
+          "slug": "daredevil-born-again",
+          "line": "2025 · Series",
+          "note": null
+        },
+        {
+          "slug": "thunderbolts",
+          "line": "2025 · Film",
+          "note": null
+        },
+        {
+          "slug": "ironheart",
+          "line": "2025 · Series",
+          "note": null
+        },
+        {
+          "slug": "fantastic-four-first-steps",
+          "line": "2025 · Film",
+          "note": null
+        },
+        {
+          "slug": "spider-man-brand-new-day",
+          "line": "2026 · Film",
+          "note": null
+        }
+      ],
+      "extraNotes": [
+        "Getting ready for Avengers: Doomsday?"
+      ],
+      "extraLinks": [
+        {
+          "label": "See what to watch before Doomsday",
+          "href": "/doctor-doom#next"
+        }
+      ]
+    },
+    {
+      "slug": "infinity-saga",
+      "title": "Infinity Saga",
+      "heading": "Infinity Saga in Timeline Order",
+      "description": "For anyone who wants the full Thanos story, from the first Captain America film on. These are the 23 films of Phases One to Three, in the order the story happens.",
+      "intro": [
+        "First time? Release order is easier to follow. Black Widow is set in these years, but it belongs to the Multiverse Saga."
+      ],
+      "summary": "23 titles · 49h 59m",
+      "items": [
+        "captain-america-the-first-avenger",
+        "captain-marvel",
+        "iron-man",
+        "iron-man-2",
+        "the-incredible-hulk",
+        "thor",
+        "the-avengers",
+        "iron-man-3",
+        "thor-the-dark-world",
+        "captain-america-the-winter-soldier",
+        "guardians-of-the-galaxy",
+        "guardians-of-the-galaxy-vol-2",
+        "avengers-age-of-ultron",
+        "ant-man",
+        "captain-america-civil-war",
+        "black-panther",
+        "spider-man-homecoming",
+        "doctor-strange",
+        "thor-ragnarok",
+        "ant-man-and-the-wasp",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "spider-man-far-from-home"
+      ],
+      "parts": [
+        {
+          "name": "Watch in this order",
+          "items": [
+            "captain-america-the-first-avenger",
+            "captain-marvel",
+            "iron-man",
+            "iron-man-2",
+            "the-incredible-hulk",
+            "thor",
+            "the-avengers",
+            "iron-man-3",
+            "thor-the-dark-world",
+            "captain-america-the-winter-soldier",
+            "guardians-of-the-galaxy",
+            "guardians-of-the-galaxy-vol-2",
+            "avengers-age-of-ultron",
+            "ant-man",
+            "captain-america-civil-war",
+            "black-panther",
+            "spider-man-homecoming",
+            "doctor-strange",
+            "thor-ragnarok",
+            "ant-man-and-the-wasp",
+            "avengers-infinity-war",
+            "avengers-endgame",
+            "spider-man-far-from-home"
+          ]
+        }
+      ],
+      "itemNotes": [
+        {
+          "slug": "captain-america-the-first-avenger",
+          "line": "2011 · Film",
+          "note": null
+        },
+        {
+          "slug": "captain-marvel",
+          "line": "2019 · Film",
+          "note": "Save the credit scenes until after Infinity War."
+        },
+        {
+          "slug": "iron-man",
+          "line": "2008 · Film",
+          "note": null
+        },
+        {
+          "slug": "iron-man-2",
+          "line": "2010 · Film",
+          "note": null
+        },
+        {
+          "slug": "the-incredible-hulk",
+          "line": "2008 · Film",
+          "note": null
+        },
+        {
+          "slug": "thor",
+          "line": "2011 · Film",
+          "note": null
+        },
+        {
+          "slug": "the-avengers",
+          "line": "2012 · Film",
+          "note": null
+        },
+        {
+          "slug": "iron-man-3",
+          "line": "2013 · Film",
+          "note": null
+        },
+        {
+          "slug": "thor-the-dark-world",
+          "line": "2013 · Film",
+          "note": null
+        },
+        {
+          "slug": "captain-america-the-winter-soldier",
+          "line": "2014 · Film",
+          "note": null
+        },
+        {
+          "slug": "guardians-of-the-galaxy",
+          "line": "2014 · Film",
+          "note": null
+        },
+        {
+          "slug": "guardians-of-the-galaxy-vol-2",
+          "line": "2017 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-age-of-ultron",
+          "line": "2015 · Film",
+          "note": null
+        },
+        {
+          "slug": "ant-man",
+          "line": "2015 · Film",
+          "note": null
+        },
+        {
+          "slug": "captain-america-civil-war",
+          "line": "2016 · Film",
+          "note": null
+        },
+        {
+          "slug": "black-panther",
+          "line": "2018 · Film",
+          "note": null
+        },
+        {
+          "slug": "spider-man-homecoming",
+          "line": "2017 · Film",
+          "note": null
+        },
+        {
+          "slug": "doctor-strange",
+          "line": "2016 · Film",
+          "note": null
+        },
+        {
+          "slug": "thor-ragnarok",
+          "line": "2017 · Film",
+          "note": null
+        },
+        {
+          "slug": "ant-man-and-the-wasp",
+          "line": "2018 · Film",
+          "note": "Save the credit scenes until after Infinity War."
+        },
+        {
+          "slug": "avengers-infinity-war",
+          "line": "2018 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-endgame",
+          "line": "2019 · Film",
+          "note": null
+        },
+        {
+          "slug": "spider-man-far-from-home",
+          "line": "2019 · Film",
+          "note": null
+        }
+      ],
+      "extraNotes": [],
+      "extraLinks": []
+    },
+    {
+      "slug": "multiverse-saga",
+      "title": "Multiverse Saga",
+      "heading": "Multiverse Saga in Timeline Order",
+      "description": "For anyone who has seen Avengers: Endgame and wants to catch up. Films, series and specials from Phase Four on, in the order the story happens.",
+      "intro": [
+        "Watch the Infinity Saga first. Many of these pick up after Endgame."
+      ],
+      "summary": "31 titles · 106h 50m",
+      "items": [
+        "black-widow",
+        "wandavision",
+        "falcon-winter-soldier",
+        "shang-chi",
+        "loki-s1",
+        "what-if-s1",
+        "eternals",
+        "spider-man-no-way-home",
+        "doctor-strange-multiverse",
+        "hawkeye",
+        "moon-knight",
+        "black-panther-wakanda-forever",
+        "echo",
+        "ms-marvel",
+        "she-hulk",
+        "thor-love-and-thunder",
+        "ironheart",
+        "werewolf-by-night",
+        "guardians-holiday-special",
+        "ant-man-quantumania",
+        "guardians-vol-3",
+        "secret-invasion",
+        "loki-s2",
+        "the-marvels",
+        "deadpool-wolverine",
+        "agatha-all-along",
+        "captain-america-brave-new-world",
+        "daredevil-born-again",
+        "thunderbolts",
+        "fantastic-four-first-steps",
+        "spider-man-brand-new-day"
+      ],
+      "parts": [
+        {
+          "name": "Watch in this order",
+          "items": [
+            "black-widow",
+            "wandavision",
+            "falcon-winter-soldier",
+            "shang-chi",
+            "loki-s1",
+            "what-if-s1",
+            "eternals",
+            "spider-man-no-way-home",
+            "doctor-strange-multiverse",
+            "hawkeye",
+            "moon-knight",
+            "black-panther-wakanda-forever",
+            "echo",
+            "ms-marvel",
+            "she-hulk",
+            "thor-love-and-thunder",
+            "ironheart",
+            "werewolf-by-night",
+            "guardians-holiday-special",
+            "ant-man-quantumania",
+            "guardians-vol-3",
+            "secret-invasion",
+            "loki-s2",
+            "the-marvels",
+            "deadpool-wolverine",
+            "agatha-all-along",
+            "captain-america-brave-new-world",
+            "daredevil-born-again",
+            "thunderbolts",
+            "fantastic-four-first-steps",
+            "spider-man-brand-new-day"
+          ]
+        }
+      ],
+      "itemNotes": [
+        {
+          "slug": "black-widow",
+          "line": "2021 · Film",
+          "note": "Set between Civil War and Infinity War."
+        },
+        {
+          "slug": "wandavision",
+          "line": "2021 · Series",
+          "note": null
+        },
+        {
+          "slug": "falcon-winter-soldier",
+          "line": "2021 · Series",
+          "note": null
+        },
+        {
+          "slug": "shang-chi",
+          "line": "2021 · Film",
+          "note": null
+        },
+        {
+          "slug": "loki-s1",
+          "line": "2021 · Series",
+          "note": null
+        },
+        {
+          "slug": "what-if-s1",
+          "line": "2021 · Series",
+          "note": null
+        },
+        {
+          "slug": "eternals",
+          "line": "2021 · Film",
+          "note": null
+        },
+        {
+          "slug": "spider-man-no-way-home",
+          "line": "2021 · Film",
+          "note": null
+        },
+        {
+          "slug": "doctor-strange-multiverse",
+          "line": "2022 · Film",
+          "note": null
+        },
+        {
+          "slug": "hawkeye",
+          "line": "2021 · Series",
+          "note": null
+        },
+        {
+          "slug": "moon-knight",
+          "line": "2022 · Series",
+          "note": null
+        },
+        {
+          "slug": "black-panther-wakanda-forever",
+          "line": "2022 · Film",
+          "note": null
+        },
+        {
+          "slug": "echo",
+          "line": "2024 · Series",
+          "note": null
+        },
+        {
+          "slug": "ms-marvel",
+          "line": "2022 · Series",
+          "note": null
+        },
+        {
+          "slug": "she-hulk",
+          "line": "2022 · Series",
+          "note": null
+        },
+        {
+          "slug": "thor-love-and-thunder",
+          "line": "2022 · Film",
+          "note": null
+        },
+        {
+          "slug": "ironheart",
+          "line": "2025 · Series",
+          "note": null
+        },
+        {
+          "slug": "werewolf-by-night",
+          "line": "2022 · Special",
+          "note": null
+        },
+        {
+          "slug": "guardians-holiday-special",
+          "line": "2022 · Special",
+          "note": null
+        },
+        {
+          "slug": "ant-man-quantumania",
+          "line": "2023 · Film",
+          "note": null
+        },
+        {
+          "slug": "guardians-vol-3",
+          "line": "2023 · Film",
+          "note": null
+        },
+        {
+          "slug": "secret-invasion",
+          "line": "2023 · Series",
+          "note": null
+        },
+        {
+          "slug": "loki-s2",
+          "line": "2023 · Series",
+          "note": null
+        },
+        {
+          "slug": "the-marvels",
+          "line": "2023 · Film",
+          "note": null
+        },
+        {
+          "slug": "deadpool-wolverine",
+          "line": "2024 · Film",
+          "note": null
+        },
+        {
+          "slug": "agatha-all-along",
+          "line": "2024 · Series",
+          "note": null
+        },
+        {
+          "slug": "captain-america-brave-new-world",
+          "line": "2025 · Film",
+          "note": null
+        },
+        {
+          "slug": "daredevil-born-again",
+          "line": "2025 · Series",
+          "note": null
+        },
+        {
+          "slug": "thunderbolts",
+          "line": "2025 · Film",
+          "note": null
+        },
+        {
+          "slug": "fantastic-four-first-steps",
+          "line": "2025 · Film",
+          "note": null
+        },
+        {
+          "slug": "spider-man-brand-new-day",
+          "line": "2026 · Film",
+          "note": null
+        }
+      ],
+      "extraNotes": [
+        "Getting ready for Avengers: Doomsday?"
+      ],
+      "extraLinks": [
+        {
+          "label": "See what to watch before Doomsday",
+          "href": "/doctor-doom#next"
+        }
+      ]
+    },
+    {
+      "slug": "iron-man",
+      "title": "Iron Man",
+      "heading": "Iron Man Movies in Order",
+      "description": "For Tony Stark fans. His three solo films plus the team films where he has a big part, in story order.",
+      "intro": [
+        "The Incredible Hulk is not on the list. Tony only has one short scene in it."
+      ],
+      "summary": "9 titles · 21h 15m",
+      "items": [
+        "iron-man",
+        "iron-man-2",
+        "the-avengers",
+        "iron-man-3",
+        "avengers-age-of-ultron",
+        "captain-america-civil-war",
+        "spider-man-homecoming",
+        "avengers-infinity-war",
+        "avengers-endgame"
+      ],
+      "parts": [
+        {
+          "name": "Watch in this order",
+          "items": [
+            "iron-man",
+            "iron-man-2",
+            "the-avengers",
+            "iron-man-3",
+            "avengers-age-of-ultron",
+            "captain-america-civil-war",
+            "spider-man-homecoming",
+            "avengers-infinity-war",
+            "avengers-endgame"
+          ]
+        }
+      ],
+      "itemNotes": [
+        {
+          "slug": "iron-man",
+          "line": "2008 · Film",
+          "note": null
+        },
+        {
+          "slug": "iron-man-2",
+          "line": "2010 · Film",
+          "note": null
+        },
+        {
+          "slug": "the-avengers",
+          "line": "2012 · Film",
+          "note": null
+        },
+        {
+          "slug": "iron-man-3",
+          "line": "2013 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-age-of-ultron",
+          "line": "2015 · Film",
+          "note": null
+        },
+        {
+          "slug": "captain-america-civil-war",
+          "line": "2016 · Film",
+          "note": null
+        },
+        {
+          "slug": "spider-man-homecoming",
+          "line": "2017 · Film",
+          "note": "Supporting role, as Peter's mentor."
+        },
+        {
+          "slug": "avengers-infinity-war",
+          "line": "2018 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-endgame",
+          "line": "2019 · Film",
+          "note": null
+        }
+      ],
+      "extraNotes": [],
+      "extraLinks": []
+    },
+    {
+      "slug": "captain-america",
+      "title": "Captain America",
+      "heading": "Captain America Movies in Order",
+      "description": "For anyone following the shield. Steve Rogers comes first, then Sam Wilson.",
+      "intro": [
+        "Sam is already in five of the Steve Rogers films, starting with The Winter Soldier. Short Captain America cameos in other films are left out."
+      ],
+      "summary": "9 titles · 24h 15m",
+      "items": [
+        "captain-america-the-first-avenger",
+        "the-avengers",
+        "captain-america-the-winter-soldier",
+        "avengers-age-of-ultron",
+        "captain-america-civil-war",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "falcon-winter-soldier",
+        "captain-america-brave-new-world"
+      ],
+      "parts": [
+        {
+          "name": "Steve Rogers",
+          "items": [
+            "captain-america-the-first-avenger",
+            "the-avengers",
+            "captain-america-the-winter-soldier",
+            "avengers-age-of-ultron",
+            "captain-america-civil-war",
+            "avengers-infinity-war",
+            "avengers-endgame"
+          ]
+        },
+        {
+          "name": "Sam Wilson",
+          "items": [
+            "falcon-winter-soldier",
+            "captain-america-brave-new-world"
+          ]
+        }
+      ],
+      "itemNotes": [
+        {
+          "slug": "captain-america-the-first-avenger",
+          "line": "2011 · Film",
+          "note": null
+        },
+        {
+          "slug": "the-avengers",
+          "line": "2012 · Film",
+          "note": null
+        },
+        {
+          "slug": "captain-america-the-winter-soldier",
+          "line": "2014 · Film",
+          "note": "Sam Wilson's first film."
+        },
+        {
+          "slug": "avengers-age-of-ultron",
+          "line": "2015 · Film",
+          "note": null
+        },
+        {
+          "slug": "captain-america-civil-war",
+          "line": "2016 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-infinity-war",
+          "line": "2018 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-endgame",
+          "line": "2019 · Film",
+          "note": null
+        },
+        {
+          "slug": "falcon-winter-soldier",
+          "line": "2021 · Series",
+          "note": "Picks up after Endgame."
+        },
+        {
+          "slug": "captain-america-brave-new-world",
+          "line": "2025 · Film",
+          "note": null
+        }
+      ],
+      "extraNotes": [
+        "Steve Rogers and Sam Wilson are both in Avengers: Doomsday."
+      ],
+      "extraLinks": [
+        {
+          "label": "See what to watch before Doomsday",
+          "href": "/doctor-doom#next"
+        }
+      ]
+    },
+    {
+      "slug": "thor",
+      "title": "Thor",
+      "heading": "Thor Movies in Order",
+      "description": "For Thor fans. His four solo films plus the four Avengers films, in story order.",
+      "intro": [
+        "Thor also has a short scene in the credits of Doctor Strange. It leads into Ragnarok."
+      ],
+      "summary": "8 titles · 18h 10m",
+      "items": [
+        "thor",
+        "the-avengers",
+        "thor-the-dark-world",
+        "avengers-age-of-ultron",
+        "thor-ragnarok",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "thor-love-and-thunder"
+      ],
+      "parts": [
+        {
+          "name": "Watch in this order",
+          "items": [
+            "thor",
+            "the-avengers",
+            "thor-the-dark-world",
+            "avengers-age-of-ultron",
+            "thor-ragnarok",
+            "avengers-infinity-war",
+            "avengers-endgame",
+            "thor-love-and-thunder"
+          ]
+        }
+      ],
+      "itemNotes": [
+        {
+          "slug": "thor",
+          "line": "2011 · Film",
+          "note": null
+        },
+        {
+          "slug": "the-avengers",
+          "line": "2012 · Film",
+          "note": null
+        },
+        {
+          "slug": "thor-the-dark-world",
+          "line": "2013 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-age-of-ultron",
+          "line": "2015 · Film",
+          "note": null
+        },
+        {
+          "slug": "thor-ragnarok",
+          "line": "2017 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-infinity-war",
+          "line": "2018 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-endgame",
+          "line": "2019 · Film",
+          "note": null
+        },
+        {
+          "slug": "thor-love-and-thunder",
+          "line": "2022 · Film",
+          "note": null
+        }
+      ],
+      "extraNotes": [
+        "Thor is back in Avengers: Doomsday."
+      ],
+      "extraLinks": [
+        {
+          "label": "See what to watch before Doomsday",
+          "href": "/doctor-doom#next"
+        }
+      ]
+    },
+    {
+      "slug": "guardians-of-the-galaxy",
+      "title": "Guardians of the Galaxy",
+      "heading": "Guardians of the Galaxy Movies in Order",
+      "description": "For anyone who came for Rocket, Groot and the rest of the crew. Their three films, the holiday special and the crossovers, in story order.",
+      "intro": [],
+      "summary": "7 titles · 14h 59m",
+      "items": [
+        "guardians-of-the-galaxy",
+        "guardians-of-the-galaxy-vol-2",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "thor-love-and-thunder",
+        "guardians-holiday-special",
+        "guardians-vol-3"
+      ],
+      "parts": [
+        {
+          "name": "Watch in this order",
+          "items": [
+            "guardians-of-the-galaxy",
+            "guardians-of-the-galaxy-vol-2",
+            "avengers-infinity-war",
+            "avengers-endgame",
+            "thor-love-and-thunder",
+            "guardians-holiday-special",
+            "guardians-vol-3"
+          ]
+        }
+      ],
+      "itemNotes": [
+        {
+          "slug": "guardians-of-the-galaxy",
+          "line": "2014 · Film",
+          "note": null
+        },
+        {
+          "slug": "guardians-of-the-galaxy-vol-2",
+          "line": "2017 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-infinity-war",
+          "line": "2018 · Film",
+          "note": "Team film. The Guardians have a big part."
+        },
+        {
+          "slug": "avengers-endgame",
+          "line": "2019 · Film",
+          "note": "Team film. Most of the Guardians have small roles."
+        },
+        {
+          "slug": "thor-love-and-thunder",
+          "line": "2022 · Film",
+          "note": "Small role, near the start."
+        },
+        {
+          "slug": "guardians-holiday-special",
+          "line": "2022 · Special",
+          "note": null
+        },
+        {
+          "slug": "guardians-vol-3",
+          "line": "2023 · Film",
+          "note": null
+        }
+      ],
+      "extraNotes": [],
+      "extraLinks": []
+    },
+    {
+      "slug": "spider-man",
+      "title": "Spider-Man",
+      "heading": "Spider-Man Movies in Order",
+      "description": "For fans of Tom Holland's Peter Parker. His solo films plus the team films he is in, in story order.",
+      "intro": [
+        "The older films with Tobey Maguire and Andrew Garfield are not part of this timeline. No Way Home uses villains from them, so they are worth a watch first."
+      ],
+      "summary": "7 titles · 17h 12m",
+      "items": [
+        "captain-america-civil-war",
+        "spider-man-homecoming",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "spider-man-far-from-home",
+        "spider-man-no-way-home",
+        "spider-man-brand-new-day"
+      ],
+      "parts": [
+        {
+          "name": "Watch in this order",
+          "items": [
+            "captain-america-civil-war",
+            "spider-man-homecoming",
+            "avengers-infinity-war",
+            "avengers-endgame",
+            "spider-man-far-from-home",
+            "spider-man-no-way-home",
+            "spider-man-brand-new-day"
+          ]
+        }
+      ],
+      "itemNotes": [
+        {
+          "slug": "captain-america-civil-war",
+          "line": "2016 · Film",
+          "note": "Supporting role. Peter's first film."
+        },
+        {
+          "slug": "spider-man-homecoming",
+          "line": "2017 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-infinity-war",
+          "line": "2018 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-endgame",
+          "line": "2019 · Film",
+          "note": "Small role."
+        },
+        {
+          "slug": "spider-man-far-from-home",
+          "line": "2019 · Film",
+          "note": null
+        },
+        {
+          "slug": "spider-man-no-way-home",
+          "line": "2021 · Film",
+          "note": null
+        },
+        {
+          "slug": "spider-man-brand-new-day",
+          "line": "2026 · Film",
+          "note": null
+        }
+      ],
+      "extraNotes": [],
+      "extraLinks": []
+    },
+    {
+      "slug": "black-widow",
+      "title": "Black Widow",
+      "heading": "Black Widow Movies in Order",
+      "description": "For fans of Natasha Romanoff and Yelena Belova. Natasha's films come first, then Yelena's, in story order.",
+      "intro": [
+        "Natasha also has a short cameo in the credits of Captain Marvel."
+      ],
+      "summary": "11 titles · 28h 36m",
+      "items": [
+        "iron-man-2",
+        "the-avengers",
+        "captain-america-the-winter-soldier",
+        "avengers-age-of-ultron",
+        "captain-america-civil-war",
+        "black-widow",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "hawkeye",
+        "thunderbolts",
+        "spider-man-brand-new-day"
+      ],
+      "parts": [
+        {
+          "name": "Natasha Romanoff",
+          "items": [
+            "iron-man-2",
+            "the-avengers",
+            "captain-america-the-winter-soldier",
+            "avengers-age-of-ultron",
+            "captain-america-civil-war",
+            "black-widow",
+            "avengers-infinity-war",
+            "avengers-endgame"
+          ]
+        },
+        {
+          "name": "Yelena Belova",
+          "items": [
+            "hawkeye",
+            "thunderbolts",
+            "spider-man-brand-new-day"
+          ]
+        }
+      ],
+      "itemNotes": [
+        {
+          "slug": "iron-man-2",
+          "line": "2010 · Film",
+          "note": "Supporting role. Natasha's first film."
+        },
+        {
+          "slug": "the-avengers",
+          "line": "2012 · Film",
+          "note": null
+        },
+        {
+          "slug": "captain-america-the-winter-soldier",
+          "line": "2014 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-age-of-ultron",
+          "line": "2015 · Film",
+          "note": null
+        },
+        {
+          "slug": "captain-america-civil-war",
+          "line": "2016 · Film",
+          "note": null
+        },
+        {
+          "slug": "black-widow",
+          "line": "2021 · Film",
+          "note": "Yelena's first film. Save the credit scene until after Endgame."
+        },
+        {
+          "slug": "avengers-infinity-war",
+          "line": "2018 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-endgame",
+          "line": "2019 · Film",
+          "note": null
+        },
+        {
+          "slug": "hawkeye",
+          "line": "2021 · Series",
+          "note": "Supporting role."
+        },
+        {
+          "slug": "thunderbolts",
+          "line": "2025 · Film",
+          "note": null
+        },
+        {
+          "slug": "spider-man-brand-new-day",
+          "line": "2026 · Film",
+          "note": "Short appearance."
+        }
+      ],
+      "extraNotes": [
+        "Yelena is back in Avengers: Doomsday."
+      ],
+      "extraLinks": [
+        {
+          "label": "See what to watch before Doomsday",
+          "href": "/doctor-doom#next"
+        }
+      ]
+    },
+    {
+      "slug": "loki",
+      "title": "Loki",
+      "heading": "Loki Movies and Series in Order",
+      "description": "For Loki fans, or anyone who wants to start the Loki series without getting lost. Films first, then both seasons.",
+      "intro": [
+        "Short on time? Watch The Avengers, then Endgame, then the series."
+      ],
+      "summary": "8 titles · 23h 48m",
+      "items": [
+        "thor",
+        "the-avengers",
+        "thor-the-dark-world",
+        "thor-ragnarok",
+        "avengers-infinity-war",
+        "avengers-endgame",
+        "loki-s1",
+        "loki-s2"
+      ],
+      "parts": [
+        {
+          "name": "Watch in this order",
+          "items": [
+            "thor",
+            "the-avengers",
+            "thor-the-dark-world",
+            "thor-ragnarok",
+            "avengers-infinity-war",
+            "avengers-endgame",
+            "loki-s1",
+            "loki-s2"
+          ]
+        }
+      ],
+      "itemNotes": [
+        {
+          "slug": "thor",
+          "line": "2011 · Film",
+          "note": null
+        },
+        {
+          "slug": "the-avengers",
+          "line": "2012 · Film",
+          "note": "Loki is the main villain."
+        },
+        {
+          "slug": "thor-the-dark-world",
+          "line": "2013 · Film",
+          "note": null
+        },
+        {
+          "slug": "thor-ragnarok",
+          "line": "2017 · Film",
+          "note": null
+        },
+        {
+          "slug": "avengers-infinity-war",
+          "line": "2018 · Film",
+          "note": "Small role, at the start."
+        },
+        {
+          "slug": "avengers-endgame",
+          "line": "2019 · Film",
+          "note": "Small role, but the series starts from it."
+        },
+        {
+          "slug": "loki-s1",
+          "line": "2021 · Series",
+          "note": null
+        },
+        {
+          "slug": "loki-s2",
+          "line": "2023 · Series",
+          "note": null
+        }
+      ],
+      "extraNotes": [
+        "Loki is back in Avengers: Doomsday."
+      ],
+      "extraLinks": [
+        {
+          "label": "See what to watch before Doomsday",
+          "href": "/doctor-doom#next"
+        }
+      ]
+    }
+  ]
+}

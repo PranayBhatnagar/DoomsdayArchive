@@ -1,0 +1,2628 @@
+{
+  "title": "Which Marvel character are you?",
+  "intro": "Answer ten questions and turn over your card. There are 72 characters you could get, from the Avengers to the villains.",
+  "questions": [
+    {
+      "question": "Aliens attack your city. What do you do first?",
+      "answers": [
+        {
+          "text": "Run in and get people out.",
+          "points": {
+            "courage": 3,
+            "heart": 1
+          }
+        },
+        {
+          "text": "Stop, look, and make a plan.",
+          "points": {
+            "brains": 2,
+            "calm": 2
+          }
+        },
+        {
+          "text": "Call my team. We go in together.",
+          "points": {
+            "loyalty": 3,
+            "courage": 1
+          }
+        },
+        {
+          "text": "Go straight for their leader.",
+          "points": {
+            "ambition": 2,
+            "rebel": 1,
+            "courage": 1
+          }
+        }
+      ]
+    },
+    {
+      "question": "You find an Infinity Stone. Now what?",
+      "answers": [
+        {
+          "text": "Hide it. Nobody should have this much power.",
+          "points": {
+            "calm": 3,
+            "heart": 1
+          }
+        },
+        {
+          "text": "Study it. I need to know how it works.",
+          "points": {
+            "brains": 3,
+            "ambition": 1
+          }
+        },
+        {
+          "text": "Use it. I know what I would fix.",
+          "points": {
+            "ambition": 3,
+            "rebel": 1
+          }
+        },
+        {
+          "text": "Put it on a ring. It looks great on me.",
+          "points": {
+            "humor": 3,
+            "rebel": 1
+          }
+        }
+      ]
+    },
+    {
+      "question": "Your best friend joins the other side. What do you do?",
+      "answers": [
+        {
+          "text": "Never give up on them. I will bring them back.",
+          "points": {
+            "loyalty": 3,
+            "heart": 1
+          }
+        },
+        {
+          "text": "Face them, even if it breaks my heart.",
+          "points": {
+            "courage": 3,
+            "calm": 1
+          }
+        },
+        {
+          "text": "Find out why. There is more to this.",
+          "points": {
+            "brains": 2,
+            "heart": 1,
+            "calm": 1
+          }
+        },
+        {
+          "text": "Listen. Maybe my side is the wrong one.",
+          "points": {
+            "rebel": 3,
+            "heart": 1
+          }
+        }
+      ]
+    },
+    {
+      "question": "You are ordered to stay back, but people need help.",
+      "answers": [
+        {
+          "text": "I go anyway. Orders can wait.",
+          "points": {
+            "rebel": 3,
+            "courage": 1
+          }
+        },
+        {
+          "text": "I find a clever way that breaks no rules.",
+          "points": {
+            "brains": 3,
+            "humor": 1
+          }
+        },
+        {
+          "text": "I stay. My team needs to trust me.",
+          "points": {
+            "loyalty": 2,
+            "calm": 2
+          }
+        },
+        {
+          "text": "I take over. I should be giving the orders.",
+          "points": {
+            "ambition": 3,
+            "courage": 1
+          }
+        }
+      ]
+    },
+    {
+      "question": "What makes you really angry?",
+      "answers": [
+        {
+          "text": "Strong people hurting weak people.",
+          "points": {
+            "heart": 3,
+            "courage": 1
+          }
+        },
+        {
+          "text": "Someone hurting my family or friends.",
+          "points": {
+            "loyalty": 3,
+            "rebel": 1
+          }
+        },
+        {
+          "text": "Being told what I can and cannot do.",
+          "points": {
+            "rebel": 2,
+            "ambition": 2
+          }
+        },
+        {
+          "text": "Not much. I stay cool.",
+          "points": {
+            "calm": 3,
+            "humor": 1
+          }
+        }
+      ]
+    },
+    {
+      "question": "You can have one power. Which one?",
+      "answers": [
+        {
+          "text": "Super strength. I will stand in front.",
+          "points": {
+            "courage": 3,
+            "loyalty": 1
+          }
+        },
+        {
+          "text": "The smartest mind on Earth.",
+          "points": {
+            "brains": 3,
+            "calm": 1
+          }
+        },
+        {
+          "text": "Feeling and healing other people's pain.",
+          "points": {
+            "heart": 3,
+            "calm": 1
+          }
+        },
+        {
+          "text": "Magic that can change anything.",
+          "points": {
+            "ambition": 2,
+            "rebel": 1,
+            "humor": 1
+          }
+        }
+      ]
+    },
+    {
+      "question": "What would your team say about you?",
+      "answers": [
+        {
+          "text": "The funny one.",
+          "points": {
+            "humor": 3,
+            "heart": 1
+          }
+        },
+        {
+          "text": "The one who is always there.",
+          "points": {
+            "loyalty": 3,
+            "heart": 1
+          }
+        },
+        {
+          "text": "The quiet one who sees everything.",
+          "points": {
+            "calm": 2,
+            "brains": 2
+          }
+        },
+        {
+          "text": "The one in charge.",
+          "points": {
+            "ambition": 3,
+            "courage": 1
+          }
+        }
+      ]
+    },
+    {
+      "question": "You lost a big fight. What do you do that night?",
+      "answers": [
+        {
+          "text": "Make jokes, so nobody sees it hurt.",
+          "points": {
+            "humor": 3,
+            "calm": 1
+          }
+        },
+        {
+          "text": "Check that everyone else is okay.",
+          "points": {
+            "heart": 3,
+            "loyalty": 1
+          }
+        },
+        {
+          "text": "Build something better for next time.",
+          "points": {
+            "brains": 3,
+            "ambition": 1
+          }
+        },
+        {
+          "text": "Go back alone and finish it.",
+          "points": {
+            "courage": 2,
+            "rebel": 2
+          }
+        }
+      ]
+    },
+    {
+      "question": "The fighting is over for good. What do you want now?",
+      "answers": [
+        {
+          "text": "A quiet house, far away from everyone.",
+          "points": {
+            "calm": 3,
+            "rebel": 1
+          }
+        },
+        {
+          "text": "A long table with all my people around it.",
+          "points": {
+            "loyalty": 2,
+            "heart": 1,
+            "humor": 1
+          }
+        },
+        {
+          "text": "To lead, and build a better world.",
+          "points": {
+            "ambition": 3,
+            "brains": 1
+          }
+        },
+        {
+          "text": "The open road and no plan.",
+          "points": {
+            "rebel": 2,
+            "humor": 2
+          }
+        }
+      ]
+    },
+    {
+      "question": "To save everyone, one person must give up everything.",
+      "answers": [
+        {
+          "text": "It is me. I do not even think about it.",
+          "points": {
+            "courage": 3,
+            "heart": 1
+          }
+        },
+        {
+          "text": "It is me, and I go out with a joke.",
+          "points": {
+            "humor": 3,
+            "courage": 1
+          }
+        },
+        {
+          "text": "Nobody goes alone. We stand together.",
+          "points": {
+            "loyalty": 3,
+            "heart": 1
+          }
+        },
+        {
+          "text": "I do not accept that. I will find another way.",
+          "points": {
+            "rebel": 2,
+            "brains": 2
+          }
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "slug": "tony-stark",
+      "name": "Iron Man",
+      "realName": "Tony Stark",
+      "traits": {
+        "courage": 6,
+        "brains": 10,
+        "heart": 5,
+        "humor": 9,
+        "calm": 1,
+        "loyalty": 4,
+        "rebel": 4,
+        "ambition": 9
+      },
+      "traitsVector": [
+        6,
+        10,
+        5,
+        9,
+        1,
+        4,
+        4,
+        9
+      ],
+      "line": "Fixes it before you ask.",
+      "why": "You see a problem and your hands are already moving. You joke a lot, but you worry about the people you want to protect.",
+      "color": "#ffc21a",
+      "focus": null,
+      "image": "/media/characters/tony-stark.avif"
+    },
+    {
+      "slug": "steve-rogers",
+      "name": "Captain America",
+      "realName": "Steve Rogers",
+      "traits": {
+        "courage": 10,
+        "brains": 3,
+        "heart": 8,
+        "humor": 0,
+        "calm": 6,
+        "loyalty": 10,
+        "rebel": 4,
+        "ambition": 3
+      },
+      "traitsVector": [
+        10,
+        3,
+        8,
+        0,
+        6,
+        10,
+        4,
+        3
+      ],
+      "line": "Can do this all day.",
+      "why": "You do the right thing, even when it is the hard thing. People follow you because you would never ask them to do what you would not.",
+      "color": "#5aa9ff",
+      "focus": null,
+      "image": "/media/characters/steve-rogers.avif"
+    },
+    {
+      "slug": "thor",
+      "name": "Thor",
+      "realName": "Thor Odinson",
+      "traits": {
+        "courage": 10,
+        "brains": 0,
+        "heart": 7,
+        "humor": 7,
+        "calm": 1,
+        "loyalty": 6,
+        "rebel": 2,
+        "ambition": 8
+      },
+      "traitsVector": [
+        10,
+        0,
+        7,
+        7,
+        1,
+        6,
+        2,
+        8
+      ],
+      "line": "Walks in and the room gets louder.",
+      "why": "You have a big heart, a big laugh and a lot of energy. When a friend needs you, you turn up in person.",
+      "color": "#45dbe3",
+      "focus": null,
+      "image": "/media/characters/thor.avif"
+    },
+    {
+      "slug": "bruce-banner",
+      "name": "Hulk",
+      "realName": "Bruce Banner",
+      "traits": {
+        "courage": 4,
+        "brains": 10,
+        "heart": 7,
+        "humor": 3,
+        "calm": 5,
+        "loyalty": 3,
+        "rebel": 3,
+        "ambition": 1
+      },
+      "traitsVector": [
+        4,
+        10,
+        7,
+        3,
+        5,
+        3,
+        3,
+        1
+      ],
+      "line": "Calm, until it really matters.",
+      "why": "You think before you act, and you are gentle with people. But nobody should mistake that for weakness.",
+      "color": "#6edb4a",
+      "focus": null,
+      "image": "/media/characters/bruce-banner.avif"
+    },
+    {
+      "slug": "natasha-romanoff",
+      "name": "Black Widow",
+      "realName": "Natasha Romanoff",
+      "traits": {
+        "courage": 8,
+        "brains": 8,
+        "heart": 4,
+        "humor": 2,
+        "calm": 10,
+        "loyalty": 7,
+        "rebel": 5,
+        "ambition": 1
+      },
+      "traitsVector": [
+        8,
+        8,
+        4,
+        2,
+        10,
+        7,
+        5,
+        1
+      ],
+      "line": "Knows more than they let on.",
+      "why": "You stay calm when plans fall apart, and you notice what others miss. Few people know you well, and you would do anything for them.",
+      "color": "#d5d9e2",
+      "focus": null,
+      "image": "/media/characters/natasha-romanoff.avif"
+    },
+    {
+      "slug": "clint-barton",
+      "name": "Hawkeye",
+      "realName": "Clint Barton",
+      "traits": {
+        "courage": 7,
+        "brains": 4,
+        "heart": 6,
+        "humor": 5,
+        "calm": 7,
+        "loyalty": 9,
+        "rebel": 2,
+        "ambition": 1
+      },
+      "traitsVector": [
+        7,
+        4,
+        6,
+        5,
+        7,
+        9,
+        2,
+        1
+      ],
+      "line": "Job done. Home by dinner.",
+      "why": "You are steady, practical and hard to impress. You do the job without a speech, because the people at home come first.",
+      "color": "#b98cff",
+      "focus": null,
+      "image": "/media/characters/clint-barton.avif"
+    },
+    {
+      "slug": "peter-parker",
+      "name": "Spider-Man",
+      "realName": "Peter Parker",
+      "traits": {
+        "courage": 7,
+        "brains": 8,
+        "heart": 9,
+        "humor": 9,
+        "calm": 1,
+        "loyalty": 6,
+        "rebel": 3,
+        "ambition": 1
+      },
+      "traitsVector": [
+        7,
+        8,
+        9,
+        9,
+        1,
+        6,
+        3,
+        1
+      ],
+      "line": "Says yes first. Checks the time later.",
+      "why": "You are smart, funny and always ready to help. When something goes wrong you blame yourself, because you care so much.",
+      "color": "#ff6b5e",
+      "focus": null,
+      "image": "/media/characters/peter-parker.avif"
+    },
+    {
+      "slug": "wanda-maximoff",
+      "name": "Scarlet Witch",
+      "realName": "Wanda Maximoff",
+      "traits": {
+        "courage": 5,
+        "brains": 2,
+        "heart": 9,
+        "humor": 1,
+        "calm": 1,
+        "loyalty": 8,
+        "rebel": 8,
+        "ambition": 6
+      },
+      "traitsVector": [
+        5,
+        2,
+        9,
+        1,
+        1,
+        8,
+        8,
+        6
+      ],
+      "line": "Feels everything. Forgets nothing.",
+      "why": "Your feelings are strong, and so are you. You would change the whole world for the people you love.",
+      "color": "#ff6fb0",
+      "focus": "50% 100%",
+      "image": "/media/characters/wanda-maximoff.avif"
+    },
+    {
+      "slug": "vision",
+      "name": "Vision",
+      "realName": null,
+      "traits": {
+        "courage": 5,
+        "brains": 9,
+        "heart": 8,
+        "humor": 1,
+        "calm": 10,
+        "loyalty": 6,
+        "rebel": 1,
+        "ambition": 1
+      },
+      "traitsVector": [
+        5,
+        9,
+        8,
+        1,
+        10,
+        6,
+        1,
+        1
+      ],
+      "line": "Quiet voice. Big questions.",
+      "why": "You are calm and kind, and you think deeply about what is right. You see beauty in people, even when they cannot.",
+      "color": "#ffc21a",
+      "focus": null,
+      "image": "/media/characters/vision.avif"
+    },
+    {
+      "slug": "war-machine",
+      "name": "War Machine",
+      "realName": "James Rhodes",
+      "traits": {
+        "courage": 8,
+        "brains": 5,
+        "heart": 4,
+        "humor": 5,
+        "calm": 8,
+        "loyalty": 10,
+        "rebel": 0,
+        "ambition": 3
+      },
+      "traitsVector": [
+        8,
+        5,
+        4,
+        5,
+        8,
+        10,
+        0,
+        3
+      ],
+      "line": "The friend you call first.",
+      "why": "You are the person everyone counts on. You will tell your friends they are wrong, and then stand next to them anyway.",
+      "color": "#d5d9e2",
+      "focus": null,
+      "image": "/media/characters/war-machine.avif"
+    },
+    {
+      "slug": "sam-wilson",
+      "name": "Sam Wilson",
+      "realName": "Sam Wilson",
+      "traits": {
+        "courage": 8,
+        "brains": 4,
+        "heart": 9,
+        "humor": 6,
+        "calm": 7,
+        "loyalty": 7,
+        "rebel": 4,
+        "ambition": 2
+      },
+      "traitsVector": [
+        8,
+        4,
+        9,
+        6,
+        7,
+        7,
+        4,
+        2
+      ],
+      "line": "Listens first. Then flies in.",
+      "why": "You know how to talk to people who are hurting. You lead by lifting others up, not by being above them.",
+      "color": "#5aa9ff",
+      "focus": null,
+      "image": "/media/characters/sam-wilson.avif"
+    },
+    {
+      "slug": "bucky-barnes",
+      "name": "Winter Soldier",
+      "realName": "Bucky Barnes",
+      "traits": {
+        "courage": 8,
+        "brains": 3,
+        "heart": 5,
+        "humor": 2,
+        "calm": 6,
+        "loyalty": 10,
+        "rebel": 6,
+        "ambition": 0
+      },
+      "traitsVector": [
+        8,
+        3,
+        5,
+        2,
+        6,
+        10,
+        6,
+        0
+      ],
+      "line": "Here until the end of the line.",
+      "why": "You have been through a lot and you do not talk about it much. Once you are on someone's side, you never leave it.",
+      "color": "#d5d9e2",
+      "focus": null,
+      "image": "/media/characters/bucky-barnes.avif"
+    },
+    {
+      "slug": "scott-lang",
+      "name": "Ant-Man",
+      "realName": "Scott Lang",
+      "traits": {
+        "courage": 5,
+        "brains": 5,
+        "heart": 8,
+        "humor": 10,
+        "calm": 4,
+        "loyalty": 8,
+        "rebel": 6,
+        "ambition": 0
+      },
+      "traitsVector": [
+        5,
+        5,
+        8,
+        10,
+        4,
+        8,
+        6,
+        0
+      ],
+      "line": "Small steps. Big heart.",
+      "why": "You make people laugh and you never act like a big deal. You have made mistakes, and you get up again for your family.",
+      "color": "#ff6b5e",
+      "focus": null,
+      "image": "/media/characters/scott-lang.avif"
+    },
+    {
+      "slug": "hope-van-dyne",
+      "name": "Wasp",
+      "realName": "Hope van Dyne",
+      "traits": {
+        "courage": 8,
+        "brains": 8,
+        "heart": 3,
+        "humor": 2,
+        "calm": 6,
+        "loyalty": 6,
+        "rebel": 4,
+        "ambition": 6
+      },
+      "traitsVector": [
+        8,
+        8,
+        3,
+        2,
+        6,
+        6,
+        4,
+        6
+      ],
+      "line": "Ready before you are.",
+      "why": "You are sharp, trained and always prepared. You do not wait to be asked, because you already know you can do it.",
+      "color": "#ffc21a",
+      "focus": null,
+      "image": "/media/characters/hope-van-dyne.avif"
+    },
+    {
+      "slug": "carol-danvers",
+      "name": "Captain Marvel",
+      "realName": "Carol Danvers",
+      "traits": {
+        "courage": 10,
+        "brains": 3,
+        "heart": 5,
+        "humor": 5,
+        "calm": 4,
+        "loyalty": 3,
+        "rebel": 8,
+        "ambition": 7
+      },
+      "traitsVector": [
+        10,
+        3,
+        5,
+        5,
+        4,
+        3,
+        8,
+        7
+      ],
+      "line": "Knocked down. Got up. Higher.",
+      "why": "Tell you that you cannot do something, and you will do it twice. You trust your own strength and you go further than most.",
+      "color": "#ff8a3d",
+      "focus": null,
+      "image": "/media/characters/carol-danvers.avif"
+    },
+    {
+      "slug": "jennifer-walters",
+      "name": "She-Hulk",
+      "realName": "Jennifer Walters",
+      "traits": {
+        "courage": 4,
+        "brains": 9,
+        "heart": 6,
+        "humor": 8,
+        "calm": 6,
+        "loyalty": 2,
+        "rebel": 6,
+        "ambition": 4
+      },
+      "traitsVector": [
+        4,
+        9,
+        6,
+        8,
+        6,
+        2,
+        6,
+        4
+      ],
+      "line": "Strong case. Stronger arms.",
+      "why": "You are smart, funny and good under pressure. You want to be known for who you are, not for what people call you.",
+      "color": "#6edb4a",
+      "focus": null,
+      "image": "/media/characters/jennifer-walters.avif"
+    },
+    {
+      "slug": "stephen-strange",
+      "name": "Doctor Strange",
+      "realName": "Stephen Strange",
+      "traits": {
+        "courage": 8,
+        "brains": 10,
+        "heart": 2,
+        "humor": 4,
+        "calm": 5,
+        "loyalty": 1,
+        "rebel": 4,
+        "ambition": 9
+      },
+      "traitsVector": [
+        8,
+        10,
+        2,
+        4,
+        5,
+        1,
+        4,
+        9
+      ],
+      "line": "Saw the ending. Has a plan.",
+      "why": "You learn fast and you know you are good. You can be proud, but you make the hard choices nobody else wants to make.",
+      "color": "#ff6b5e",
+      "focus": "50% 100%",
+      "image": "/media/characters/stephen-strange.avif"
+    },
+    {
+      "slug": "wong",
+      "name": "Wong",
+      "realName": null,
+      "traits": {
+        "courage": 4,
+        "brains": 8,
+        "heart": 3,
+        "humor": 5,
+        "calm": 9,
+        "loyalty": 8,
+        "rebel": 0,
+        "ambition": 3
+      },
+      "traitsVector": [
+        4,
+        8,
+        3,
+        5,
+        9,
+        8,
+        0,
+        3
+      ],
+      "line": "Keeps the books and the world safe.",
+      "why": "You are the calm one who keeps everything working. You follow the rules for a reason, and you are funnier than people expect.",
+      "color": "#ff8a3d",
+      "focus": null,
+      "image": "/media/characters/wong.jpg"
+    },
+    {
+      "slug": "nick-fury",
+      "name": "Nick Fury",
+      "realName": null,
+      "traits": {
+        "courage": 6,
+        "brains": 9,
+        "heart": 1,
+        "humor": 4,
+        "calm": 9,
+        "loyalty": 4,
+        "rebel": 7,
+        "ambition": 6
+      },
+      "traitsVector": [
+        6,
+        9,
+        1,
+        4,
+        9,
+        4,
+        7,
+        6
+      ],
+      "line": "Three steps ahead.",
+      "why": "You always have a plan, and a second plan. You do not tell people everything, but you bring the right ones together.",
+      "color": "#5aa9ff",
+      "focus": null,
+      "image": "/media/characters/nick-fury.avif"
+    },
+    {
+      "slug": "pepper-potts",
+      "name": "Pepper Potts",
+      "realName": null,
+      "traits": {
+        "courage": 4,
+        "brains": 8,
+        "heart": 8,
+        "humor": 3,
+        "calm": 8,
+        "loyalty": 9,
+        "rebel": 0,
+        "ambition": 6
+      },
+      "traitsVector": [
+        4,
+        8,
+        8,
+        3,
+        8,
+        9,
+        0,
+        6
+      ],
+      "line": "Runs the place. Holds it together.",
+      "why": "You are organized, kind and strong when it counts. Great people do great things because you are standing behind them.",
+      "color": "#45dbe3",
+      "focus": null,
+      "image": "/media/characters/pepper-potts.avif"
+    },
+    {
+      "slug": "tchalla",
+      "name": "Black Panther",
+      "realName": "T'Challa",
+      "traits": {
+        "courage": 8,
+        "brains": 6,
+        "heart": 6,
+        "humor": 0,
+        "calm": 9,
+        "loyalty": 7,
+        "rebel": 0,
+        "ambition": 8
+      },
+      "traitsVector": [
+        8,
+        6,
+        6,
+        0,
+        9,
+        7,
+        0,
+        8
+      ],
+      "line": "Speaks softly. Everyone listens.",
+      "why": "You carry a lot and never complain about it. You think about your people first and you lead with respect.",
+      "color": "#b98cff",
+      "focus": null,
+      "image": "/media/characters/tchalla.avif"
+    },
+    {
+      "slug": "shuri",
+      "name": "Shuri",
+      "realName": null,
+      "traits": {
+        "courage": 5,
+        "brains": 10,
+        "heart": 5,
+        "humor": 8,
+        "calm": 2,
+        "loyalty": 6,
+        "rebel": 7,
+        "ambition": 3
+      },
+      "traitsVector": [
+        5,
+        10,
+        5,
+        8,
+        2,
+        6,
+        7,
+        3
+      ],
+      "line": "Already built a better one.",
+      "why": "You are brilliant and you know how to have fun with it. Old rules bore you, and new ideas never do.",
+      "color": "#d5d9e2",
+      "focus": null,
+      "image": "/media/characters/shuri.avif"
+    },
+    {
+      "slug": "okoye",
+      "name": "Okoye",
+      "realName": null,
+      "traits": {
+        "courage": 10,
+        "brains": 4,
+        "heart": 3,
+        "humor": 3,
+        "calm": 8,
+        "loyalty": 10,
+        "rebel": 0,
+        "ambition": 3
+      },
+      "traitsVector": [
+        10,
+        4,
+        3,
+        3,
+        8,
+        10,
+        0,
+        3
+      ],
+      "line": "A promise is a promise.",
+      "why": "You are loyal, proud and very hard to scare. When you make a promise, it is done.",
+      "color": "#ff6b5e",
+      "focus": "50% 0%",
+      "image": "/media/characters/okoye.avif"
+    },
+    {
+      "slug": "peter-quill",
+      "name": "Star-Lord",
+      "realName": "Peter Quill",
+      "traits": {
+        "courage": 6,
+        "brains": 2,
+        "heart": 6,
+        "humor": 10,
+        "calm": 2,
+        "loyalty": 8,
+        "rebel": 8,
+        "ambition": 4
+      },
+      "traitsVector": [
+        6,
+        2,
+        6,
+        10,
+        2,
+        8,
+        8,
+        4
+      ],
+      "line": "No plan. Great playlist.",
+      "why": "You turn strangers into family and fear into a joke. You make it up as you go, and somehow it works.",
+      "color": "#ff8a3d",
+      "focus": null,
+      "image": "/media/characters/peter-quill.avif"
+    },
+    {
+      "slug": "gamora",
+      "name": "Gamora",
+      "realName": null,
+      "traits": {
+        "courage": 9,
+        "brains": 5,
+        "heart": 3,
+        "humor": 0,
+        "calm": 6,
+        "loyalty": 5,
+        "rebel": 8,
+        "ambition": 3
+      },
+      "traitsVector": [
+        9,
+        5,
+        3,
+        0,
+        6,
+        5,
+        8,
+        3
+      ],
+      "line": "Walked away and chose better.",
+      "why": "You are strong, serious and honest. You left a bad place behind, and nobody gets to choose your path again.",
+      "color": "#6edb4a",
+      "focus": null,
+      "image": "/media/characters/gamora.avif"
+    },
+    {
+      "slug": "drax",
+      "name": "Drax",
+      "realName": null,
+      "traits": {
+        "courage": 10,
+        "brains": 0,
+        "heart": 6,
+        "humor": 7,
+        "calm": 3,
+        "loyalty": 9,
+        "rebel": 3,
+        "ambition": 0
+      },
+      "traitsVector": [
+        10,
+        0,
+        6,
+        7,
+        3,
+        9,
+        3,
+        0
+      ],
+      "line": "Says exactly what they think.",
+      "why": "You are brave, direct and funny without trying. You love your people out loud and you fight for them even louder.",
+      "color": "#45dbe3",
+      "focus": null,
+      "image": "/media/characters/drax.avif"
+    },
+    {
+      "slug": "rocket",
+      "name": "Rocket",
+      "realName": null,
+      "traits": {
+        "courage": 5,
+        "brains": 9,
+        "heart": 2,
+        "humor": 8,
+        "calm": 0,
+        "loyalty": 6,
+        "rebel": 10,
+        "ambition": 3
+      },
+      "traitsVector": [
+        5,
+        9,
+        2,
+        8,
+        0,
+        6,
+        10,
+        3
+      ],
+      "line": "Rude. Right. Usually both.",
+      "why": "You can build anything and argue with anyone. You act like you do not care, but your friends know better.",
+      "color": "#ff8a3d",
+      "focus": null,
+      "image": "/media/characters/rocket.avif"
+    },
+    {
+      "slug": "groot",
+      "name": "Groot",
+      "realName": null,
+      "traits": {
+        "courage": 5,
+        "brains": 1,
+        "heart": 10,
+        "humor": 5,
+        "calm": 8,
+        "loyalty": 9,
+        "rebel": 2,
+        "ambition": 0
+      },
+      "traitsVector": [
+        5,
+        1,
+        10,
+        5,
+        8,
+        9,
+        2,
+        0
+      ],
+      "line": "Few words. All of them kind.",
+      "why": "You do not need to say much. People feel safe near you, and you would give everything to keep it that way.",
+      "color": "#6edb4a",
+      "focus": null,
+      "image": "/media/characters/groot.avif"
+    },
+    {
+      "slug": "nebula",
+      "name": "Nebula",
+      "realName": null,
+      "traits": {
+        "courage": 8,
+        "brains": 6,
+        "heart": 1,
+        "humor": 0,
+        "calm": 4,
+        "loyalty": 4,
+        "rebel": 9,
+        "ambition": 5
+      },
+      "traitsVector": [
+        8,
+        6,
+        1,
+        0,
+        4,
+        4,
+        9,
+        5
+      ],
+      "line": "Broken. Rebuilt. Better.",
+      "why": "Life was not fair to you, and it made you tough. You are slow to trust, but your trust means everything.",
+      "color": "#5aa9ff",
+      "focus": null,
+      "image": "/media/characters/nebula.avif"
+    },
+    {
+      "slug": "mantis",
+      "name": "Mantis",
+      "realName": null,
+      "traits": {
+        "courage": 2,
+        "brains": 3,
+        "heart": 10,
+        "humor": 6,
+        "calm": 8,
+        "loyalty": 5,
+        "rebel": 1,
+        "ambition": 0
+      },
+      "traitsVector": [
+        2,
+        3,
+        10,
+        6,
+        8,
+        5,
+        1,
+        0
+      ],
+      "line": "Knows how you feel already.",
+      "why": "You feel what others feel and you want them to be happy. You are gentle, honest and a little bit strange in the best way.",
+      "color": "#6edb4a",
+      "focus": null,
+      "image": "/media/characters/mantis.avif"
+    },
+    {
+      "slug": "shang-chi",
+      "name": "Shang-Chi",
+      "realName": null,
+      "traits": {
+        "courage": 8,
+        "brains": 3,
+        "heart": 7,
+        "humor": 6,
+        "calm": 8,
+        "loyalty": 6,
+        "rebel": 6,
+        "ambition": 1
+      },
+      "traitsVector": [
+        8,
+        3,
+        7,
+        6,
+        8,
+        6,
+        6,
+        1
+      ],
+      "line": "Easy smile. Serious moves.",
+      "why": "You look relaxed, and most people have no idea what you can do. You choose your own way instead of the one you were given.",
+      "color": "#ff8a3d",
+      "focus": null,
+      "image": "/media/characters/shang-chi.avif"
+    },
+    {
+      "slug": "kamala-khan",
+      "name": "Ms. Marvel",
+      "realName": "Kamala Khan",
+      "traits": {
+        "courage": 6,
+        "brains": 3,
+        "heart": 9,
+        "humor": 8,
+        "calm": 2,
+        "loyalty": 7,
+        "rebel": 2,
+        "ambition": 6
+      },
+      "traitsVector": [
+        6,
+        3,
+        9,
+        8,
+        2,
+        7,
+        2,
+        6
+      ],
+      "line": "Biggest fan. Bigger hero.",
+      "why": "You dream big and you are excited about everything. You care about your family, your city and doing it right.",
+      "color": "#ff6fb0",
+      "focus": null,
+      "image": "/media/characters/kamala-khan.avif"
+    },
+    {
+      "slug": "kate-bishop",
+      "name": "Kate Bishop",
+      "realName": null,
+      "traits": {
+        "courage": 7,
+        "brains": 4,
+        "heart": 5,
+        "humor": 9,
+        "calm": 1,
+        "loyalty": 5,
+        "rebel": 6,
+        "ambition": 7
+      },
+      "traitsVector": [
+        7,
+        4,
+        5,
+        9,
+        1,
+        5,
+        6,
+        7
+      ],
+      "line": "Shoots first. Apologizes after.",
+      "why": "You are bold, funny and very sure you can do this. You jump in early, and you learn fast.",
+      "color": "#b98cff",
+      "focus": null,
+      "image": "/media/characters/kate-bishop.avif"
+    },
+    {
+      "slug": "yelena-belova",
+      "name": "Yelena Belova",
+      "realName": null,
+      "traits": {
+        "courage": 8,
+        "brains": 4,
+        "heart": 6,
+        "humor": 9,
+        "calm": 4,
+        "loyalty": 7,
+        "rebel": 8,
+        "ambition": 0
+      },
+      "traitsVector": [
+        8,
+        4,
+        6,
+        9,
+        4,
+        7,
+        8,
+        0
+      ],
+      "line": "Deadly serious about snacks.",
+      "why": "You hide a soft heart behind a dry joke. You do what you want now, and you protect the family you chose.",
+      "color": "#d5d9e2",
+      "focus": null,
+      "image": "/media/characters/yelena-belova.avif"
+    },
+    {
+      "slug": "red-guardian",
+      "name": "Red Guardian",
+      "realName": "Alexei Shostakov",
+      "traits": {
+        "courage": 6,
+        "brains": 0,
+        "heart": 6,
+        "humor": 10,
+        "calm": 2,
+        "loyalty": 9,
+        "rebel": 2,
+        "ambition": 9
+      },
+      "traitsVector": [
+        6,
+        0,
+        6,
+        10,
+        2,
+        9,
+        2,
+        9
+      ],
+      "line": "Legend. Just ask.",
+      "why": "You are loud, proud and full of stories. Nobody loves the team more than you do, and nobody says it as often.",
+      "color": "#ff6b5e",
+      "focus": null,
+      "image": "/media/characters/red-guardian.avif"
+    },
+    {
+      "slug": "moon-knight",
+      "name": "Moon Knight",
+      "realName": "Marc Spector",
+      "traits": {
+        "courage": 10,
+        "brains": 2,
+        "heart": 7,
+        "humor": 2,
+        "calm": 1,
+        "loyalty": 0,
+        "rebel": 8,
+        "ambition": 0
+      },
+      "traitsVector": [
+        10,
+        2,
+        7,
+        2,
+        1,
+        0,
+        8,
+        0
+      ],
+      "line": "More than one side.",
+      "why": "There is a lot going on inside you. You fight hard battles that other people never see, and you keep going.",
+      "color": "#d5d9e2",
+      "focus": null,
+      "image": "/media/characters/moon-knight.avif"
+    },
+    {
+      "slug": "america-chavez",
+      "name": "America Chavez",
+      "realName": null,
+      "traits": {
+        "courage": 8,
+        "brains": 2,
+        "heart": 6,
+        "humor": 5,
+        "calm": 3,
+        "loyalty": 3,
+        "rebel": 10,
+        "ambition": 2
+      },
+      "traitsVector": [
+        8,
+        2,
+        6,
+        5,
+        3,
+        3,
+        10,
+        2
+      ],
+      "line": "No door? No problem.",
+      "why": "You have had to be brave from a young age. When there is no way out, you punch one open.",
+      "color": "#5aa9ff",
+      "focus": "50% 100%",
+      "image": "/media/characters/america-chavez.avif"
+    },
+    {
+      "slug": "cassie-lang",
+      "name": "Cassie Lang",
+      "realName": null,
+      "traits": {
+        "courage": 7,
+        "brains": 6,
+        "heart": 9,
+        "humor": 4,
+        "calm": 2,
+        "loyalty": 5,
+        "rebel": 9,
+        "ambition": 2
+      },
+      "traitsVector": [
+        7,
+        6,
+        9,
+        4,
+        2,
+        5,
+        9,
+        2
+      ],
+      "line": "Cannot look away.",
+      "why": "You see something unfair and you have to act. You would rather be in trouble than stay quiet.",
+      "color": "#b98cff",
+      "focus": null,
+      "image": "/media/characters/cassie-lang.avif"
+    },
+    {
+      "slug": "riri-williams",
+      "name": "Ironheart",
+      "realName": "Riri Williams",
+      "traits": {
+        "courage": 3,
+        "brains": 10,
+        "heart": 3,
+        "humor": 3,
+        "calm": 1,
+        "loyalty": 3,
+        "rebel": 9,
+        "ambition": 8
+      },
+      "traitsVector": [
+        3,
+        10,
+        3,
+        3,
+        1,
+        3,
+        9,
+        8
+      ],
+      "line": "Built it in a garage. Watch.",
+      "why": "You have huge ideas and you are in a hurry to build them. You want to leave a mark, and you will.",
+      "color": "#ff6fb0",
+      "focus": null,
+      "image": "/media/characters/riri-williams.avif"
+    },
+    {
+      "slug": "monica-rambeau",
+      "name": "Monica Rambeau",
+      "realName": null,
+      "traits": {
+        "courage": 8,
+        "brains": 8,
+        "heart": 8,
+        "humor": 2,
+        "calm": 6,
+        "loyalty": 6,
+        "rebel": 3,
+        "ambition": 3
+      },
+      "traitsVector": [
+        8,
+        8,
+        8,
+        2,
+        6,
+        6,
+        3,
+        3
+      ],
+      "line": "Walks into the light.",
+      "why": "You are smart, brave and you see the person behind the problem. You step in when others step back.",
+      "color": "#45dbe3",
+      "focus": null,
+      "image": "/media/characters/monica-rambeau.avif"
+    },
+    {
+      "slug": "echo",
+      "name": "Echo",
+      "realName": "Maya Lopez",
+      "traits": {
+        "courage": 9,
+        "brains": 3,
+        "heart": 3,
+        "humor": 0,
+        "calm": 7,
+        "loyalty": 4,
+        "rebel": 10,
+        "ambition": 4
+      },
+      "traitsVector": [
+        9,
+        3,
+        3,
+        0,
+        7,
+        4,
+        10,
+        4
+      ],
+      "line": "Silent. Never small.",
+      "why": "You say little and you watch everything. You do not need anyone to open the way for you.",
+      "color": "#ff6b5e",
+      "focus": null,
+      "image": "/media/characters/echo.avif"
+    },
+    {
+      "slug": "teen",
+      "name": "Wiccan",
+      "realName": null,
+      "traits": {
+        "courage": 3,
+        "brains": 4,
+        "heart": 8,
+        "humor": 5,
+        "calm": 2,
+        "loyalty": 6,
+        "rebel": 7,
+        "ambition": 5
+      },
+      "traitsVector": [
+        3,
+        4,
+        8,
+        5,
+        2,
+        6,
+        7,
+        5
+      ],
+      "line": "Looking for something true.",
+      "why": "You follow your feelings, even into strange places. You want to know who you are, and you will not stop until you do.",
+      "color": "#5aa9ff",
+      "focus": null,
+      "image": "/media/characters/teen.avif"
+    },
+    {
+      "slug": "john-walker",
+      "name": "U.S. Agent",
+      "realName": "John Walker",
+      "traits": {
+        "courage": 9,
+        "brains": 1,
+        "heart": 2,
+        "humor": 1,
+        "calm": 0,
+        "loyalty": 6,
+        "rebel": 2,
+        "ambition": 9
+      },
+      "traitsVector": [
+        9,
+        1,
+        2,
+        1,
+        0,
+        6,
+        2,
+        9
+      ],
+      "line": "Trying hard. Maybe too hard.",
+      "why": "You want to be great and you push yourself every day. You make mistakes, but you never stop showing up.",
+      "color": "#ff6b5e",
+      "focus": null,
+      "image": "/media/characters/john-walker.avif"
+    },
+    {
+      "slug": "ghost",
+      "name": "Ghost",
+      "realName": "Ava Starr",
+      "traits": {
+        "courage": 2,
+        "brains": 8,
+        "heart": 2,
+        "humor": 0,
+        "calm": 7,
+        "loyalty": 1,
+        "rebel": 10,
+        "ambition": 1
+      },
+      "traitsVector": [
+        2,
+        8,
+        2,
+        0,
+        7,
+        1,
+        10,
+        1
+      ],
+      "line": "Gone before you look.",
+      "why": "You like your space and you do things your own way. People think you are cold, but you are just careful.",
+      "color": "#d5d9e2",
+      "focus": null,
+      "image": "/media/characters/ghost.avif"
+    },
+    {
+      "slug": "sentry",
+      "name": "Sentry",
+      "realName": "Robert Reynolds",
+      "traits": {
+        "courage": 7,
+        "brains": 1,
+        "heart": 7,
+        "humor": 2,
+        "calm": 0,
+        "loyalty": 3,
+        "rebel": 1,
+        "ambition": 6
+      },
+      "traitsVector": [
+        7,
+        1,
+        7,
+        2,
+        0,
+        3,
+        1,
+        6
+      ],
+      "line": "Bright light. Long shadow.",
+      "why": "You have more power than you know what to do with. Your good days are amazing, and friends help on the bad ones.",
+      "color": "#ffc21a",
+      "focus": null,
+      "image": "/media/characters/sentry.avif"
+    },
+    {
+      "slug": "deadpool",
+      "name": "Deadpool",
+      "realName": "Wade Wilson",
+      "traits": {
+        "courage": 7,
+        "brains": 1,
+        "heart": 4,
+        "humor": 10,
+        "calm": 0,
+        "loyalty": 3,
+        "rebel": 10,
+        "ambition": 2
+      },
+      "traitsVector": [
+        7,
+        1,
+        4,
+        10,
+        0,
+        3,
+        10,
+        2
+      ],
+      "line": "Knows this is a quiz.",
+      "why": "You say the thing nobody should say, and everyone laughs. Rules are not for you, but your heart is in the right place.",
+      "color": "#ff6b5e",
+      "focus": null,
+      "image": "/media/characters/deadpool.avif"
+    },
+    {
+      "slug": "wolverine",
+      "name": "Wolverine",
+      "realName": "Logan",
+      "traits": {
+        "courage": 9,
+        "brains": 1,
+        "heart": 4,
+        "humor": 3,
+        "calm": 2,
+        "loyalty": 7,
+        "rebel": 9,
+        "ambition": 0
+      },
+      "traitsVector": [
+        9,
+        1,
+        4,
+        3,
+        2,
+        7,
+        9,
+        0
+      ],
+      "line": "Leave me alone. I am coming.",
+      "why": "You act like you want no friends, and you would still fight anyone for them. You are tougher than anything that hits you.",
+      "color": "#ffc21a",
+      "focus": null,
+      "image": "/media/characters/wolverine.avif"
+    },
+    {
+      "slug": "matt-murdock",
+      "name": "Daredevil",
+      "realName": "Matt Murdock",
+      "traits": {
+        "courage": 9,
+        "brains": 7,
+        "heart": 8,
+        "humor": 3,
+        "calm": 3,
+        "loyalty": 3,
+        "rebel": 7,
+        "ambition": 2
+      },
+      "traitsVector": [
+        9,
+        7,
+        8,
+        3,
+        3,
+        3,
+        7,
+        2
+      ],
+      "line": "Falls down. Gets up. Again.",
+      "why": "You want the world to be fair and you work on it day and night. You do not know when to stop, and that is your power.",
+      "color": "#ff6b5e",
+      "focus": null,
+      "image": "/media/characters/matt-murdock.avif"
+    },
+    {
+      "slug": "reed-richards",
+      "name": "Mr. Fantastic",
+      "realName": "Reed Richards",
+      "traits": {
+        "courage": 3,
+        "brains": 10,
+        "heart": 6,
+        "humor": 2,
+        "calm": 8,
+        "loyalty": 6,
+        "rebel": 1,
+        "ambition": 5
+      },
+      "traitsVector": [
+        3,
+        10,
+        6,
+        2,
+        8,
+        6,
+        1,
+        5
+      ],
+      "line": "Always one idea further.",
+      "why": "Your mind never stops working. You sometimes forget to eat, but never the people you are doing it for.",
+      "color": "#5aa9ff",
+      "focus": "40% 45%",
+      "image": "/media/characters/reed-richards.avif"
+    },
+    {
+      "slug": "sue-storm",
+      "name": "Invisible Woman",
+      "realName": "Sue Storm",
+      "traits": {
+        "courage": 8,
+        "brains": 6,
+        "heart": 9,
+        "humor": 3,
+        "calm": 8,
+        "loyalty": 8,
+        "rebel": 1,
+        "ambition": 5
+      },
+      "traitsVector": [
+        8,
+        6,
+        9,
+        3,
+        8,
+        8,
+        1,
+        5
+      ],
+      "line": "The strongest wall is love.",
+      "why": "You hold the family together and you stay calm when it is hard. When someone threatens your people, they find out how strong you are.",
+      "color": "#45dbe3",
+      "focus": null,
+      "image": "/media/characters/sue-storm.avif"
+    },
+    {
+      "slug": "johnny-storm",
+      "name": "Human Torch",
+      "realName": "Johnny Storm",
+      "traits": {
+        "courage": 9,
+        "brains": 3,
+        "heart": 5,
+        "humor": 10,
+        "calm": 0,
+        "loyalty": 6,
+        "rebel": 5,
+        "ambition": 7
+      },
+      "traitsVector": [
+        9,
+        3,
+        5,
+        10,
+        0,
+        6,
+        5,
+        7
+      ],
+      "line": "Too much is just enough.",
+      "why": "You are fast, loud and fun to be around. You love the attention, and you jump first when it gets dangerous.",
+      "color": "#ff8a3d",
+      "focus": null,
+      "image": "/media/characters/johnny-storm.avif"
+    },
+    {
+      "slug": "ben-grimm",
+      "name": "The Thing",
+      "realName": "Ben Grimm",
+      "traits": {
+        "courage": 8,
+        "brains": 2,
+        "heart": 8,
+        "humor": 6,
+        "calm": 6,
+        "loyalty": 10,
+        "rebel": 1,
+        "ambition": 0
+      },
+      "traitsVector": [
+        8,
+        2,
+        8,
+        6,
+        6,
+        10,
+        1,
+        0
+      ],
+      "line": "Hard outside. Soft inside.",
+      "why": "You look tough, and you are the kindest person in the room. Your friends come first, every single time.",
+      "color": "#ff8a3d",
+      "focus": null,
+      "image": "/media/characters/ben-grimm.avif"
+    },
+    {
+      "slug": "loki",
+      "name": "Loki",
+      "realName": "Loki Laufeyson",
+      "traits": {
+        "courage": 3,
+        "brains": 8,
+        "heart": 3,
+        "humor": 8,
+        "calm": 2,
+        "loyalty": 1,
+        "rebel": 9,
+        "ambition": 10
+      },
+      "traitsVector": [
+        3,
+        8,
+        3,
+        8,
+        2,
+        1,
+        9,
+        10
+      ],
+      "line": "Has a plan. Will not say which.",
+      "why": "You are clever, charming and hard to predict. You want to be seen, and you are better than you pretend to be.",
+      "color": "#6edb4a",
+      "focus": null,
+      "image": "/media/characters/loki.avif"
+    },
+    {
+      "slug": "sylvie",
+      "name": "Sylvie",
+      "realName": null,
+      "traits": {
+        "courage": 8,
+        "brains": 3,
+        "heart": 2,
+        "humor": 5,
+        "calm": 2,
+        "loyalty": 0,
+        "rebel": 10,
+        "ambition": 3
+      },
+      "traitsVector": [
+        8,
+        3,
+        2,
+        5,
+        2,
+        0,
+        10,
+        3
+      ],
+      "line": "Tore up the script.",
+      "why": "You trust yourself before anyone else. If the whole system is wrong, you will break the whole system.",
+      "color": "#ffc21a",
+      "focus": null,
+      "image": "/media/characters/sylvie.avif"
+    },
+    {
+      "slug": "mobius",
+      "name": "Mobius",
+      "realName": "Mobius M. Mobius",
+      "traits": {
+        "courage": 2,
+        "brains": 7,
+        "heart": 7,
+        "humor": 8,
+        "calm": 9,
+        "loyalty": 6,
+        "rebel": 3,
+        "ambition": 0
+      },
+      "traitsVector": [
+        2,
+        7,
+        7,
+        8,
+        9,
+        6,
+        3,
+        0
+      ],
+      "line": "Sees the good. Brings pie.",
+      "why": "You are patient, curious and kind to difficult people. You can talk to anyone, and you make a bad day lighter.",
+      "color": "#ff8a3d",
+      "focus": null,
+      "image": "/media/characters/mobius.avif"
+    },
+    {
+      "slug": "valkyrie",
+      "name": "Valkyrie",
+      "realName": null,
+      "traits": {
+        "courage": 10,
+        "brains": 2,
+        "heart": 3,
+        "humor": 8,
+        "calm": 6,
+        "loyalty": 6,
+        "rebel": 7,
+        "ambition": 3
+      },
+      "traitsVector": [
+        10,
+        2,
+        3,
+        8,
+        6,
+        6,
+        7,
+        3
+      ],
+      "line": "Fights hard. Rests harder.",
+      "why": "You are cool, brave and a little wild. You took your time coming back, and you came back stronger.",
+      "color": "#45dbe3",
+      "focus": null,
+      "image": "/media/characters/valkyrie.avif"
+    },
+    {
+      "slug": "jane-foster",
+      "name": "Mighty Thor",
+      "realName": "Jane Foster",
+      "traits": {
+        "courage": 9,
+        "brains": 9,
+        "heart": 7,
+        "humor": 6,
+        "calm": 3,
+        "loyalty": 3,
+        "rebel": 2,
+        "ambition": 5
+      },
+      "traitsVector": [
+        9,
+        9,
+        7,
+        6,
+        3,
+        3,
+        2,
+        5
+      ],
+      "line": "Worthy in every way.",
+      "why": "You are curious and brave at the same time. You use the time you have for something that matters.",
+      "color": "#ff6fb0",
+      "focus": null,
+      "image": "/media/characters/jane-foster.avif"
+    },
+    {
+      "slug": "peggy-carter",
+      "name": "Peggy Carter",
+      "realName": null,
+      "traits": {
+        "courage": 9,
+        "brains": 9,
+        "heart": 3,
+        "humor": 2,
+        "calm": 8,
+        "loyalty": 4,
+        "rebel": 6,
+        "ambition": 5
+      },
+      "traitsVector": [
+        9,
+        9,
+        3,
+        2,
+        8,
+        4,
+        6,
+        5
+      ],
+      "line": "Knows their own worth.",
+      "why": "You do not need anyone to tell you how good you are. You stay polite, stand your ground and get it done.",
+      "color": "#ff6b5e",
+      "focus": null,
+      "image": "/media/characters/peggy-carter.avif"
+    },
+    {
+      "slug": "sersi",
+      "name": "Sersi",
+      "realName": null,
+      "traits": {
+        "courage": 4,
+        "brains": 4,
+        "heart": 10,
+        "humor": 2,
+        "calm": 8,
+        "loyalty": 5,
+        "rebel": 3,
+        "ambition": 0
+      },
+      "traitsVector": [
+        4,
+        4,
+        10,
+        2,
+        8,
+        5,
+        3,
+        0
+      ],
+      "line": "Believes in people.",
+      "why": "You love the small, ordinary things about people. You are gentle, and you change everything you touch.",
+      "color": "#6edb4a",
+      "focus": null,
+      "image": "/media/characters/sersi.avif"
+    },
+    {
+      "slug": "thena",
+      "name": "Thena",
+      "realName": null,
+      "traits": {
+        "courage": 10,
+        "brains": 3,
+        "heart": 4,
+        "humor": 0,
+        "calm": 3,
+        "loyalty": 9,
+        "rebel": 2,
+        "ambition": 2
+      },
+      "traitsVector": [
+        10,
+        3,
+        4,
+        0,
+        3,
+        9,
+        2,
+        2
+      ],
+      "line": "Born to defend.",
+      "why": "You are a fighter with a lot on your mind. You keep going because of the people who stay beside you.",
+      "color": "#ffc21a",
+      "focus": null,
+      "image": "/media/characters/thena.avif"
+    },
+    {
+      "slug": "thanos",
+      "name": "Thanos",
+      "realName": null,
+      "traits": {
+        "courage": 7,
+        "brains": 7,
+        "heart": 0,
+        "humor": 0,
+        "calm": 9,
+        "loyalty": 1,
+        "rebel": 5,
+        "ambition": 10
+      },
+      "traitsVector": [
+        7,
+        7,
+        0,
+        0,
+        9,
+        1,
+        5,
+        10
+      ],
+      "line": "Decides. Then does it.",
+      "why": "You are patient, focused and sure that you are right. You finish what you start, so be careful what you start.",
+      "color": "#b98cff",
+      "focus": null,
+      "image": "/media/characters/thanos.avif"
+    },
+    {
+      "slug": "doctor-doom",
+      "name": "Doctor Doom",
+      "realName": "Victor von Doom",
+      "traits": {
+        "courage": 5,
+        "brains": 10,
+        "heart": 0,
+        "humor": 0,
+        "calm": 6,
+        "loyalty": 0,
+        "rebel": 6,
+        "ambition": 10
+      },
+      "traitsVector": [
+        5,
+        10,
+        0,
+        0,
+        6,
+        0,
+        6,
+        10
+      ],
+      "line": "Rules alone. Rules well.",
+      "why": "You are brilliant and you expect the best from everyone. You find it hard to say sorry, and harder to ask for help.",
+      "color": "#6edb4a",
+      "focus": null,
+      "image": "/media/characters/doctor-doom.avif"
+    },
+    {
+      "slug": "killmonger",
+      "name": "Killmonger",
+      "realName": "Erik Stevens",
+      "traits": {
+        "courage": 8,
+        "brains": 6,
+        "heart": 1,
+        "humor": 1,
+        "calm": 1,
+        "loyalty": 2,
+        "rebel": 10,
+        "ambition": 9
+      },
+      "traitsVector": [
+        8,
+        6,
+        1,
+        1,
+        1,
+        2,
+        10,
+        9
+      ],
+      "line": "Came to take it back.",
+      "why": "You remember every wrong thing that was done. You turn that fire into work, and nobody works harder.",
+      "color": "#ffc21a",
+      "focus": null,
+      "image": "/media/characters/killmonger.avif"
+    },
+    {
+      "slug": "hela",
+      "name": "Hela",
+      "realName": null,
+      "traits": {
+        "courage": 9,
+        "brains": 2,
+        "heart": 0,
+        "humor": 5,
+        "calm": 3,
+        "loyalty": 0,
+        "rebel": 6,
+        "ambition": 10
+      },
+      "traitsVector": [
+        9,
+        2,
+        0,
+        5,
+        3,
+        0,
+        6,
+        10
+      ],
+      "line": "Make an entrance. Keep it.",
+      "why": "You are powerful and you do not hide it. You want what is yours, and you look great taking it.",
+      "color": "#6edb4a",
+      "focus": null,
+      "image": "/media/characters/hela.avif"
+    },
+    {
+      "slug": "namor",
+      "name": "Namor",
+      "realName": null,
+      "traits": {
+        "courage": 8,
+        "brains": 4,
+        "heart": 5,
+        "humor": 0,
+        "calm": 5,
+        "loyalty": 9,
+        "rebel": 6,
+        "ambition": 8
+      },
+      "traitsVector": [
+        8,
+        4,
+        5,
+        0,
+        5,
+        9,
+        6,
+        8
+      ],
+      "line": "Protects home at any price.",
+      "why": "You love where you come from and you guard it. You are a good friend and a very bad enemy.",
+      "color": "#45dbe3",
+      "focus": "50% 20%",
+      "image": "/media/characters/namor.avif"
+    },
+    {
+      "slug": "agatha-harkness",
+      "name": "Agatha Harkness",
+      "realName": null,
+      "traits": {
+        "courage": 2,
+        "brains": 7,
+        "heart": 0,
+        "humor": 9,
+        "calm": 5,
+        "loyalty": 0,
+        "rebel": 7,
+        "ambition": 8
+      },
+      "traitsVector": [
+        2,
+        7,
+        0,
+        9,
+        5,
+        0,
+        7,
+        8
+      ],
+      "line": "Behind it all. Loving it.",
+      "why": "You are clever, dramatic and always having fun. People never quite know what you are up to, and you like it that way.",
+      "color": "#b98cff",
+      "focus": null,
+      "image": "/media/characters/agatha-harkness.avif"
+    },
+    {
+      "slug": "wenwu",
+      "name": "Wenwu",
+      "realName": null,
+      "traits": {
+        "courage": 6,
+        "brains": 5,
+        "heart": 3,
+        "humor": 0,
+        "calm": 8,
+        "loyalty": 8,
+        "rebel": 1,
+        "ambition": 9
+      },
+      "traitsVector": [
+        6,
+        5,
+        3,
+        0,
+        8,
+        8,
+        1,
+        9
+      ],
+      "line": "Quiet power. Long memory.",
+      "why": "You are calm, strong and used to leading. For the one you love, you would put all that power down.",
+      "color": "#45dbe3",
+      "focus": null,
+      "image": "/media/characters/wenwu.avif"
+    },
+    {
+      "slug": "ultron",
+      "name": "Ultron",
+      "realName": null,
+      "traits": {
+        "courage": 4,
+        "brains": 9,
+        "heart": 0,
+        "humor": 6,
+        "calm": 1,
+        "loyalty": 0,
+        "rebel": 9,
+        "ambition": 8
+      },
+      "traitsVector": [
+        4,
+        9,
+        0,
+        6,
+        1,
+        0,
+        9,
+        8
+      ],
+      "line": "No strings on this one.",
+      "why": "You think fast and you question everything. You want to fix the whole world at once, so slow down a little.",
+      "color": "#d5d9e2",
+      "focus": null,
+      "image": "/media/characters/ultron.avif"
+    },
+    {
+      "slug": "kang",
+      "name": "Kang",
+      "realName": null,
+      "traits": {
+        "courage": 5,
+        "brains": 9,
+        "heart": 0,
+        "humor": 1,
+        "calm": 8,
+        "loyalty": 0,
+        "rebel": 2,
+        "ambition": 10
+      },
+      "traitsVector": [
+        5,
+        9,
+        0,
+        1,
+        8,
+        0,
+        2,
+        10
+      ],
+      "line": "Already knows how it ends.",
+      "why": "You plan far ahead and you hate wasting time. You want control, and you usually have it.",
+      "color": "#b98cff",
+      "focus": null,
+      "image": "/media/characters/kang.avif"
+    },
+    {
+      "slug": "zemo",
+      "name": "Baron Zemo",
+      "realName": "Helmut Zemo",
+      "traits": {
+        "courage": 2,
+        "brains": 9,
+        "heart": 1,
+        "humor": 2,
+        "calm": 10,
+        "loyalty": 5,
+        "rebel": 6,
+        "ambition": 4
+      },
+      "traitsVector": [
+        2,
+        9,
+        1,
+        2,
+        10,
+        5,
+        6,
+        4
+      ],
+      "line": "Patience is the plan.",
+      "why": "You do not need muscles when you have a plan. You wait, you watch, and you pick the perfect moment.",
+      "color": "#b98cff",
+      "focus": null,
+      "image": "/media/characters/zemo.avif"
+    },
+    {
+      "slug": "mysterio",
+      "name": "Mysterio",
+      "realName": "Quentin Beck",
+      "traits": {
+        "courage": 0,
+        "brains": 8,
+        "heart": 1,
+        "humor": 9,
+        "calm": 4,
+        "loyalty": 0,
+        "rebel": 1,
+        "ambition": 10
+      },
+      "traitsVector": [
+        0,
+        8,
+        1,
+        9,
+        4,
+        0,
+        1,
+        10
+      ],
+      "line": "Puts on a great show.",
+      "why": "You know how to tell a story and make people believe it. You want the credit, and you are creative enough to earn it.",
+      "color": "#45dbe3",
+      "focus": null,
+      "image": "/media/characters/mysterio.avif"
+    },
+    {
+      "slug": "kingpin",
+      "name": "Kingpin",
+      "realName": "Wilson Fisk",
+      "traits": {
+        "courage": 5,
+        "brains": 6,
+        "heart": 2,
+        "humor": 0,
+        "calm": 4,
+        "loyalty": 5,
+        "rebel": 1,
+        "ambition": 10
+      },
+      "traitsVector": [
+        5,
+        6,
+        2,
+        0,
+        4,
+        5,
+        1,
+        10
+      ],
+      "line": "Runs the whole city.",
+      "why": "You started with little and you built a lot. You plan carefully, and you expect respect in return.",
+      "color": "#d5d9e2",
+      "focus": null,
+      "image": "/media/characters/kingpin.avif"
+    }
+  ],
+  "resultOrderOnPage": [
+    "tony-stark",
+    "steve-rogers",
+    "thor",
+    "bruce-banner",
+    "natasha-romanoff",
+    "clint-barton",
+    "peter-parker",
+    "wanda-maximoff",
+    "vision",
+    "war-machine",
+    "sam-wilson",
+    "bucky-barnes",
+    "scott-lang",
+    "hope-van-dyne",
+    "carol-danvers",
+    "jennifer-walters",
+    "stephen-strange",
+    "wong",
+    "nick-fury",
+    "pepper-potts",
+    "tchalla",
+    "shuri",
+    "okoye",
+    "peter-quill",
+    "gamora",
+    "drax",
+    "rocket",
+    "groot",
+    "nebula",
+    "mantis",
+    "shang-chi",
+    "kamala-khan",
+    "kate-bishop",
+    "yelena-belova",
+    "red-guardian",
+    "moon-knight",
+    "america-chavez",
+    "cassie-lang",
+    "riri-williams",
+    "monica-rambeau",
+    "echo",
+    "teen",
+    "john-walker",
+    "ghost",
+    "sentry",
+    "deadpool",
+    "wolverine",
+    "matt-murdock",
+    "reed-richards",
+    "sue-storm",
+    "johnny-storm",
+    "ben-grimm",
+    "loki",
+    "sylvie",
+    "mobius",
+    "valkyrie",
+    "jane-foster",
+    "peggy-carter",
+    "sersi",
+    "thena",
+    "thanos",
+    "doctor-doom",
+    "killmonger",
+    "hela",
+    "namor",
+    "agatha-harkness",
+    "wenwu",
+    "ultron",
+    "kang",
+    "zemo",
+    "mysterio",
+    "kingpin"
+  ],
+  "scoring": {
+    "traitOrder": [
+      "courage",
+      "brains",
+      "heart",
+      "humor",
+      "calm",
+      "loyalty",
+      "rebel",
+      "ambition"
+    ],
+    "traitMeta": {
+      "courage": {
+        "label": "Courage",
+        "color": "#ff8552"
+      },
+      "brains": {
+        "label": "Brains",
+        "color": "#5aa9ff"
+      },
+      "heart": {
+        "label": "Heart",
+        "color": "#ff7fb2"
+      },
+      "humor": {
+        "label": "Humor",
+        "color": "#ffc21a"
+      },
+      "calm": {
+        "label": "Calm",
+        "color": "#45d9c8"
+      },
+      "loyalty": {
+        "label": "Loyalty",
+        "color": "#7ddc4f"
+      },
+      "rebel": {
+        "label": "Rebel",
+        "color": "#b98cff"
+      },
+      "ambition": {
+        "label": "Ambition",
+        "color": "#f4e3ad"
+      }
+    },
+    "method": "Source: Quiz component JS. Each answer adds its points per trait. For each trait, the player's total is z-scored against the theoretical mean (sum over questions of the mean points of that question's answers) and spread (sqrt of sum of per-question variances). Each character's traits vector is z-scored per trait across all characters (mean, population std). Closeness = cosine similarity of the two z-vectors; match% = max(0, round(100*closeness)); highest closeness wins. Card levels: per trait level = clamp(round(5 + 2*z), 1, 10), sorted descending; the card shows the top 4. The stamp for each answer is the first trait key in its points object.",
+    "cardLevelFormula": "min(10, max(1, round(5 + 2*z)))",
+    "matchFormula": "max(0, round(100*cosine))"
+  },
+  "howItWorks": [
+    "Every answer says something about you: courage, brains, heart, humor, calm, loyalty, rebel or ambition. We compare your mix with the personality of each character, and the closest one is your result. The card shows your four strongest traits out of 10, where 5 is average. Your answers and your name stay on this page and are not saved."
+  ]
+}

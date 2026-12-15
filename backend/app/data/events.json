@@ -1,0 +1,898 @@
+{
+  "heading": "Major MCU events in order",
+  "intro": "19 events that shape the story, in the order they happen. Years are story time, not release dates.",
+  "spoilerNote": "Spoilers: this page gives away endings and credit scenes, up to VisionQuest and the 2026 cut of Avengers: Endgame.",
+  "eras": [
+    {
+      "name": "The first heroes",
+      "intro": null,
+      "colors": {
+        "background": "#2766ff",
+        "color": "#ffffff"
+      },
+      "events": [
+        {
+          "id": "captain-america-lost",
+          "navLabel": "Cap in the ice",
+          "when": "1945",
+          "title": "Captain America is lost in the ice",
+          "text": "Steve Rogers boards Red Skull's bomber to stop it from attacking American cities. During the fight, Red Skull grabs the Tesseract and it pulls him into space.\n\nSteve cannot land the plane safely, so he crashes it in the Arctic. He is frozen for almost 70 years.",
+          "paragraphs": [
+            "Steve Rogers boards Red Skull's bomber to stop it from attacking American cities. During the fight, Red Skull grabs the Tesseract and it pulls him into space.",
+            "Steve cannot land the plane safely, so he crashes it in the Arctic. He is frozen for almost 70 years."
+          ],
+          "whyItMatters": [
+            "Howard Stark finds the Tesseract while looking for Steve, so it ends up with S.H.I.E.L.D. Steve wakes up just before the Avengers are formed."
+          ],
+          "links": [],
+          "watch": [
+            "captain-america-the-first-avenger"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "steve-rogers",
+              "label": "Captain America (Steve Rogers)"
+            },
+            {
+              "slug": "red-skull",
+              "label": "Red Skull (Johann Schmidt)"
+            },
+            {
+              "slug": "peggy-carter",
+              "label": "Peggy Carter"
+            },
+            {
+              "slug": "bucky-barnes",
+              "label": "Winter Soldier (Bucky Barnes)"
+            }
+          ],
+          "image": "captain-america-the-first-avenger"
+        },
+        {
+          "id": "i-am-iron-man",
+          "navLabel": "I am Iron Man",
+          "when": "2008 (some guides say 2010)",
+          "title": "Tony Stark says he is Iron Man",
+          "text": "Weapons maker Tony Stark is captured in Afghanistan and builds an armored suit to escape. Back home he builds a better one and beats Obadiah Stane, the partner who betrayed him.\n\nHe is told to keep the suit a secret. Instead he tells the press, \"I am Iron Man.\"",
+          "paragraphs": [
+            "Weapons maker Tony Stark is captured in Afghanistan and builds an armored suit to escape. Back home he builds a better one and beats Obadiah Stane, the partner who betrayed him.",
+            "He is told to keep the suit a secret. Instead he tells the press, \"I am Iron Man.\""
+          ],
+          "whyItMatters": [
+            "The world now knows about a modern superhero. Soon after, Nick Fury comes to talk to Tony about the Avengers Initiative."
+          ],
+          "links": [],
+          "watch": [
+            "iron-man"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "tony-stark",
+              "label": "Iron Man (Tony Stark)"
+            },
+            {
+              "slug": "pepper-potts",
+              "label": "Pepper Potts"
+            },
+            {
+              "slug": "war-machine",
+              "label": "War Machine (James Rhodes)"
+            },
+            {
+              "slug": "nick-fury",
+              "label": "Nick Fury"
+            }
+          ],
+          "image": "iron-man"
+        },
+        {
+          "id": "battle-of-new-york",
+          "navLabel": "Battle of New York",
+          "when": "May 2012",
+          "title": "Battle of New York",
+          "text": "Loki steals the Tesseract and uses it to open a portal over Manhattan. The alien Chitauri army comes through.\n\nSix heroes fight together for the first time. Tony Stark flies a nuclear missile into the portal, and Natasha Romanoff closes it behind him.",
+          "paragraphs": [
+            "Loki steals the Tesseract and uses it to open a portal over Manhattan. The alien Chitauri army comes through.",
+            "Six heroes fight together for the first time. Tony Stark flies a nuclear missile into the portal, and Natasha Romanoff closes it behind him."
+          ],
+          "whyItMatters": [
+            "The Avengers become a team, and everyone learns that aliens are real. Thanos was behind the attack. The Time Heist later comes back to this day."
+          ],
+          "links": [],
+          "watch": [
+            "the-avengers"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "tony-stark",
+              "label": "Iron Man (Tony Stark)"
+            },
+            {
+              "slug": "steve-rogers",
+              "label": "Captain America (Steve Rogers)"
+            },
+            {
+              "slug": "thor",
+              "label": "Thor"
+            },
+            {
+              "slug": "bruce-banner",
+              "label": "Hulk (Bruce Banner)"
+            },
+            {
+              "slug": "natasha-romanoff",
+              "label": "Black Widow (Natasha Romanoff)"
+            },
+            {
+              "slug": "clint-barton",
+              "label": "Hawkeye (Clint Barton)"
+            },
+            {
+              "slug": "loki",
+              "label": "Loki"
+            },
+            {
+              "slug": "nick-fury",
+              "label": "Nick Fury"
+            }
+          ],
+          "image": "the-avengers"
+        }
+      ]
+    },
+    {
+      "name": "Things fall apart",
+      "intro": null,
+      "colors": {
+        "background": "#e11d2e",
+        "color": "#ffffff"
+      },
+      "events": [
+        {
+          "id": "fall-of-shield",
+          "navLabel": "Fall of S.H.I.E.L.D.",
+          "when": "2014",
+          "title": "The fall of S.H.I.E.L.D.",
+          "text": "Steve Rogers learns that Hydra has been hiding inside S.H.I.E.L.D. for decades. It plans to use three armed Helicarriers to kill millions of people it sees as a threat.\n\nSteve, Natasha Romanoff and Sam Wilson bring the Helicarriers down. Natasha puts the agency's secrets online for everyone to see.",
+          "paragraphs": [
+            "Steve Rogers learns that Hydra has been hiding inside S.H.I.E.L.D. for decades. It plans to use three armed Helicarriers to kill millions of people it sees as a threat.",
+            "Steve, Natasha Romanoff and Sam Wilson bring the Helicarriers down. Natasha puts the agency's secrets online for everyone to see."
+          ],
+          "whyItMatters": [
+            "The Avengers lose the agency that backed them. Steve also finds out that his friend Bucky Barnes is alive and was turned into the Winter Soldier."
+          ],
+          "links": [],
+          "watch": [
+            "captain-america-the-winter-soldier"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "steve-rogers",
+              "label": "Captain America (Steve Rogers)"
+            },
+            {
+              "slug": "natasha-romanoff",
+              "label": "Black Widow (Natasha Romanoff)"
+            },
+            {
+              "slug": "sam-wilson",
+              "label": "Captain America (Sam Wilson)"
+            },
+            {
+              "slug": "bucky-barnes",
+              "label": "Winter Soldier (Bucky Barnes)"
+            },
+            {
+              "slug": "nick-fury",
+              "label": "Nick Fury"
+            }
+          ],
+          "image": "captain-america-the-winter-soldier"
+        },
+        {
+          "id": "battle-of-sokovia",
+          "navLabel": "Sokovia",
+          "when": "2015",
+          "title": "Battle of Sokovia",
+          "text": "Tony Stark and Bruce Banner try to build a program that will protect the world. It becomes Ultron, who decides that people are the problem.\n\nUltron lifts a city in Sokovia into the sky so he can drop it and end human life. The Avengers get people out and break the city apart in the air. Pietro Maximoff dies saving Clint Barton.",
+          "paragraphs": [
+            "Tony Stark and Bruce Banner try to build a program that will protect the world. It becomes Ultron, who decides that people are the problem.",
+            "Ultron lifts a city in Sokovia into the sky so he can drop it and end human life. The Avengers get people out and break the city apart in the air. Pietro Maximoff dies saving Clint Barton."
+          ],
+          "whyItMatters": [
+            "Vision is born and Wanda Maximoff joins the Avengers. The damage leads to the Sokovia Accords and gives Zemo his reason for revenge."
+          ],
+          "links": [],
+          "watch": [
+            "avengers-age-of-ultron"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "tony-stark",
+              "label": "Iron Man (Tony Stark)"
+            },
+            {
+              "slug": "steve-rogers",
+              "label": "Captain America (Steve Rogers)"
+            },
+            {
+              "slug": "wanda-maximoff",
+              "label": "Scarlet Witch (Wanda Maximoff)"
+            },
+            {
+              "slug": "vision",
+              "label": "Vision"
+            },
+            {
+              "slug": "ultron",
+              "label": "Ultron"
+            },
+            {
+              "slug": "clint-barton",
+              "label": "Hawkeye (Clint Barton)"
+            }
+          ],
+          "image": "avengers-age-of-ultron"
+        },
+        {
+          "id": "civil-war",
+          "navLabel": "Civil War",
+          "when": "2016",
+          "title": "The Avengers split",
+          "text": "After more people die on a mission in Lagos, the United Nations wants control of the Avengers through the Sokovia Accords. Tony Stark signs. Steve Rogers refuses.\n\nZemo frames Bucky Barnes for a bombing that kills the king of Wakanda. The two sides fight at an airport in Germany. Zemo then shows Tony that Bucky, under Hydra's control, killed his parents.",
+          "paragraphs": [
+            "After more people die on a mission in Lagos, the United Nations wants control of the Avengers through the Sokovia Accords. Tony Stark signs. Steve Rogers refuses.",
+            "Zemo frames Bucky Barnes for a bombing that kills the king of Wakanda. The two sides fight at an airport in Germany. Zemo then shows Tony that Bucky, under Hydra's control, killed his parents."
+          ],
+          "whyItMatters": [
+            "The team breaks up and Steve goes on the run. The Avengers are still split when Thanos arrives. T'Challa becomes king of Wakanda, and Spider-Man meets the team."
+          ],
+          "links": [],
+          "watch": [
+            "captain-america-civil-war",
+            "black-panther",
+            "black-widow"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "tony-stark",
+              "label": "Iron Man (Tony Stark)"
+            },
+            {
+              "slug": "steve-rogers",
+              "label": "Captain America (Steve Rogers)"
+            },
+            {
+              "slug": "bucky-barnes",
+              "label": "Winter Soldier (Bucky Barnes)"
+            },
+            {
+              "slug": "tchalla",
+              "label": "Black Panther (T'Challa)"
+            },
+            {
+              "slug": "zemo",
+              "label": "Baron Zemo (Helmut Zemo)"
+            },
+            {
+              "slug": "peter-parker",
+              "label": "Spider-Man (Peter Parker)"
+            }
+          ],
+          "image": "captain-america-civil-war"
+        },
+        {
+          "id": "ragnarok",
+          "navLabel": "Ragnarok",
+          "when": "2017",
+          "title": "Ragnarok destroys Asgard",
+          "text": "When Odin dies, his first child Hela is set free. She breaks Thor's hammer and takes over Asgard, which makes her stronger.\n\nThor sees that he cannot beat her there. He has Loki wake the fire demon Surtur, who destroys Asgard and Hela with it. The people get away by ship.",
+          "paragraphs": [
+            "When Odin dies, his first child Hela is set free. She breaks Thor's hammer and takes over Asgard, which makes her stronger.",
+            "Thor sees that he cannot beat her there. He has Loki wake the fire demon Surtur, who destroys Asgard and Hela with it. The people get away by ship."
+          ],
+          "whyItMatters": [
+            "Asgard is gone and its people need a new home. Loki also took the Tesseract on his way out, and Thanos comes for it soon after."
+          ],
+          "links": [],
+          "watch": [
+            "thor-ragnarok"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "thor",
+              "label": "Thor"
+            },
+            {
+              "slug": "loki",
+              "label": "Loki"
+            },
+            {
+              "slug": "hela",
+              "label": "Hela"
+            },
+            {
+              "slug": "valkyrie",
+              "label": "Valkyrie"
+            },
+            {
+              "slug": "bruce-banner",
+              "label": "Hulk (Bruce Banner)"
+            },
+            {
+              "slug": "odin",
+              "label": "Odin"
+            }
+          ],
+          "image": "thor-ragnarok"
+        }
+      ]
+    },
+    {
+      "name": "The fight against Thanos",
+      "intro": null,
+      "colors": {
+        "background": "#7b3fe4",
+        "color": "#ffffff"
+      },
+      "events": [
+        {
+          "id": "snap",
+          "navLabel": "The Snap",
+          "when": "2018",
+          "title": "The Snap",
+          "text": "Thanos collects all six Infinity Stones. Heroes fight him on Titan and in Wakanda, but he takes the last Stone from Vision's forehead.\n\nHe snaps his fingers and half of all life in the universe turns to dust. A few weeks later the Avengers find him, but he has already destroyed the Stones. Thor kills him.",
+          "paragraphs": [
+            "Thanos collects all six Infinity Stones. Heroes fight him on Titan and in Wakanda, but he takes the last Stone from Vision's forehead.",
+            "He snaps his fingers and half of all life in the universe turns to dust. A few weeks later the Avengers find him, but he has already destroyed the Stones. Thor kills him."
+          ],
+          "whyItMatters": [
+            "The heroes lose, and there seems to be no way back. The world lives with the loss for five years."
+          ],
+          "links": [],
+          "watch": [
+            "avengers-infinity-war",
+            "ant-man-and-the-wasp",
+            "avengers-endgame"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "thanos",
+              "label": "Thanos"
+            },
+            {
+              "slug": "tony-stark",
+              "label": "Iron Man (Tony Stark)"
+            },
+            {
+              "slug": "steve-rogers",
+              "label": "Captain America (Steve Rogers)"
+            },
+            {
+              "slug": "thor",
+              "label": "Thor"
+            },
+            {
+              "slug": "stephen-strange",
+              "label": "Doctor Strange (Stephen Strange)"
+            },
+            {
+              "slug": "wanda-maximoff",
+              "label": "Scarlet Witch (Wanda Maximoff)"
+            },
+            {
+              "slug": "vision",
+              "label": "Vision"
+            },
+            {
+              "slug": "gamora",
+              "label": "Gamora"
+            }
+          ],
+          "image": "avengers-infinity-war"
+        },
+        {
+          "id": "time-heist",
+          "navLabel": "Time Heist",
+          "when": "2023",
+          "title": "The Time Heist",
+          "text": "Scott Lang gets out of the Quantum Realm after five years. For him it was only five hours, which gives the Avengers an idea for time travel.\n\nThey split up and take the six Stones from 1970, 2012, 2013 and 2014. Natasha Romanoff gives her life on Vormir for the Soul Stone.",
+          "paragraphs": [
+            "Scott Lang gets out of the Quantum Realm after five years. For him it was only five hours, which gives the Avengers an idea for time travel.",
+            "They split up and take the six Stones from 1970, 2012, 2013 and 2014. Natasha Romanoff gives her life on Vormir for the Soul Stone."
+          ],
+          "whyItMatters": [
+            "It makes it possible to bring everyone back. It also goes wrong twice: the Thanos of 2014 finds out, and the Loki of 2012 escapes with the Tesseract."
+          ],
+          "links": [],
+          "watch": [
+            "avengers-endgame",
+            "loki-s1"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "tony-stark",
+              "label": "Iron Man (Tony Stark)"
+            },
+            {
+              "slug": "steve-rogers",
+              "label": "Captain America (Steve Rogers)"
+            },
+            {
+              "slug": "natasha-romanoff",
+              "label": "Black Widow (Natasha Romanoff)"
+            },
+            {
+              "slug": "clint-barton",
+              "label": "Hawkeye (Clint Barton)"
+            },
+            {
+              "slug": "bruce-banner",
+              "label": "Hulk (Bruce Banner)"
+            },
+            {
+              "slug": "scott-lang",
+              "label": "Ant-Man (Scott Lang)"
+            },
+            {
+              "slug": "nebula",
+              "label": "Nebula"
+            },
+            {
+              "slug": "rocket",
+              "label": "Rocket"
+            }
+          ],
+          "image": "avengers-endgame"
+        },
+        {
+          "id": "blip",
+          "navLabel": "The Blip",
+          "when": "Fall 2023",
+          "title": "The Blip",
+          "text": "Bruce Banner puts on a new gauntlet with the six Stones and brings back everyone who vanished. They have not aged, but five years have passed.\n\nThe names can be confusing. Marvel's Kevin Feige calls the loss the Snap and the return the Blip. Many later titles use \"the Blip\" for the whole thing.",
+          "paragraphs": [
+            "Bruce Banner puts on a new gauntlet with the six Stones and brings back everyone who vanished. They have not aged, but five years have passed.",
+            "The names can be confusing. Marvel's Kevin Feige calls the loss the Snap and the return the Blip. Many later titles use \"the Blip\" for the whole thing."
+          ],
+          "whyItMatters": [
+            "Billions of people come back to homes, jobs and families that have moved on. Many later stories start from that problem."
+          ],
+          "links": [],
+          "watch": [
+            "avengers-endgame",
+            "spider-man-far-from-home",
+            "falcon-winter-soldier"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "bruce-banner",
+              "label": "Hulk (Bruce Banner)"
+            },
+            {
+              "slug": "tony-stark",
+              "label": "Iron Man (Tony Stark)"
+            },
+            {
+              "slug": "peter-parker",
+              "label": "Spider-Man (Peter Parker)"
+            },
+            {
+              "slug": "sam-wilson",
+              "label": "Captain America (Sam Wilson)"
+            }
+          ],
+          "image": "avengers-endgame"
+        },
+        {
+          "id": "battle-of-earth",
+          "navLabel": "Battle of Earth",
+          "when": "Fall 2023",
+          "title": "Battle of Earth",
+          "text": "The Thanos of 2014 follows the Avengers to the present and destroys their base. He wants to use the Stones to wipe out the universe and make a new one.\n\nThe heroes who just came back join the fight. Tony Stark takes the Stones and uses them to turn Thanos and his army to dust. It costs him his life.",
+          "paragraphs": [
+            "The Thanos of 2014 follows the Avengers to the present and destroys their base. He wants to use the Stones to wipe out the universe and make a new one.",
+            "The heroes who just came back join the fight. Tony Stark takes the Stones and uses them to turn Thanos and his army to dust. It costs him his life."
+          ],
+          "whyItMatters": [
+            "It ends the Infinity Saga. Tony is dead, Steve Rogers returns the Stones and stays in the past, and he gives his shield to Sam Wilson."
+          ],
+          "links": [],
+          "watch": [
+            "avengers-endgame"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "tony-stark",
+              "label": "Iron Man (Tony Stark)"
+            },
+            {
+              "slug": "steve-rogers",
+              "label": "Captain America (Steve Rogers)"
+            },
+            {
+              "slug": "thor",
+              "label": "Thor"
+            },
+            {
+              "slug": "thanos",
+              "label": "Thanos"
+            },
+            {
+              "slug": "carol-danvers",
+              "label": "Captain Marvel (Carol Danvers)"
+            },
+            {
+              "slug": "peter-parker",
+              "label": "Spider-Man (Peter Parker)"
+            },
+            {
+              "slug": "nebula",
+              "label": "Nebula"
+            },
+            {
+              "slug": "sam-wilson",
+              "label": "Captain America (Sam Wilson)"
+            }
+          ],
+          "image": "avengers-endgame"
+        }
+      ]
+    },
+    {
+      "name": "After the Blip",
+      "intro": null,
+      "colors": {
+        "background": "#ffd400",
+        "color": "#1a1a1a"
+      },
+      "events": [
+        {
+          "id": "multiverse-opens",
+          "navLabel": "Multiverse opens",
+          "when": "Outside normal time, seen after Endgame",
+          "title": "The multiverse opens",
+          "text": "The Loki who escaped in 2012 is arrested by the Time Variance Authority. This group removes every timeline except one, called the Sacred Timeline.\n\nLoki and Sylvie find the man who runs it, He Who Remains. He says he is all that stops a war between his other selves. Sylvie kills him anyway, and new timelines grow everywhere.",
+          "paragraphs": [
+            "The Loki who escaped in 2012 is arrested by the Time Variance Authority. This group removes every timeline except one, called the Sacred Timeline.",
+            "Loki and Sylvie find the man who runs it, He Who Remains. He says he is all that stops a war between his other selves. Sylvie kills him anyway, and new timelines grow everywhere."
+          ],
+          "whyItMatters": [
+            "Nobody is keeping the timelines in order any more. This is the start of the main story of the Multiverse Saga."
+          ],
+          "links": [],
+          "watch": [
+            "loki-s1",
+            "what-if-s1",
+            "ant-man-quantumania"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "loki",
+              "label": "Loki"
+            },
+            {
+              "slug": "sylvie",
+              "label": "Sylvie"
+            },
+            {
+              "slug": "mobius",
+              "label": "Mobius"
+            },
+            {
+              "slug": "he-who-remains",
+              "label": "He Who Remains"
+            },
+            {
+              "slug": "kang",
+              "label": "Kang the Conqueror"
+            }
+          ],
+          "image": "loki-s1"
+        },
+        {
+          "id": "westview",
+          "navLabel": "Westview",
+          "when": "Late 2023, about three weeks after the Blip",
+          "title": "Wanda takes over Westview",
+          "text": "Wanda Maximoff is grieving for Vision, and her magic turns the town of Westview into a TV sitcom. It makes a new Vision and two sons, and traps the people who live there in her story.\n\nThe witch Agatha Harkness works out what she is doing and tries to steal her power. Wanda beats her and lets the town go, but loses her family when the spell ends.",
+          "paragraphs": [
+            "Wanda Maximoff is grieving for Vision, and her magic turns the town of Westview into a TV sitcom. It makes a new Vision and two sons, and traps the people who live there in her story.",
+            "The witch Agatha Harkness works out what she is doing and tries to steal her power. Wanda beats her and lets the town go, but loses her family when the spell ends."
+          ],
+          "whyItMatters": [
+            "Wanda becomes the Scarlet Witch and starts to read the Darkhold, which leads into the second Doctor Strange film. Vision's old body is also rebuilt and flies away with his memories."
+          ],
+          "links": [],
+          "watch": [
+            "wandavision",
+            "doctor-strange-multiverse",
+            "agatha-all-along"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "wanda-maximoff",
+              "label": "Scarlet Witch (Wanda Maximoff)"
+            },
+            {
+              "slug": "vision",
+              "label": "Vision"
+            },
+            {
+              "slug": "agatha-harkness",
+              "label": "Agatha Harkness"
+            },
+            {
+              "slug": "monica-rambeau",
+              "label": "Monica Rambeau"
+            }
+          ],
+          "image": "wandavision"
+        },
+        {
+          "id": "new-captain-america",
+          "navLabel": "New Captain America",
+          "when": "2024",
+          "title": "Sam Wilson becomes Captain America",
+          "text": "Sam Wilson does not feel the shield is his, so he gives it to the government. They hand it to a soldier, John Walker, who later kills a man with it in public.\n\nSam and Bucky Barnes take the shield back. Sam wears it for the first time in New York, where he stops an attack by a group called the Flag Smashers.",
+          "paragraphs": [
+            "Sam Wilson does not feel the shield is his, so he gives it to the government. They hand it to a soldier, John Walker, who later kills a man with it in public.",
+            "Sam and Bucky Barnes take the shield back. Sam wears it for the first time in New York, where he stops an attack by a group called the Flag Smashers."
+          ],
+          "whyItMatters": [
+            "The world has a new Captain America. It also starts the path that takes John Walker to Valentina Allegra de Fontaine and the New Avengers."
+          ],
+          "links": [],
+          "watch": [
+            "falcon-winter-soldier",
+            "captain-america-brave-new-world"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "sam-wilson",
+              "label": "Captain America (Sam Wilson)"
+            },
+            {
+              "slug": "bucky-barnes",
+              "label": "Winter Soldier (Bucky Barnes)"
+            },
+            {
+              "slug": "john-walker",
+              "label": "U.S. Agent (John Walker)"
+            },
+            {
+              "slug": "zemo",
+              "label": "Baron Zemo (Helmut Zemo)"
+            },
+            {
+              "slug": "sharon-carter",
+              "label": "Sharon Carter"
+            }
+          ],
+          "image": "falcon-winter-soldier"
+        },
+        {
+          "id": "emergence",
+          "navLabel": "The Emergence",
+          "when": "2024",
+          "title": "The Emergence is stopped",
+          "text": "The Eternals learn why they were sent to Earth. A giant being called Tiamut is growing inside the planet, and its birth will destroy the world.\n\nMost of them turn against their maker, Arishem. Sersi uses their shared power to turn Tiamut to stone as it rises from the Indian Ocean.",
+          "paragraphs": [
+            "The Eternals learn why they were sent to Earth. A giant being called Tiamut is growing inside the planet, and its birth will destroy the world.",
+            "Most of them turn against their maker, Arishem. Sersi uses their shared power to turn Tiamut to stone as it rises from the Indian Ocean."
+          ],
+          "whyItMatters": [
+            "Earth is saved, but a huge stone body is left in the sea. In Captain America: Brave New World, countries argue over it after a rare metal, adamantium, is found there."
+          ],
+          "links": [],
+          "watch": [
+            "eternals",
+            "captain-america-brave-new-world"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "sersi",
+              "label": "Sersi"
+            },
+            {
+              "slug": "ikaris",
+              "label": "Ikaris"
+            },
+            {
+              "slug": "thena",
+              "label": "Thena"
+            },
+            {
+              "slug": "druig",
+              "label": "Druig"
+            }
+          ],
+          "image": "eternals"
+        }
+      ]
+    },
+    {
+      "name": "What comes next",
+      "intro": null,
+      "colors": {
+        "background": "#00c2a8",
+        "color": "#1a1a1a"
+      },
+      "events": [
+        {
+          "id": "peter-parker-forgotten",
+          "navLabel": "Peter is forgotten",
+          "when": "Late 2024",
+          "title": "The world forgets Peter Parker",
+          "text": "Everyone has learned that Peter Parker is Spider-Man. He asks Doctor Strange for a spell to make them forget, but it goes wrong and pulls in people from other universes who know him.\n\nPeter and two other Spider-Men cure the villains. When the sky starts to break open, the only fix is a new spell that makes everyone forget Peter Parker.",
+          "paragraphs": [
+            "Everyone has learned that Peter Parker is Spider-Man. He asks Doctor Strange for a spell to make them forget, but it goes wrong and pulls in people from other universes who know him.",
+            "Peter and two other Spider-Men cure the villains. When the sky starts to break open, the only fix is a new spell that makes everyone forget Peter Parker."
+          ],
+          "whyItMatters": [
+            "People from several universes meet for the first time. Peter is left alone, and that is where his next film picks up four years later."
+          ],
+          "links": [],
+          "watch": [
+            "spider-man-no-way-home",
+            "spider-man-brand-new-day"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "peter-parker",
+              "label": "Spider-Man (Peter Parker)"
+            },
+            {
+              "slug": "stephen-strange",
+              "label": "Doctor Strange (Stephen Strange)"
+            },
+            {
+              "slug": "ned-leeds",
+              "label": "Ned Leeds"
+            },
+            {
+              "slug": "happy-hogan",
+              "label": "Happy Hogan"
+            },
+            {
+              "slug": "matt-murdock",
+              "label": "Daredevil (Matt Murdock)"
+            }
+          ],
+          "image": "spider-man-no-way-home"
+        },
+        {
+          "id": "loki-holds-the-timelines",
+          "navLabel": "Loki saves time",
+          "when": "Outside normal time, after the multiverse opens",
+          "title": "Loki holds the timelines together",
+          "text": "The machine that handles the flow of time cannot cope with so many new timelines. Loki tries again and again to save it, and learns that it was built to delete them.\n\nHe destroys the machine, takes hold of the dying timelines himself and sits down at the end of time to keep them alive.",
+          "paragraphs": [
+            "The machine that handles the flow of time cannot cope with so many new timelines. Loki tries again and again to save it, and learns that it was built to delete them.",
+            "He destroys the machine, takes hold of the dying timelines himself and sits down at the end of time to keep them alive."
+          ],
+          "whyItMatters": [
+            "The multiverse is here to stay, and it lives because of Loki. The Time Variance Authority stops removing timelines and watches for versions of He Who Remains instead."
+          ],
+          "links": [],
+          "watch": [
+            "loki-s2",
+            "deadpool-wolverine"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "loki",
+              "label": "Loki"
+            },
+            {
+              "slug": "mobius",
+              "label": "Mobius"
+            },
+            {
+              "slug": "sylvie",
+              "label": "Sylvie"
+            },
+            {
+              "slug": "he-who-remains",
+              "label": "He Who Remains"
+            }
+          ],
+          "image": "loki-s2"
+        },
+        {
+          "id": "new-avengers",
+          "navLabel": "New Avengers",
+          "when": "2027",
+          "title": "The Void and the New Avengers",
+          "text": "Valentina Allegra de Fontaine tries to get rid of the agents who did her secret work. They survive and meet Bob, a test subject with great power and a dark side called the Void.\n\nThe Void covers New York in darkness. Yelena Belova and the others reach Bob inside it and help him take control. Valentina then presents them to the press as the New Avengers.",
+          "paragraphs": [
+            "Valentina Allegra de Fontaine tries to get rid of the agents who did her secret work. They survive and meet Bob, a test subject with great power and a dark side called the Void.",
+            "The Void covers New York in darkness. Yelena Belova and the others reach Bob inside it and help him take control. Valentina then presents them to the press as the New Avengers."
+          ],
+          "whyItMatters": [
+            "There is an official team of Avengers again, and Sam Wilson is putting together one of his own. In the last scene, set 14 months later, a ship with a \"4\" on it arrives from another universe."
+          ],
+          "links": [],
+          "watch": [
+            "thunderbolts",
+            "fantastic-four-first-steps"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "yelena-belova",
+              "label": "Yelena Belova"
+            },
+            {
+              "slug": "bucky-barnes",
+              "label": "Winter Soldier (Bucky Barnes)"
+            },
+            {
+              "slug": "john-walker",
+              "label": "U.S. Agent (John Walker)"
+            },
+            {
+              "slug": "red-guardian",
+              "label": "Red Guardian (Alexei Shostakov)"
+            },
+            {
+              "slug": "ghost",
+              "label": "Ghost (Ava Starr)"
+            },
+            {
+              "slug": "sentry",
+              "label": "Sentry (Robert Reynolds)"
+            }
+          ],
+          "image": "thunderbolts"
+        },
+        {
+          "id": "doctor-doom-appears",
+          "navLabel": "Doctor Doom",
+          "when": "About 2028 to 2029 in the main universe",
+          "title": "Doctor Doom appears",
+          "text": "In the Fantastic Four's universe, Sue Storm finds a man in a green cloak with her young son, Franklin. He is holding a metal mask.\n\nDoom also reaches the main universe. In the 2026 cut of Avengers: Endgame, he teleports Bruce Banner out of a cell and says he is there to \"collect\" him. In VisionQuest, he wakes Wanda Maximoff in the ruins of Mount Wundagore and says her powers will be his.",
+          "paragraphs": [
+            "In the Fantastic Four's universe, Sue Storm finds a man in a green cloak with her young son, Franklin. He is holding a metal mask.",
+            "Doom also reaches the main universe. In the 2026 cut of Avengers: Endgame, he teleports Bruce Banner out of a cell and says he is there to \"collect\" him. In VisionQuest, he wakes Wanda Maximoff in the ruins of Mount Wundagore and says her powers will be his."
+          ],
+          "whyItMatters": [
+            "These scenes lead into Avengers: Doomsday. So far, no film or show has explained his plan."
+          ],
+          "links": [
+            {
+              "label": "Read more about Doctor Doom",
+              "href": "/doctor-doom"
+            }
+          ],
+          "watch": [
+            "fantastic-four-first-steps",
+            "avengers-endgame"
+          ],
+          "mainCharacters": [
+            {
+              "slug": "doctor-doom",
+              "label": "Doctor Doom (Victor von Doom)"
+            },
+            {
+              "slug": "sue-storm",
+              "label": "Invisible Woman (Sue Storm)"
+            },
+            {
+              "slug": "bruce-banner",
+              "label": "Hulk (Bruce Banner)"
+            },
+            {
+              "slug": "wanda-maximoff",
+              "label": "Scarlet Witch (Wanda Maximoff)"
+            }
+          ],
+          "image": "fantastic-four-first-steps"
+        }
+      ]
+    }
+  ],
+  "howTheDatesWork": [
+    "Dates follow what the films and shows say, and Marvel's official timeline book where they are silent. Marvel has changed a few of them over the years, so some guides differ by a year or two.",
+    "Next: see who held each Infinity Stone or what to watch before Avengers: Doomsday."
+  ]
+}

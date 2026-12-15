@@ -1,0 +1,19 @@
+# dependencies & build output
+node_modules/
+frontend/dist/
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# secrets & local state — never commit
+.env
+backend/.env
+*.sqlite3
+*.sqlite3-*
+backend/backups/
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/

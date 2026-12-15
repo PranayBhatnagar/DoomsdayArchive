@@ -1,0 +1,451 @@
+{
+  "kicker": "Watch schedule",
+  "title": "Marvel binge planner",
+  "intro": "Choose what to watch and how much time you have each day. You get a finish date and a plan for every day. Avengers: Doomsday is not included because it is not out yet. Your choices are saved in this browser only.",
+  "titles": [
+    {
+      "slug": "captain-america-the-first-avenger",
+      "title": "Captain America: The First Avenger",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 124
+    },
+    {
+      "slug": "captain-marvel",
+      "title": "Captain Marvel",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 124
+    },
+    {
+      "slug": "iron-man",
+      "title": "Iron Man",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 126
+    },
+    {
+      "slug": "iron-man-2",
+      "title": "Iron Man 2",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 125
+    },
+    {
+      "slug": "the-incredible-hulk",
+      "title": "The Incredible Hulk",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 112
+    },
+    {
+      "slug": "thor",
+      "title": "Thor",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 115
+    },
+    {
+      "slug": "the-avengers",
+      "title": "The Avengers",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 143
+    },
+    {
+      "slug": "iron-man-3",
+      "title": "Iron Man 3",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 130
+    },
+    {
+      "slug": "thor-the-dark-world",
+      "title": "Thor: The Dark World",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 112
+    },
+    {
+      "slug": "captain-america-the-winter-soldier",
+      "title": "Captain America: The Winter Soldier",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 136
+    },
+    {
+      "slug": "guardians-of-the-galaxy",
+      "title": "Guardians of the Galaxy",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 122
+    },
+    {
+      "slug": "guardians-of-the-galaxy-vol-2",
+      "title": "Guardians of the Galaxy Vol. 2",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 136
+    },
+    {
+      "slug": "avengers-age-of-ultron",
+      "title": "Avengers: Age of Ultron",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 141
+    },
+    {
+      "slug": "ant-man",
+      "title": "Ant-Man",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 117
+    },
+    {
+      "slug": "captain-america-civil-war",
+      "title": "Captain America: Civil War",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 147
+    },
+    {
+      "slug": "black-widow",
+      "title": "Black Widow",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 134
+    },
+    {
+      "slug": "black-panther",
+      "title": "Black Panther",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 134
+    },
+    {
+      "slug": "spider-man-homecoming",
+      "title": "Spider-Man: Homecoming",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 133
+    },
+    {
+      "slug": "doctor-strange",
+      "title": "Doctor Strange",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 115
+    },
+    {
+      "slug": "thor-ragnarok",
+      "title": "Thor: Ragnarok",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 130
+    },
+    {
+      "slug": "ant-man-and-the-wasp",
+      "title": "Ant-Man and the Wasp",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 118
+    },
+    {
+      "slug": "avengers-infinity-war",
+      "title": "Avengers: Infinity War",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 149
+    },
+    {
+      "slug": "avengers-endgame",
+      "title": "Avengers: Endgame",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 181
+    },
+    {
+      "slug": "wandavision",
+      "title": "WandaVision",
+      "type": "SERIES",
+      "saga": "multiverse",
+      "minutes": 348
+    },
+    {
+      "slug": "falcon-winter-soldier",
+      "title": "The Falcon and the Winter Soldier",
+      "type": "SERIES",
+      "saga": "multiverse",
+      "minutes": 316
+    },
+    {
+      "slug": "shang-chi",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 132
+    },
+    {
+      "slug": "spider-man-far-from-home",
+      "title": "Spider-Man: Far From Home",
+      "type": "MOVIE",
+      "saga": "infinity",
+      "minutes": 129
+    },
+    {
+      "slug": "loki-s1",
+      "title": "Loki: Season 1",
+      "type": "SERIES",
+      "saga": "multiverse",
+      "minutes": 291
+    },
+    {
+      "slug": "what-if-s1",
+      "title": "What If...?: Season 1",
+      "type": "SERIES",
+      "saga": "multiverse",
+      "minutes": 294
+    },
+    {
+      "slug": "eternals",
+      "title": "Eternals",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 156
+    },
+    {
+      "slug": "spider-man-no-way-home",
+      "title": "Spider-Man: No Way Home",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 148
+    },
+    {
+      "slug": "doctor-strange-multiverse",
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 126
+    },
+    {
+      "slug": "hawkeye",
+      "title": "Hawkeye",
+      "type": "SERIES",
+      "saga": "multiverse",
+      "minutes": 288
+    },
+    {
+      "slug": "moon-knight",
+      "title": "Moon Knight",
+      "type": "SERIES",
+      "saga": "multiverse",
+      "minutes": 298
+    },
+    {
+      "slug": "black-panther-wakanda-forever",
+      "title": "Black Panther: Wakanda Forever",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 161
+    },
+    {
+      "slug": "echo",
+      "title": "Echo",
+      "type": "SERIES",
+      "saga": "multiverse",
+      "minutes": 208
+    },
+    {
+      "slug": "ms-marvel",
+      "title": "Ms. Marvel",
+      "type": "SERIES",
+      "saga": "multiverse",
+      "minutes": 285
+    },
+    {
+      "slug": "she-hulk",
+      "title": "She-Hulk: Attorney at Law",
+      "type": "SERIES",
+      "saga": "multiverse",
+      "minutes": 306
+    },
+    {
+      "slug": "thor-love-and-thunder",
+      "title": "Thor: Love and Thunder",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 119
+    },
+    {
+      "slug": "ironheart",
+      "title": "Ironheart",
+      "type": "SERIES",
+      "saga": "multiverse",
+      "minutes": 305
+    },
+    {
+      "slug": "werewolf-by-night",
+      "title": "Werewolf by Night",
+      "type": "SPECIAL",
+      "saga": "multiverse",
+      "minutes": 53
+    },
+    {
+      "slug": "guardians-holiday-special",
+      "title": "The Guardians of the Galaxy Holiday Special",
+      "type": "SPECIAL",
+      "saga": "multiverse",
+      "minutes": 42
+    },
+    {
+      "slug": "ant-man-quantumania",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 124
+    },
+    {
+      "slug": "guardians-vol-3",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 150
+    },
+    {
+      "slug": "secret-invasion",
+      "title": "Secret Invasion",
+      "type": "SERIES",
+      "saga": "multiverse",
+      "minutes": 272
+    },
+    {
+      "slug": "loki-s2",
+      "title": "Loki: Season 2",
+      "type": "SERIES",
+      "saga": "multiverse",
+      "minutes": 307
+    },
+    {
+      "slug": "the-marvels",
+      "title": "The Marvels",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 105
+    },
+    {
+      "slug": "deadpool-wolverine",
+      "title": "Deadpool & Wolverine",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 128
+    },
+    {
+      "slug": "agatha-all-along",
+      "title": "Agatha All Along",
+      "type": "SERIES",
+      "saga": "multiverse",
+      "minutes": 375
+    },
+    {
+      "slug": "captain-america-brave-new-world",
+      "title": "Captain America: Brave New World",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 118
+    },
+    {
+      "slug": "daredevil-born-again",
+      "title": "Daredevil: Born Again",
+      "type": "SERIES",
+      "saga": "multiverse",
+      "minutes": 435
+    },
+    {
+      "slug": "thunderbolts",
+      "title": "Thunderbolts*",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 127
+    },
+    {
+      "slug": "fantastic-four-first-steps",
+      "title": "The Fantastic Four: First Steps",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 114
+    },
+    {
+      "slug": "spider-man-brand-new-day",
+      "title": "Spider-Man: Brand New Day",
+      "type": "MOVIE",
+      "saga": "multiverse",
+      "minutes": 145
+    }
+  ],
+  "presets": [
+    {
+      "scope": "all",
+      "label": "Everything released"
+    },
+    {
+      "scope": "infinity",
+      "label": "Infinity Saga"
+    },
+    {
+      "scope": "multiverse",
+      "label": "Multiverse Saga"
+    },
+    {
+      "scope": "films",
+      "label": "Films only"
+    }
+  ],
+  "scopeRules": {
+    "all": "every title",
+    "films": "type == MOVIE",
+    "infinity": "saga == infinity",
+    "multiverse": "saga == multiverse"
+  },
+  "hourOptions": [
+    1,
+    2,
+    3,
+    5,
+    8
+  ],
+  "customHours": {
+    "min": 0.5,
+    "max": 12,
+    "step": 0.5
+  },
+  "defaults": {
+    "scope": "all",
+    "hours": 3,
+    "start": null,
+    "skipWatched": true
+  },
+  "maxStartDate": "2099-12-31",
+  "storageKey": "marvelworld.planner.v1",
+  "algorithm": "Day budget = round(60*hours) minutes. Titles go in timeline order. Before each title, if the minutes left in the current day are less than min(title minutes, 30 if title minutes > budget), a new day starts. A title is split into parts across days only when it is longer than a day, each part using up the rest of the day. Titles with no minutes are left out. Start date = chosen start if later than today, else today.",
+  "copy": {
+    "choicesHeading": "Your choices",
+    "whatToWatch": "What to watch",
+    "timePerDay": "Time per day",
+    "orTypeHours": "Or type hours",
+    "startDate": "Start date",
+    "skipWatched": "Skip what I have watched ({n} titles ticked)",
+    "planHeading": "Your plan",
+    "finishLabel": "You finish on",
+    "timeLeftLabel": "Time left",
+    "daysLabel": "Days",
+    "dayByDayHeading": "Day by day",
+    "dayByDayNote": "In timeline order. A title that fits in one day is never split. Longer ones carry on the next day.",
+    "partLabel": "Part {part} of {parts}",
+    "showOtherDays": "Show the other {n} days",
+    "doomsdayVerdict": {
+      "yes": "Yes, you finish in time. Avengers: Doomsday reaches cinemas on {date}, {n} days after you finish.",
+      "same": "Just about. Avengers: Doomsday reaches cinemas on {date}, the same day you finish.",
+      "no": "No, not in time. Avengers: Doomsday reaches cinemas on {date}, {n} days before you finish."
+    }
+  }
+}

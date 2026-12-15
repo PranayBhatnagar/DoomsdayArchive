@@ -1,0 +1,225 @@
+{
+  "name": "Marvel Timeline",
+  "domain": "marveltimeline.space",
+  "seo": {
+    "title": "Marvel Timeline: MCU Movies and Shows in Order",
+    "description": "Watch the MCU in chronological order: 55 movies, series and specials from Captain America: The First Avenger to Avengers: Doomsday. Tick off what you have seen."
+  },
+  "tagline": "Fan-made MCU watch order, character stories, and comics paths. Not affiliated with Marvel or Disney.",
+  "homeIntro": "Chronological MCU watch order: 55 films, series, and specials. Tick what you've seen. Your progress stays on this device.",
+  "homeCtas": [
+    {
+      "label": "Start watching →",
+      "href": "/#captain-america-the-first-avenger"
+    },
+    {
+      "label": "Take the quiz",
+      "text": "Check which Avenger character you are",
+      "href": "/quiz"
+    },
+    {
+      "label": "Meet the characters →",
+      "href": "/characters",
+      "heading": "End of the known saga",
+      "text": "Full chronological path complete. Browse the roster next."
+    }
+  ],
+  "nav": [
+    {
+      "label": "Timeline",
+      "href": "/"
+    },
+    {
+      "label": "Characters",
+      "href": "/characters"
+    },
+    {
+      "label": "Shop",
+      "href": "/shop"
+    },
+    {
+      "label": "More",
+      "children": [
+        {
+          "label": "Doctor Doom",
+          "href": "/doctor-doom"
+        },
+        {
+          "label": "Watch guides",
+          "href": "/guides"
+        },
+        {
+          "label": "Binge planner",
+          "href": "/planner"
+        },
+        {
+          "label": "Infinity Stones",
+          "href": "/infinity-stones"
+        },
+        {
+          "label": "Major events",
+          "href": "/events"
+        },
+        {
+          "label": "Fan theories",
+          "href": "/fan-theories"
+        },
+        {
+          "label": "Character quiz",
+          "href": "/quiz"
+        },
+        {
+          "label": "Comics",
+          "href": "/comics"
+        }
+      ]
+    }
+  ],
+  "headerButtons": [
+    "Share",
+    "Support"
+  ],
+  "share": {
+    "title": "Share this site",
+    "options": [
+      {
+        "label": "COPY LINK"
+      },
+      {
+        "label": "WHATSAPP",
+        "urlTemplate": "https://wa.me/?text=MCU%20chronological%20watch%20order.%20Tick%20what%20you%27ve%20seen.%20https%3A%2F%2Fmarveltimeline.space"
+      },
+      {
+        "label": "X / TWITTER",
+        "urlTemplate": "https://twitter.com/intent/tweet?text=MCU%20chronological%20watch%20order.%20Tick%20what%20you%27ve%20seen.&url=https%3A%2F%2Fmarveltimeline.space"
+      },
+      {
+        "label": "FACEBOOK",
+        "urlTemplate": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmarveltimeline.space"
+      },
+      {
+        "label": "TELEGRAM",
+        "urlTemplate": "https://t.me/share/url?url=https%3A%2F%2Fmarveltimeline.space&text=MCU%20chronological%20watch%20order.%20Tick%20what%20you%27ve%20seen."
+      },
+      {
+        "label": "REDDIT",
+        "urlTemplate": "https://www.reddit.com/submit?url=https%3A%2F%2Fmarveltimeline.space&title=Marvel%20Timeline"
+      }
+    ]
+  },
+  "footerLinks": [
+    {
+      "label": "Timeline",
+      "href": "/"
+    },
+    {
+      "label": "Characters",
+      "href": "/characters"
+    },
+    {
+      "label": "Doctor Doom",
+      "href": "/doctor-doom"
+    },
+    {
+      "label": "Watch guides",
+      "href": "/guides"
+    },
+    {
+      "label": "Binge planner",
+      "href": "/planner"
+    },
+    {
+      "label": "Infinity Stones",
+      "href": "/infinity-stones"
+    },
+    {
+      "label": "Major events",
+      "href": "/events"
+    },
+    {
+      "label": "Fan theories",
+      "href": "/fan-theories"
+    },
+    {
+      "label": "Character quiz",
+      "href": "/quiz"
+    },
+    {
+      "label": "Comics",
+      "href": "/comics"
+    },
+    {
+      "label": "Shop",
+      "href": "/shop"
+    }
+  ],
+  "footerHeadings": [
+    "Explore",
+    "Contact"
+  ],
+  "footerNote": "Made for fans · Contact for tips & feedback",
+  "copyright": "© 2026 Marvel Timeline",
+  "disclaimers": [
+    "Fan-made MCU watch order, character stories, and comics paths. Not affiliated with Marvel or Disney.",
+    "As an Amazon Associate I earn from qualifying purchases.",
+    "DISCLAIMER: Marvel Timeline is a fan showcase. Comics are copyrighted by Marvel. Read them in the official Marvel Comics app or buy them from official retailers. We only link you there. As an Amazon Associate I earn from qualifying purchases."
+  ],
+  "stats": {
+    "films": 39,
+    "series": 14,
+    "specials": 2,
+    "titles": 55,
+    "characters": 105,
+    "labels": {
+      "films": "Films",
+      "series": "Series",
+      "specials": "Specials",
+      "watched": "Watched"
+    }
+  },
+  "topBars": {
+    "doomsday": {
+      "label": "He is coming",
+      "cta": "Meet Doctor Doom",
+      "href": "/doctor-doom",
+      "releasedLabel": "Doomsday is in cinemas now"
+    },
+    "promo": [
+      "Follow me on X",
+      "Open for sale or advertise"
+    ]
+  },
+  "support": {
+    "dialogTitle": "From one Marvel fan to another",
+    "paragraphs": [
+      "These stories mean a lot to me, so I made this site free for every fan. If it made your marathon better, a coffee helps me keep it alive.",
+      "I love you 3000."
+    ],
+    "button": {
+      "label": "Buy me a coffee",
+      "url": null
+    },
+    "copyLinkText": "Or copy the link for a fellow fan",
+    "floatingButton": [
+      "Buy me a coffee",
+      "Keep this site alive"
+    ],
+    "footerBlock": {
+      "heading": "Keep this free site alive",
+      "text": "If it helped you, a coffee helps pay to keep it online.",
+      "button": "Buy me a coffee"
+    }
+  },
+  "comicsPage": {
+    "kicker": "Reading paths with official links",
+    "title": "MCU Comics",
+    "intro": "Curated reading orders that pair with our timeline. We don't host comics. Every link opens an official Marvel page, the Marvel Comics app, or Amazon for print and merch.",
+    "appButton": "Open the Marvel Comics app ↗",
+    "shopButton": "Buy comics in the shop →"
+  },
+  "storage": {
+    "watched": "marvelworld.watched.v1",
+    "planner": "marvelworld.planner.v1",
+    "amazonStore": "marveltimeline.amazonStore"
+  }
+}

@@ -1,0 +1,5753 @@
+[
+  {
+    "slug": "tony-stark",
+    "name": "Iron Man",
+    "realName": "Tony Stark",
+    "affiliation": "Avengers",
+    "status": "DECEASED",
+    "bio": "Genius inventor who became the founding Avenger.",
+    "storyIntro": "Tony Stark was a rich inventor who built weapons for the military.",
+    "story": [
+      "Tony Stark was a rich inventor who built weapons for the military. After he was kidnapped, he built the first Iron Man suit to escape. He became a hero, helped start the Avengers, and later gave his life to stop Thanos."
+    ],
+    "powers": [
+      "Genius inventor",
+      "Iron Man armor",
+      "Flight and energy blasts",
+      "Repulsor beams"
+    ],
+    "appearances": [
+      "iron-man",
+      "iron-man-2",
+      "the-incredible-hulk",
+      "the-avengers",
+      "iron-man-3",
+      "avengers-age-of-ultron",
+      "captain-america-civil-war",
+      "spider-man-homecoming",
+      "avengers-infinity-war",
+      "avengers-endgame"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "iron-man",
+        "note": "Film, set in 2010"
+      },
+      {
+        "slug": "iron-man-2",
+        "note": "Film, set in 2011"
+      },
+      {
+        "slug": "the-incredible-hulk",
+        "note": "Film, set in 2011, small role"
+      },
+      {
+        "slug": "the-avengers",
+        "note": "Film, set in 2012"
+      },
+      {
+        "slug": "iron-man-3",
+        "note": "Film, set in 2012"
+      },
+      {
+        "slug": "avengers-age-of-ultron",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "spider-man-homecoming",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      }
+    ],
+    "appearsWith": [
+      "pepper-potts",
+      "war-machine",
+      "natasha-romanoff",
+      "steve-rogers",
+      "bruce-banner",
+      "nick-fury"
+    ],
+    "portrait": "/media/characters/tony-stark.avif",
+    "thumb": "/media/thumbs/tony-stark.webp",
+    "facts": {
+      "Real name": "Tony Stark",
+      "Affiliation": "Avengers",
+      "Movies and shows": "10"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "steve-rogers",
+    "name": "Captain America",
+    "realName": "Steve Rogers",
+    "affiliation": "Avengers",
+    "status": "ALIVE",
+    "bio": "Super-soldier and symbol of hope.",
+    "storyIntro": "Steve Rogers was a small, sickly young man from Brooklyn who wanted to fight in World War II.",
+    "story": [
+      "Steve Rogers was a small, sickly young man from Brooklyn who wanted to fight in World War II. He got the super soldier serum and became Captain America. He woke up in the modern world and led the Avengers. After Thanos was beaten, he went back in time to live with Peggy Carter. He returned as an old man and gave his shield to Sam Wilson."
+    ],
+    "powers": [
+      "Super soldier strength",
+      "Enhanced speed and stamina",
+      "Vibranium shield",
+      "Master combatant"
+    ],
+    "appearances": [
+      "captain-america-the-first-avenger",
+      "captain-marvel",
+      "the-avengers",
+      "captain-america-the-winter-soldier",
+      "avengers-age-of-ultron",
+      "ant-man",
+      "captain-america-civil-war",
+      "spider-man-homecoming",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-america-the-first-avenger",
+        "note": "Film, set in 1942-1945"
+      },
+      {
+        "slug": "captain-marvel",
+        "note": "Film, set in 1995, small role"
+      },
+      {
+        "slug": "the-avengers",
+        "note": "Film, set in 2012"
+      },
+      {
+        "slug": "captain-america-the-winter-soldier",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "avengers-age-of-ultron",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "ant-man",
+        "note": "Film, set in 2015, small role"
+      },
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "spider-man-homecoming",
+        "note": "Film, set in 2016, small role"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "natasha-romanoff",
+      "sam-wilson",
+      "bucky-barnes",
+      "nick-fury",
+      "peggy-carter",
+      "tony-stark"
+    ],
+    "portrait": "/media/characters/steve-rogers.avif",
+    "thumb": "/media/thumbs/steve-rogers.webp",
+    "facts": {
+      "Real name": "Steve Rogers",
+      "Affiliation": "Avengers",
+      "Movies and shows": "11"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "thor",
+    "name": "Thor",
+    "realName": "Thor Odinson",
+    "affiliation": "Avengers",
+    "status": "ALIVE",
+    "bio": "God of Thunder and prince of Asgard.",
+    "storyIntro": "Thor is the God of Thunder and prince of Asgard.",
+    "story": [
+      "Thor is the God of Thunder and prince of Asgard. He was sent to Earth to learn humility and became an Avenger. He lost his home in Ragnarok and fought Thanos. He now travels with Love, the daughter Gorr left in his care."
+    ],
+    "powers": [
+      "God of Thunder",
+      "Mjolnir and Stormbreaker",
+      "Lightning control",
+      "Super strength and durability"
+    ],
+    "appearances": [
+      "thor",
+      "the-avengers",
+      "thor-the-dark-world",
+      "avengers-age-of-ultron",
+      "doctor-strange",
+      "thor-ragnarok",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "thor-love-and-thunder",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "thor",
+        "note": "Film, set in 2011"
+      },
+      {
+        "slug": "the-avengers",
+        "note": "Film, set in 2012"
+      },
+      {
+        "slug": "thor-the-dark-world",
+        "note": "Film, set in 2013"
+      },
+      {
+        "slug": "avengers-age-of-ultron",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "doctor-strange",
+        "note": "Film, set in 2016-2017, small role"
+      },
+      {
+        "slug": "thor-ragnarok",
+        "note": "Film, set in 2017"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "thor-love-and-thunder",
+        "note": "Film, set in 2025"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "loki",
+      "steve-rogers",
+      "bruce-banner",
+      "nick-fury",
+      "jane-foster",
+      "thanos"
+    ],
+    "portrait": "/media/characters/thor.avif",
+    "thumb": "/media/thumbs/thor.webp",
+    "facts": {
+      "Real name": "Thor Odinson",
+      "Affiliation": "Avengers",
+      "Movies and shows": "10"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "bruce-banner",
+    "name": "Hulk",
+    "realName": "Bruce Banner",
+    "affiliation": "Avengers",
+    "status": "ALIVE",
+    "bio": "Scientist who transforms into the Hulk.",
+    "storyIntro": "Bruce Banner is a smart scientist who turns into the Hulk when angry.",
+    "story": [
+      "Bruce Banner is a smart scientist who turns into the Hulk when angry. He spent years running from the military before joining the Avengers. He later merged mind and muscle as Smart Hulk and helped undo the Snap. In Brand New Day he is a professor who uses a device to hold the Hulk back. A scene added to the 2026 re-release of Endgame shows Doctor Doom taking him away."
+    ],
+    "powers": [
+      "Gamma-powered strength",
+      "Near-unstoppable rage form",
+      "Brilliant scientist",
+      "Regeneration"
+    ],
+    "appearances": [
+      "captain-marvel",
+      "the-incredible-hulk",
+      "the-avengers",
+      "iron-man-3",
+      "avengers-age-of-ultron",
+      "thor-ragnarok",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "shang-chi",
+      "she-hulk",
+      "spider-man-brand-new-day"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-marvel",
+        "note": "Film, set in 1995, small role"
+      },
+      {
+        "slug": "the-incredible-hulk",
+        "note": "Film, set in 2011"
+      },
+      {
+        "slug": "the-avengers",
+        "note": "Film, set in 2012"
+      },
+      {
+        "slug": "iron-man-3",
+        "note": "Film, set in 2012, small role"
+      },
+      {
+        "slug": "avengers-age-of-ultron",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "thor-ragnarok",
+        "note": "Film, set in 2017"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "shang-chi",
+        "note": "Film, set in 2024, small role"
+      },
+      {
+        "slug": "she-hulk",
+        "note": "Series, set in 2025"
+      },
+      {
+        "slug": "spider-man-brand-new-day",
+        "note": "Film, set in 2028"
+      }
+    ],
+    "appearsWith": [
+      "tony-stark",
+      "wong",
+      "natasha-romanoff",
+      "thor",
+      "war-machine",
+      "steve-rogers"
+    ],
+    "portrait": "/media/characters/bruce-banner.avif",
+    "thumb": "/media/thumbs/bruce-banner.webp",
+    "facts": {
+      "Real name": "Bruce Banner",
+      "Affiliation": "Avengers",
+      "Movies and shows": "11"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "natasha-romanoff",
+    "name": "Black Widow",
+    "realName": "Natasha Romanoff",
+    "affiliation": "Avengers",
+    "status": "DECEASED",
+    "bio": "Master spy and Avenger.",
+    "storyIntro": "Natasha Romanoff was trained as a child assassin in the Red Room.",
+    "story": [
+      "Natasha Romanoff was trained as a child assassin in the Red Room. She left that life and joined S.H.I.E.L.D. and the Avengers. She gave her life on Vormir so the team could get the Soul Stone."
+    ],
+    "powers": [
+      "Master spy",
+      "Expert martial artist",
+      "Weapons and gadgets",
+      "Stealth and infiltration"
+    ],
+    "appearances": [
+      "captain-marvel",
+      "iron-man-2",
+      "the-avengers",
+      "captain-america-the-winter-soldier",
+      "avengers-age-of-ultron",
+      "captain-america-civil-war",
+      "black-widow",
+      "avengers-infinity-war",
+      "avengers-endgame"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-marvel",
+        "note": "Film, set in 1995, small role"
+      },
+      {
+        "slug": "iron-man-2",
+        "note": "Film, set in 2011"
+      },
+      {
+        "slug": "the-avengers",
+        "note": "Film, set in 2012"
+      },
+      {
+        "slug": "captain-america-the-winter-soldier",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "avengers-age-of-ultron",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "black-widow",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      }
+    ],
+    "appearsWith": [
+      "steve-rogers",
+      "nick-fury",
+      "tony-stark",
+      "war-machine",
+      "wanda-maximoff",
+      "sam-wilson"
+    ],
+    "portrait": "/media/characters/natasha-romanoff.avif",
+    "thumb": "/media/thumbs/natasha-romanoff.webp",
+    "facts": {
+      "Real name": "Natasha Romanoff",
+      "Affiliation": "Avengers",
+      "Movies and shows": "9"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "clint-barton",
+    "name": "Hawkeye",
+    "realName": "Clint Barton",
+    "affiliation": "Avengers",
+    "status": "ALIVE",
+    "bio": "Elite archer and founding Avenger.",
+    "storyIntro": "Clint Barton is one of the world's best archers and a founding Avenger.",
+    "story": [
+      "Clint Barton is one of the world's best archers and a founding Avenger. After the Snap took his family, he became the violent vigilante Ronin. He came back for the Time Heist and later trained Kate Bishop."
+    ],
+    "powers": [
+      "Expert archer",
+      "Trick arrows",
+      "Close combat skills",
+      "Tactical leadership"
+    ],
+    "appearances": [
+      "thor",
+      "the-avengers",
+      "avengers-age-of-ultron",
+      "captain-america-civil-war",
+      "avengers-endgame",
+      "hawkeye"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "thor",
+        "note": "Film, set in 2011, small role"
+      },
+      {
+        "slug": "the-avengers",
+        "note": "Film, set in 2012"
+      },
+      {
+        "slug": "avengers-age-of-ultron",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "hawkeye",
+        "note": "Series, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "natasha-romanoff",
+      "tony-stark",
+      "thor",
+      "steve-rogers",
+      "nick-fury",
+      "thanos"
+    ],
+    "portrait": "/media/characters/clint-barton.avif",
+    "thumb": "/media/thumbs/clint-barton.webp",
+    "facts": {
+      "Real name": "Clint Barton",
+      "Affiliation": "Avengers",
+      "Movies and shows": "6"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "peter-parker",
+    "name": "Spider-Man",
+    "realName": "Peter Parker",
+    "affiliation": "Avengers",
+    "status": "ALIVE",
+    "bio": "Spider-powered hero from Queens, New York.",
+    "storyIntro": "Peter Parker is a Queens teen who got spider powers from a bite.",
+    "story": [
+      "Peter Parker is a Queens teen who got spider powers from a bite. Tony Stark mentored him, and he fought villains while still in high school. In No Way Home he had the whole world forget him to keep the multiverse safe. In Brand New Day, four years later, his powers change and he starts to let people back into his life."
+    ],
+    "powers": [
+      "Spider strength and agility",
+      "Wall-crawling",
+      "Spider-sense",
+      "Web shooters"
+    ],
+    "appearances": [
+      "captain-america-civil-war",
+      "spider-man-homecoming",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "spider-man-far-from-home",
+      "spider-man-no-way-home",
+      "spider-man-brand-new-day"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "spider-man-homecoming",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "spider-man-far-from-home",
+        "note": "Film, set in 2024"
+      },
+      {
+        "slug": "spider-man-no-way-home",
+        "note": "Film, set in 2024"
+      },
+      {
+        "slug": "spider-man-brand-new-day",
+        "note": "Film, set in 2028"
+      }
+    ],
+    "appearsWith": [
+      "ned-leeds",
+      "stephen-strange",
+      "wong",
+      "happy-hogan",
+      "tony-stark",
+      "steve-rogers"
+    ],
+    "portrait": "/media/characters/peter-parker.avif",
+    "thumb": "/media/thumbs/peter-parker.webp",
+    "facts": {
+      "Real name": "Peter Parker",
+      "Affiliation": "Avengers",
+      "Movies and shows": "7"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "stephen-strange",
+    "name": "Doctor Strange",
+    "realName": "Stephen Strange",
+    "affiliation": "Masters of the Mystic Arts",
+    "status": "ALIVE",
+    "bio": "Former surgeon who protects Earth with magic.",
+    "storyIntro": "Stephen Strange was a top surgeon until a car crash ruined his hands.",
+    "story": [
+      "Stephen Strange was a top surgeon until a car crash ruined his hands. He went to Kamar-Taj and learned magic, becoming one of Earth's strongest sorcerers. He now guards reality and deals with threats from the multiverse. In the longer cut of Brand New Day, a green portal takes him and Wong."
+    ],
+    "powers": [
+      "Mystic arts",
+      "Portal creation",
+      "Magic shields and whips",
+      "Astral projection"
+    ],
+    "appearances": [
+      "doctor-strange",
+      "thor-ragnarok",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "spider-man-no-way-home",
+      "doctor-strange-multiverse",
+      "spider-man-brand-new-day"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "doctor-strange",
+        "note": "Film, set in 2016-2017"
+      },
+      {
+        "slug": "thor-ragnarok",
+        "note": "Film, set in 2017, small role"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "spider-man-no-way-home",
+        "note": "Film, set in 2024"
+      },
+      {
+        "slug": "doctor-strange-multiverse",
+        "note": "Film, set in 2024"
+      },
+      {
+        "slug": "spider-man-brand-new-day",
+        "note": "Film, set in 2028, only in the longer 2026 cut"
+      }
+    ],
+    "appearsWith": [
+      "wong",
+      "ned-leeds",
+      "peter-parker",
+      "thor",
+      "bruce-banner",
+      "wanda-maximoff"
+    ],
+    "portrait": "/media/characters/stephen-strange.avif",
+    "thumb": "/media/thumbs/stephen-strange.webp",
+    "facts": {
+      "Real name": "Stephen Strange",
+      "Affiliation": "Masters of the Mystic Arts",
+      "Movies and shows": "7"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "wong",
+    "name": "Wong",
+    "realName": null,
+    "affiliation": "Masters of the Mystic Arts",
+    "status": "ALIVE",
+    "bio": "Sorcerer Supreme and former librarian of Kamar-Taj.",
+    "storyIntro": "Wong was the stern librarian of Kamar-Taj who trained new sorcerers.",
+    "story": [
+      "Wong was the stern librarian of Kamar-Taj who trained new sorcerers. He became Sorcerer Supreme and helps guard Earth's sanctums. He is Strange's loyal partner when mystic threats appear."
+    ],
+    "powers": [
+      "Mystic arts",
+      "Portal creation",
+      "Combat magic",
+      "Sorcerer Supreme"
+    ],
+    "appearances": [
+      "doctor-strange",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "shang-chi",
+      "spider-man-no-way-home",
+      "doctor-strange-multiverse",
+      "she-hulk",
+      "spider-man-brand-new-day"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "doctor-strange",
+        "note": "Film, set in 2016-2017"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "shang-chi",
+        "note": "Film, set in 2024"
+      },
+      {
+        "slug": "spider-man-no-way-home",
+        "note": "Film, set in 2024"
+      },
+      {
+        "slug": "doctor-strange-multiverse",
+        "note": "Film, set in 2024"
+      },
+      {
+        "slug": "she-hulk",
+        "note": "Series, set in 2025"
+      },
+      {
+        "slug": "spider-man-brand-new-day",
+        "note": "Film, set in 2028, only in the longer 2026 cut"
+      }
+    ],
+    "appearsWith": [
+      "stephen-strange",
+      "bruce-banner",
+      "ned-leeds",
+      "peter-parker",
+      "wanda-maximoff",
+      "thor"
+    ],
+    "portrait": "/media/characters/wong.jpg",
+    "thumb": "/media/thumbs/wong.webp",
+    "facts": {
+      "Affiliation": "Masters of the Mystic Arts",
+      "Movies and shows": "8"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "wanda-maximoff",
+    "name": "Scarlet Witch",
+    "realName": "Wanda Maximoff",
+    "affiliation": "Avengers",
+    "status": "ALIVE",
+    "bio": "Chaos magic wielder who reshaped reality.",
+    "storyIntro": "Wanda Maximoff is a Sokovian orphan whose powers were woken up by the Mind Stone.",
+    "story": [
+      "Wanda Maximoff is a Sokovian orphan whose powers were woken up by the Mind Stone. Her grief over Vision led her to trap a town in a fake sitcom in Westview. She later hunted America Chavez across the multiverse to reach a world where her sons were real. She gave up and brought Mount Wundagore down on herself. VisionQuest ends with Doctor Doom waking her there."
+    ],
+    "powers": [
+      "Chaos magic",
+      "Reality warping",
+      "Telekinesis",
+      "Energy blasts"
+    ],
+    "appearances": [
+      "captain-america-the-winter-soldier",
+      "avengers-age-of-ultron",
+      "captain-america-civil-war",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "wandavision",
+      "doctor-strange-multiverse"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-america-the-winter-soldier",
+        "note": "Film, set in 2014, small role"
+      },
+      {
+        "slug": "avengers-age-of-ultron",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "wandavision",
+        "note": "Series, set in 2023"
+      },
+      {
+        "slug": "doctor-strange-multiverse",
+        "note": "Film, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "natasha-romanoff",
+      "sam-wilson",
+      "steve-rogers",
+      "vision",
+      "peggy-carter",
+      "tony-stark"
+    ],
+    "portrait": "/media/characters/wanda-maximoff.avif",
+    "thumb": "/media/thumbs/wanda-maximoff.webp",
+    "facts": {
+      "Real name": "Wanda Maximoff",
+      "Affiliation": "Avengers",
+      "Movies and shows": "7"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "vision",
+    "name": "Vision",
+    "realName": null,
+    "affiliation": "Avengers",
+    "status": "ALIVE",
+    "bio": "Synthetic being created with the Mind Stone.",
+    "storyIntro": "Vision was made from a body Ultron built for himself, Tony Stark's AI J.A.R.V.I.S., and the Mind Stone.",
+    "story": [
+      "Vision was made from a body Ultron built for himself, Tony Stark's AI J.A.R.V.I.S., and the Mind Stone. He joined the Avengers and fell in love with Wanda. He died when Thanos took the stone, but he returned in WandaVision in a rebuilt white body. In VisionQuest he finds his son Tommy."
+    ],
+    "powers": [
+      "Density control",
+      "Flight",
+      "Energy beam from Mind Stone",
+      "Super strength"
+    ],
+    "appearances": [
+      "avengers-age-of-ultron",
+      "captain-america-civil-war",
+      "avengers-infinity-war",
+      "wandavision"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "avengers-age-of-ultron",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "wandavision",
+        "note": "Series, set in 2023"
+      }
+    ],
+    "appearsWith": [
+      "wanda-maximoff",
+      "natasha-romanoff",
+      "sam-wilson",
+      "tony-stark",
+      "war-machine",
+      "steve-rogers"
+    ],
+    "portrait": "/media/characters/vision.avif",
+    "thumb": "/media/thumbs/vision.webp",
+    "facts": {
+      "Affiliation": "Avengers",
+      "Movies and shows": "4"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "tchalla",
+    "name": "Black Panther",
+    "realName": "T'Challa",
+    "affiliation": "Avengers",
+    "status": "DECEASED",
+    "bio": "King of Wakanda and Black Panther.",
+    "storyIntro": "T'Challa was the king of Wakanda and the Black Panther.",
+    "story": [
+      "T'Challa was the king of Wakanda and the Black Panther. He beat Killmonger, opened Wakanda to the world, and fought with the Avengers. He died of an illness, off-screen, at the start of Wakanda Forever, leaving his nation in mourning."
+    ],
+    "powers": [
+      "Black Panther suit",
+      "Vibranium claws",
+      "Enhanced senses",
+      "Royal combat training"
+    ],
+    "appearances": [
+      "captain-america-civil-war",
+      "black-panther",
+      "avengers-infinity-war",
+      "avengers-endgame"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "black-panther",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      }
+    ],
+    "appearsWith": [
+      "bucky-barnes",
+      "okoye",
+      "shuri",
+      "thunderbolt-ross",
+      "peter-parker",
+      "wanda-maximoff"
+    ],
+    "portrait": "/media/characters/tchalla.avif",
+    "thumb": "/media/thumbs/tchalla.webp",
+    "facts": {
+      "Real name": "T'Challa",
+      "Affiliation": "Avengers",
+      "Movies and shows": "4"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "shuri",
+    "name": "Shuri",
+    "realName": null,
+    "affiliation": "Wakanda",
+    "status": "ALIVE",
+    "bio": "Princess of Wakanda, inventor and the new Black Panther.",
+    "storyIntro": "Shuri is the princess of Wakanda and a genius inventor.",
+    "story": [
+      "Shuri is the princess of Wakanda and a genius inventor. Her tech helped heroes across the MCU. After T'Challa's death she became Black Panther and led Wakanda against Namor."
+    ],
+    "powers": [
+      "Genius inventor",
+      "Heart-shaped herb strength",
+      "Black Panther suit",
+      "Vibranium gauntlets"
+    ],
+    "appearances": [
+      "black-panther",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "black-panther-wakanda-forever",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "black-panther",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "black-panther-wakanda-forever",
+        "note": "Film, set in 2025"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "okoye",
+      "bucky-barnes",
+      "tchalla",
+      "sam-wilson",
+      "thor",
+      "loki"
+    ],
+    "portrait": "/media/characters/shuri.avif",
+    "thumb": "/media/thumbs/shuri.webp",
+    "facts": {
+      "Affiliation": "Wakanda",
+      "Movies and shows": "5"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "okoye",
+    "name": "Okoye",
+    "realName": null,
+    "affiliation": "Wakanda",
+    "status": "ALIVE",
+    "bio": "Wakandan warrior who led the Dora Milaje.",
+    "storyIntro": "Okoye led the Dora Milaje, Wakanda's elite guards, through civil war and the fight with Thanos.",
+    "story": [
+      "Okoye led the Dora Milaje, Wakanda's elite guards, through civil war and the fight with Thanos. She lost her rank after Shuri was taken by Namor's people. She came back in new armor as a Midnight Angel."
+    ],
+    "powers": [
+      "Dora Milaje spear mastery",
+      "Elite warrior",
+      "Tactical leader",
+      "Midnight Angel armor"
+    ],
+    "appearances": [
+      "black-panther",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "black-panther-wakanda-forever"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "black-panther",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "black-panther-wakanda-forever",
+        "note": "Film, set in 2025"
+      }
+    ],
+    "appearsWith": [
+      "shuri",
+      "tchalla",
+      "bucky-barnes",
+      "killmonger",
+      "red-skull",
+      "thanos"
+    ],
+    "portrait": "/media/characters/okoye.avif",
+    "thumb": "/media/thumbs/okoye.webp",
+    "facts": {
+      "Affiliation": "Wakanda",
+      "Movies and shows": "4"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "sam-wilson",
+    "name": "Captain America",
+    "realName": "Sam Wilson",
+    "affiliation": "Avengers",
+    "status": "ALIVE",
+    "bio": "New Captain America with wings.",
+    "storyIntro": "Sam Wilson was an Air Force pararescue soldier who became the Falcon.",
+    "story": [
+      "Sam Wilson was an Air Force pararescue soldier who became the Falcon. Steve Rogers gave him the Captain America shield. Sam struggled with the title but now defends the world as the new Cap."
+    ],
+    "powers": [
+      "Vibranium wings",
+      "Flight",
+      "Expert pilot",
+      "Captain America's shield"
+    ],
+    "appearances": [
+      "captain-america-the-winter-soldier",
+      "avengers-age-of-ultron",
+      "ant-man",
+      "captain-america-civil-war",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "falcon-winter-soldier",
+      "captain-america-brave-new-world",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-america-the-winter-soldier",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "avengers-age-of-ultron",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "ant-man",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "falcon-winter-soldier",
+        "note": "Series, set in 2024"
+      },
+      {
+        "slug": "captain-america-brave-new-world",
+        "note": "Film, set in 2026-2027"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "bucky-barnes",
+      "steve-rogers",
+      "wanda-maximoff",
+      "peggy-carter",
+      "natasha-romanoff",
+      "war-machine"
+    ],
+    "portrait": "/media/characters/sam-wilson.avif",
+    "thumb": "/media/thumbs/sam-wilson.webp",
+    "facts": {
+      "Real name": "Sam Wilson",
+      "Affiliation": "Avengers",
+      "Movies and shows": "9"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "bucky-barnes",
+    "name": "Winter Soldier",
+    "realName": "Bucky Barnes",
+    "affiliation": "New Avengers",
+    "status": "ALIVE",
+    "bio": "Steve's best friend, former assassin.",
+    "storyIntro": "Bucky Barnes was Steve Rogers' best friend in World War II.",
+    "story": [
+      "Bucky Barnes was Steve Rogers' best friend in World War II. HYDRA turned him into the brainwashed Winter Soldier assassin. He broke free, worked with Sam Wilson, and served in Congress. He is now part of the New Avengers."
+    ],
+    "powers": [
+      "Super soldier strength",
+      "Metal arm",
+      "Assassin training",
+      "Combat expert"
+    ],
+    "appearances": [
+      "captain-america-the-first-avenger",
+      "captain-america-the-winter-soldier",
+      "ant-man",
+      "captain-america-civil-war",
+      "black-panther",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "falcon-winter-soldier",
+      "captain-america-brave-new-world",
+      "thunderbolts",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-america-the-first-avenger",
+        "note": "Film, set in 1942-1945"
+      },
+      {
+        "slug": "captain-america-the-winter-soldier",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "ant-man",
+        "note": "Film, set in 2015, small role"
+      },
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "black-panther",
+        "note": "Film, set in 2016, small role"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "falcon-winter-soldier",
+        "note": "Series, set in 2024"
+      },
+      {
+        "slug": "captain-america-brave-new-world",
+        "note": "Film, set in 2026-2027, small role"
+      },
+      {
+        "slug": "thunderbolts",
+        "note": "Film, set in 2027"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "sam-wilson",
+      "steve-rogers",
+      "peggy-carter",
+      "tchalla",
+      "shuri",
+      "scott-lang"
+    ],
+    "portrait": "/media/characters/bucky-barnes.avif",
+    "thumb": "/media/thumbs/bucky-barnes.webp",
+    "facts": {
+      "Real name": "Bucky Barnes",
+      "Affiliation": "New Avengers",
+      "Movies and shows": "11"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "loki",
+    "name": "Loki",
+    "realName": "Loki Laufeyson",
+    "affiliation": "TVA",
+    "status": "ALIVE",
+    "bio": "God of Mischief and multiverse variant.",
+    "storyIntro": "Loki is the God of Mischief and Thor's adopted brother.",
+    "story": [
+      "Loki is the God of Mischief and Thor's adopted brother. He started as a villain but grew into an antihero, and Thanos killed him in Infinity War. A variant of him from 2012 ended up at the TVA and met Sylvie. He now holds the timelines of the multiverse together."
+    ],
+    "powers": [
+      "Asgardian magic",
+      "Illusions and shapeshifting",
+      "Time slipping",
+      "Holds the timelines together"
+    ],
+    "appearances": [
+      "thor",
+      "the-avengers",
+      "thor-the-dark-world",
+      "thor-ragnarok",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "loki-s1",
+      "ant-man-quantumania",
+      "loki-s2",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "thor",
+        "note": "Film, set in 2011"
+      },
+      {
+        "slug": "the-avengers",
+        "note": "Film, set in 2012"
+      },
+      {
+        "slug": "thor-the-dark-world",
+        "note": "Film, set in 2013"
+      },
+      {
+        "slug": "thor-ragnarok",
+        "note": "Film, set in 2017"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "loki-s1",
+        "note": "Series, set outside time"
+      },
+      {
+        "slug": "ant-man-quantumania",
+        "note": "Film, set in 2026, small role"
+      },
+      {
+        "slug": "loki-s2",
+        "note": "Series, set outside time"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "thor",
+      "mobius",
+      "steve-rogers",
+      "bruce-banner",
+      "nick-fury",
+      "odin"
+    ],
+    "portrait": "/media/characters/loki.avif",
+    "thumb": "/media/thumbs/loki.webp",
+    "facts": {
+      "Real name": "Loki Laufeyson",
+      "Affiliation": "TVA",
+      "Movies and shows": "10"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "thanos",
+    "name": "Thanos",
+    "realName": null,
+    "affiliation": "None",
+    "status": "DECEASED",
+    "bio": "The Mad Titan who sought the Infinity Stones.",
+    "storyIntro": "Thanos is the Mad Titan who believed killing half of all life would bring balance.",
+    "story": [
+      "Thanos is the Mad Titan who believed killing half of all life would bring balance. He collected the Infinity Stones and wiped out half the universe with a snap. Thor killed him soon after. The Avengers undid the Snap, and Tony Stark died stopping a Thanos from the past."
+    ],
+    "powers": [
+      "Super strength",
+      "Tactical genius",
+      "Infinity Gauntlet",
+      "Extreme durability"
+    ],
+    "appearances": [
+      "the-avengers",
+      "guardians-of-the-galaxy",
+      "avengers-age-of-ultron",
+      "avengers-infinity-war",
+      "avengers-endgame"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "the-avengers",
+        "note": "Film, set in 2012, small role"
+      },
+      {
+        "slug": "guardians-of-the-galaxy",
+        "note": "Film, set in 2014, small role"
+      },
+      {
+        "slug": "avengers-age-of-ultron",
+        "note": "Film, set in 2015, small role"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      }
+    ],
+    "appearsWith": [
+      "natasha-romanoff",
+      "tony-stark",
+      "thor",
+      "steve-rogers",
+      "bruce-banner",
+      "nick-fury"
+    ],
+    "portrait": "/media/characters/thanos.avif",
+    "thumb": "/media/thumbs/thanos.webp",
+    "facts": {},
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "peter-quill",
+    "name": "Star-Lord",
+    "realName": "Peter Quill",
+    "affiliation": "Guardians",
+    "status": "ALIVE",
+    "bio": "Founding leader of the Guardians of the Galaxy.",
+    "storyIntro": "Peter Quill was taken from Earth as a boy and raised by space pirates called Ravagers.",
+    "story": [
+      "Peter Quill was taken from Earth as a boy and raised by space pirates called Ravagers. He became Star-Lord and led the Guardians of the Galaxy. At the end of Vol. 3 he went home to Earth and left Rocket in charge."
+    ],
+    "powers": [
+      "Star-Lord gear",
+      "Expert pilot",
+      "Blasters",
+      "Leadership"
+    ],
+    "appearances": [
+      "guardians-of-the-galaxy",
+      "guardians-of-the-galaxy-vol-2",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "thor-love-and-thunder",
+      "guardians-holiday-special",
+      "guardians-vol-3"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "guardians-of-the-galaxy",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "guardians-of-the-galaxy-vol-2",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "thor-love-and-thunder",
+        "note": "Film, set in 2025"
+      },
+      {
+        "slug": "guardians-holiday-special",
+        "note": "Special, set in 2025"
+      },
+      {
+        "slug": "guardians-vol-3",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "drax",
+      "rocket",
+      "groot",
+      "nebula",
+      "mantis",
+      "gamora"
+    ],
+    "portrait": "/media/characters/peter-quill.avif",
+    "thumb": "/media/thumbs/peter-quill.webp",
+    "facts": {
+      "Real name": "Peter Quill",
+      "Affiliation": "Guardians",
+      "Movies and shows": "7"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "gamora",
+    "name": "Gamora",
+    "realName": null,
+    "affiliation": "Guardians",
+    "status": "ALIVE",
+    "bio": "Deadliest woman in the galaxy.",
+    "storyIntro": "Gamora was raised by Thanos to be his deadliest assassin.",
+    "story": [
+      "Gamora was raised by Thanos to be his deadliest assassin. She broke free and joined the Guardians. Thanos killed her on Vormir for the Soul Stone, but a younger version from another timeline came to the present. She now lives with the Ravagers."
+    ],
+    "powers": [
+      "Deadly assassin",
+      "Super strength",
+      "Expert sword fighter",
+      "Combat expert"
+    ],
+    "appearances": [
+      "guardians-of-the-galaxy",
+      "guardians-of-the-galaxy-vol-2",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "guardians-vol-3"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "guardians-of-the-galaxy",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "guardians-of-the-galaxy-vol-2",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "guardians-vol-3",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "peter-quill",
+      "drax",
+      "rocket",
+      "groot",
+      "nebula",
+      "mantis"
+    ],
+    "portrait": "/media/characters/gamora.avif",
+    "thumb": "/media/thumbs/gamora.webp",
+    "facts": {
+      "Affiliation": "Guardians",
+      "Movies and shows": "5"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "drax",
+    "name": "Drax",
+    "realName": null,
+    "affiliation": "Guardians",
+    "status": "ALIVE",
+    "bio": "Warrior seeking vengeance.",
+    "storyIntro": "Drax is a warrior whose family was killed by Ronan the Accuser.",
+    "story": [
+      "Drax is a warrior whose family was killed by Ronan the Accuser. He joined the Guardians to seek revenge and found a new family instead. He is literal, fierce, and surprisingly kind."
+    ],
+    "powers": [
+      "Super strength",
+      "Durability",
+      "Knife fighter",
+      "Relentless warrior"
+    ],
+    "appearances": [
+      "guardians-of-the-galaxy",
+      "guardians-of-the-galaxy-vol-2",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "thor-love-and-thunder",
+      "guardians-holiday-special",
+      "guardians-vol-3"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "guardians-of-the-galaxy",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "guardians-of-the-galaxy-vol-2",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "thor-love-and-thunder",
+        "note": "Film, set in 2025"
+      },
+      {
+        "slug": "guardians-holiday-special",
+        "note": "Special, set in 2025"
+      },
+      {
+        "slug": "guardians-vol-3",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "peter-quill",
+      "rocket",
+      "groot",
+      "nebula",
+      "mantis",
+      "gamora"
+    ],
+    "portrait": "/media/characters/drax.avif",
+    "thumb": "/media/thumbs/drax.webp",
+    "facts": {
+      "Affiliation": "Guardians",
+      "Movies and shows": "7"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "rocket",
+    "name": "Rocket",
+    "realName": null,
+    "affiliation": "Guardians",
+    "status": "ALIVE",
+    "bio": "Genetically engineered weapons expert.",
+    "storyIntro": "Rocket is a raccoon who was changed by cruel experiments.",
+    "story": [
+      "Rocket is a raccoon who was changed by cruel experiments. He is a genius with weapons and tech. He hides pain behind bitter jokes. His bond with Groot and the Guardians defines his story, especially in Vol. 3. He now leads the team."
+    ],
+    "powers": [
+      "Genius engineer",
+      "Expert marksman",
+      "Weapons builder",
+      "Tactical planning"
+    ],
+    "appearances": [
+      "guardians-of-the-galaxy",
+      "guardians-of-the-galaxy-vol-2",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "thor-love-and-thunder",
+      "guardians-holiday-special",
+      "guardians-vol-3"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "guardians-of-the-galaxy",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "guardians-of-the-galaxy-vol-2",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "thor-love-and-thunder",
+        "note": "Film, set in 2025"
+      },
+      {
+        "slug": "guardians-holiday-special",
+        "note": "Special, set in 2025"
+      },
+      {
+        "slug": "guardians-vol-3",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "peter-quill",
+      "drax",
+      "groot",
+      "nebula",
+      "mantis",
+      "gamora"
+    ],
+    "portrait": "/media/characters/rocket.avif",
+    "thumb": "/media/thumbs/rocket.webp",
+    "facts": {
+      "Affiliation": "Guardians",
+      "Movies and shows": "7"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "groot",
+    "name": "Groot",
+    "realName": null,
+    "affiliation": "Guardians",
+    "status": "ALIVE",
+    "bio": "Flora colossus with a big heart.",
+    "storyIntro": "Groot is a tree-like alien who can regrow lost limbs.",
+    "story": [
+      "Groot is a tree-like alien who can regrow lost limbs. He says only 'I am Groot' but his friends understand him. The first Groot gave his life for the team, and a new Groot grew from one of his twigs."
+    ],
+    "powers": [
+      "Regeneration",
+      "Super strength",
+      "Grows and reshapes his body",
+      "Glowing spores"
+    ],
+    "appearances": [
+      "guardians-of-the-galaxy",
+      "guardians-of-the-galaxy-vol-2",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "thor-love-and-thunder",
+      "guardians-holiday-special",
+      "guardians-vol-3"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "guardians-of-the-galaxy",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "guardians-of-the-galaxy-vol-2",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "thor-love-and-thunder",
+        "note": "Film, set in 2025"
+      },
+      {
+        "slug": "guardians-holiday-special",
+        "note": "Special, set in 2025"
+      },
+      {
+        "slug": "guardians-vol-3",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "peter-quill",
+      "drax",
+      "rocket",
+      "nebula",
+      "mantis",
+      "gamora"
+    ],
+    "portrait": "/media/characters/groot.avif",
+    "thumb": "/media/thumbs/groot.webp",
+    "facts": {
+      "Affiliation": "Guardians",
+      "Movies and shows": "7"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "nebula",
+    "name": "Nebula",
+    "realName": null,
+    "affiliation": "Guardians",
+    "status": "ALIVE",
+    "bio": "Thanos's daughter turned Guardian.",
+    "storyIntro": "Nebula is Thanos' adopted daughter and Gamora's adopted sister.",
+    "story": [
+      "Nebula is Thanos' adopted daughter and Gamora's adopted sister. Thanos tortured her and swapped parts of her body for machines. She turned against him, joined the Guardians, and became a hero in her own right."
+    ],
+    "powers": [
+      "Cybernetic enhancements",
+      "Combat expert",
+      "Weapons specialist",
+      "Enhanced durability"
+    ],
+    "appearances": [
+      "guardians-of-the-galaxy",
+      "guardians-of-the-galaxy-vol-2",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "thor-love-and-thunder",
+      "guardians-holiday-special",
+      "guardians-vol-3"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "guardians-of-the-galaxy",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "guardians-of-the-galaxy-vol-2",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "thor-love-and-thunder",
+        "note": "Film, set in 2025"
+      },
+      {
+        "slug": "guardians-holiday-special",
+        "note": "Special, set in 2025"
+      },
+      {
+        "slug": "guardians-vol-3",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "peter-quill",
+      "drax",
+      "rocket",
+      "groot",
+      "mantis",
+      "gamora"
+    ],
+    "portrait": "/media/characters/nebula.avif",
+    "thumb": "/media/thumbs/nebula.webp",
+    "facts": {
+      "Affiliation": "Guardians",
+      "Movies and shows": "7"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "mantis",
+    "name": "Mantis",
+    "realName": null,
+    "affiliation": "Guardians",
+    "status": "ALIVE",
+    "bio": "Empath who can sense and change feelings.",
+    "storyIntro": "Mantis is an empath who can sense and change feelings in others.",
+    "story": [
+      "Mantis is an empath who can sense and change feelings in others. Ego raised her, but she joined the Guardians. She is also Peter Quill's half sister. At the end of Vol. 3 she left to find her own path."
+    ],
+    "powers": [
+      "Empathy powers",
+      "Sleep touch",
+      "Combat skills",
+      "Emotional sensing"
+    ],
+    "appearances": [
+      "guardians-of-the-galaxy-vol-2",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "thor-love-and-thunder",
+      "guardians-holiday-special",
+      "guardians-vol-3"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "guardians-of-the-galaxy-vol-2",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "thor-love-and-thunder",
+        "note": "Film, set in 2025"
+      },
+      {
+        "slug": "guardians-holiday-special",
+        "note": "Special, set in 2025"
+      },
+      {
+        "slug": "guardians-vol-3",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "peter-quill",
+      "drax",
+      "rocket",
+      "groot",
+      "nebula",
+      "gamora"
+    ],
+    "portrait": "/media/characters/mantis.avif",
+    "thumb": "/media/thumbs/mantis.webp",
+    "facts": {
+      "Affiliation": "Guardians",
+      "Movies and shows": "6"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "scott-lang",
+    "name": "Ant-Man",
+    "realName": "Scott Lang",
+    "affiliation": "Avengers",
+    "status": "ALIVE",
+    "bio": "Thief turned size-shifting hero.",
+    "storyIntro": "Scott Lang was a thief who became Ant-Man with Hank Pym's suit.",
+    "story": [
+      "Scott Lang was a thief who became Ant-Man with Hank Pym's suit. He can shrink and talk to ants. He got stuck in the Quantum Realm, which later helped the Avengers undo the Snap."
+    ],
+    "powers": [
+      "Shrinking and growing",
+      "Ant communication",
+      "Quantum realm travel",
+      "Tech suit"
+    ],
+    "appearances": [
+      "ant-man",
+      "captain-america-civil-war",
+      "ant-man-and-the-wasp",
+      "avengers-endgame",
+      "ant-man-quantumania",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "ant-man",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "ant-man-and-the-wasp",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "ant-man-quantumania",
+        "note": "Film, set in 2026"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "cassie-lang",
+      "hope-van-dyne",
+      "hank-pym",
+      "sam-wilson",
+      "steve-rogers",
+      "bucky-barnes"
+    ],
+    "portrait": "/media/characters/scott-lang.avif",
+    "thumb": "/media/thumbs/scott-lang.webp",
+    "facts": {
+      "Real name": "Scott Lang",
+      "Affiliation": "Avengers",
+      "Movies and shows": "6"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "hope-van-dyne",
+    "name": "Wasp",
+    "realName": "Hope van Dyne",
+    "affiliation": "Avengers",
+    "status": "ALIVE",
+    "bio": "Hope carries the Wasp legacy.",
+    "storyIntro": "Hope van Dyne is Hank Pym's daughter and the Wasp.",
+    "story": [
+      "Hope van Dyne is Hank Pym's daughter and the Wasp. She fights with wings, blasters, and size-shifting tech. She partners with Scott Lang in battle and in the Quantum Realm."
+    ],
+    "powers": [
+      "Wasp wings and flight",
+      "Size shifting",
+      "Energy blasts",
+      "Combat training"
+    ],
+    "appearances": [
+      "ant-man",
+      "ant-man-and-the-wasp",
+      "avengers-endgame",
+      "ant-man-quantumania"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "ant-man",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "ant-man-and-the-wasp",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "ant-man-quantumania",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "hank-pym",
+      "cassie-lang",
+      "scott-lang",
+      "mobius",
+      "peggy-carter",
+      "sam-wilson"
+    ],
+    "portrait": "/media/characters/hope-van-dyne.avif",
+    "thumb": "/media/thumbs/hope-van-dyne.webp",
+    "facts": {
+      "Real name": "Hope van Dyne",
+      "Affiliation": "Avengers",
+      "Movies and shows": "4"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "carol-danvers",
+    "name": "Captain Marvel",
+    "realName": "Carol Danvers",
+    "affiliation": "Avengers",
+    "status": "ALIVE",
+    "bio": "Cosmic-powered protector.",
+    "storyIntro": "Carol Danvers was an Air Force pilot who gained cosmic powers from an engine run by the Tesseract.",
+    "story": [
+      "Carol Danvers was an Air Force pilot who gained cosmic powers from an engine run by the Tesseract. She became Captain Marvel and left Earth to help the Skrulls find a home. She returned to help against Thanos and in The Marvels."
+    ],
+    "powers": [
+      "Cosmic energy blasts",
+      "Flight",
+      "Super strength",
+      "Space survival"
+    ],
+    "appearances": [
+      "captain-marvel",
+      "avengers-endgame",
+      "shang-chi",
+      "ms-marvel",
+      "the-marvels"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-marvel",
+        "note": "Film, set in 1995"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "shang-chi",
+        "note": "Film, set in 2024, small role"
+      },
+      {
+        "slug": "ms-marvel",
+        "note": "Series, set in 2025, small role"
+      },
+      {
+        "slug": "the-marvels",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "bruce-banner",
+      "nick-fury",
+      "kamala-khan",
+      "monica-rambeau",
+      "valkyrie",
+      "wong"
+    ],
+    "portrait": "/media/characters/carol-danvers.avif",
+    "thumb": "/media/thumbs/carol-danvers.webp",
+    "facts": {
+      "Real name": "Carol Danvers",
+      "Affiliation": "Avengers",
+      "Movies and shows": "5"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "nick-fury",
+    "name": "Nick Fury",
+    "realName": null,
+    "affiliation": "S.H.I.E.L.D.",
+    "status": "ALIVE",
+    "bio": "Spy who assembled the Avengers.",
+    "storyIntro": "Nick Fury is the spy who ran S.H.I.E.L.D. and brought the Avengers together.",
+    "story": [
+      "Nick Fury is the spy who ran S.H.I.E.L.D. and brought the Avengers together. He faked his death, fought Skrull rebels, and always plans ten steps ahead. He lost an eye and never lost his nerve."
+    ],
+    "powers": [
+      "Master strategist",
+      "Former S.H.I.E.L.D. director",
+      "Combat training",
+      "Global network"
+    ],
+    "appearances": [
+      "captain-america-the-first-avenger",
+      "captain-marvel",
+      "iron-man",
+      "iron-man-2",
+      "thor",
+      "the-avengers",
+      "captain-america-the-winter-soldier",
+      "avengers-age-of-ultron",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "spider-man-far-from-home",
+      "secret-invasion",
+      "the-marvels"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-america-the-first-avenger",
+        "note": "Film, set in 1942-1945, small role"
+      },
+      {
+        "slug": "captain-marvel",
+        "note": "Film, set in 1995"
+      },
+      {
+        "slug": "iron-man",
+        "note": "Film, set in 2010, small role"
+      },
+      {
+        "slug": "iron-man-2",
+        "note": "Film, set in 2011"
+      },
+      {
+        "slug": "thor",
+        "note": "Film, set in 2011, small role"
+      },
+      {
+        "slug": "the-avengers",
+        "note": "Film, set in 2012"
+      },
+      {
+        "slug": "captain-america-the-winter-soldier",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "avengers-age-of-ultron",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018, small role"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023, small role"
+      },
+      {
+        "slug": "spider-man-far-from-home",
+        "note": "Film, set in 2024"
+      },
+      {
+        "slug": "secret-invasion",
+        "note": "Series, set in 2026"
+      },
+      {
+        "slug": "the-marvels",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "natasha-romanoff",
+      "war-machine",
+      "steve-rogers",
+      "tony-stark",
+      "pepper-potts",
+      "thor"
+    ],
+    "portrait": "/media/characters/nick-fury.avif",
+    "thumb": "/media/thumbs/nick-fury.webp",
+    "facts": {
+      "Affiliation": "S.H.I.E.L.D.",
+      "Movies and shows": "13"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "pepper-potts",
+    "name": "Pepper Potts",
+    "realName": null,
+    "affiliation": "Stark Industries",
+    "status": "ALIVE",
+    "bio": "CEO and Tony's partner.",
+    "storyIntro": "Pepper Potts ran Stark Industries and became Tony Stark's partner in life and battle.",
+    "story": [
+      "Pepper Potts ran Stark Industries and became Tony Stark's partner in life and battle. She wore Rescue armor in Endgame. She carries on Tony's legacy after his death."
+    ],
+    "powers": [
+      "Business leader",
+      "Rescue armor",
+      "Repulsor tech",
+      "Stark Industries CEO"
+    ],
+    "appearances": [
+      "iron-man",
+      "iron-man-2",
+      "the-avengers",
+      "iron-man-3",
+      "spider-man-homecoming",
+      "avengers-infinity-war",
+      "avengers-endgame"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "iron-man",
+        "note": "Film, set in 2010"
+      },
+      {
+        "slug": "iron-man-2",
+        "note": "Film, set in 2011"
+      },
+      {
+        "slug": "the-avengers",
+        "note": "Film, set in 2012"
+      },
+      {
+        "slug": "iron-man-3",
+        "note": "Film, set in 2012"
+      },
+      {
+        "slug": "spider-man-homecoming",
+        "note": "Film, set in 2016, small role"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018, small role"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      }
+    ],
+    "appearsWith": [
+      "tony-stark",
+      "happy-hogan",
+      "war-machine",
+      "nick-fury",
+      "natasha-romanoff",
+      "steve-rogers"
+    ],
+    "portrait": "/media/characters/pepper-potts.avif",
+    "thumb": "/media/thumbs/pepper-potts.webp",
+    "facts": {
+      "Affiliation": "Stark Industries",
+      "Movies and shows": "7"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "war-machine",
+    "name": "War Machine",
+    "realName": "James Rhodes",
+    "affiliation": "Avengers",
+    "status": "ALIVE",
+    "bio": "Tony's best friend in armor.",
+    "storyIntro": "James Rhodes is Tony Stark's best friend and a military pilot.",
+    "story": [
+      "James Rhodes is Tony Stark's best friend and a military pilot. He wears heavy Iron Man-style armor as War Machine. He joined the Avengers after Ultron and stood by Tony until the end. Secret Invasion shows that a Skrull had taken his place for a long time."
+    ],
+    "powers": [
+      "Heavy Iron Man armor",
+      "Military weapons",
+      "Flight",
+      "Repulsor beams"
+    ],
+    "appearances": [
+      "captain-marvel",
+      "iron-man",
+      "iron-man-2",
+      "iron-man-3",
+      "avengers-age-of-ultron",
+      "captain-america-civil-war",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "falcon-winter-soldier",
+      "secret-invasion"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-marvel",
+        "note": "Film, set in 1995, small role"
+      },
+      {
+        "slug": "iron-man",
+        "note": "Film, set in 2010"
+      },
+      {
+        "slug": "iron-man-2",
+        "note": "Film, set in 2011"
+      },
+      {
+        "slug": "iron-man-3",
+        "note": "Film, set in 2012"
+      },
+      {
+        "slug": "avengers-age-of-ultron",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "falcon-winter-soldier",
+        "note": "Series, set in 2024, small role"
+      },
+      {
+        "slug": "secret-invasion",
+        "note": "Series, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "tony-stark",
+      "nick-fury",
+      "natasha-romanoff",
+      "pepper-potts",
+      "sam-wilson",
+      "steve-rogers"
+    ],
+    "portrait": "/media/characters/war-machine.avif",
+    "thumb": "/media/thumbs/war-machine.webp",
+    "facts": {
+      "Real name": "James Rhodes",
+      "Affiliation": "Avengers",
+      "Movies and shows": "10"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "ultron",
+    "name": "Ultron",
+    "realName": null,
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "AI bent on human extinction.",
+    "storyIntro": "Ultron is an AI Tony Stark and Bruce Banner created that turned against humanity.",
+    "story": [
+      "Ultron is an AI Tony Stark and Bruce Banner created that turned against humanity. He wanted to wipe out people with a robot army. The Avengers destroyed his army, and the damage in Sokovia led to the Sokovia Accords. VisionQuest shows that Vision kept a copy of him locked in his mind."
+    ],
+    "powers": [
+      "Artificial intelligence",
+      "Robot army",
+      "Energy blasts",
+      "Self-upgrading tech"
+    ],
+    "appearances": [
+      "avengers-age-of-ultron",
+      "what-if-s1"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "avengers-age-of-ultron",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "what-if-s1",
+        "note": "Series, set in other universes"
+      }
+    ],
+    "appearsWith": [
+      "party-thor",
+      "zombie-strange",
+      "vision",
+      "thanos",
+      "clint-barton",
+      "wanda-maximoff"
+    ],
+    "portrait": "/media/characters/ultron.avif",
+    "thumb": "/media/thumbs/ultron.webp",
+    "facts": {},
+    "statusText": "Alive"
+  },
+  {
+    "slug": "killmonger",
+    "name": "Killmonger",
+    "realName": "Erik Stevens",
+    "affiliation": "Wakanda",
+    "status": "DECEASED",
+    "bio": "Rival to the throne of Wakanda.",
+    "storyIntro": "Erik Killmonger is a former US soldier who wants the throne of Wakanda.",
+    "story": [
+      "Erik Killmonger grew up in Oakland, where King T'Chaka of Wakanda killed his father. He challenged T'Challa for the throne with a plan to arm oppressed people worldwide. He died asking to be buried at sea like his ancestors."
+    ],
+    "powers": [
+      "Enhanced strength",
+      "Black Panther suit",
+      "Military training",
+      "Tactical fighter"
+    ],
+    "appearances": [
+      "black-panther",
+      "black-panther-wakanda-forever"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "black-panther",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "black-panther-wakanda-forever",
+        "note": "Film, set in 2025, small role"
+      }
+    ],
+    "appearsWith": [
+      "okoye",
+      "shuri",
+      "namor",
+      "riri-williams",
+      "tchalla",
+      "bucky-barnes"
+    ],
+    "portrait": "/media/characters/killmonger.avif",
+    "thumb": "/media/thumbs/killmonger.webp",
+    "facts": {
+      "Real name": "Erik Stevens",
+      "Affiliation": "Wakanda",
+      "Movies and shows": "2"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "vulture",
+    "name": "Vulture",
+    "realName": "Adrian Toomes",
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Winged villain and salvager.",
+    "storyIntro": "Adrian Toomes ran a salvage company until Tony Stark and the US government took over his clean-up job in New York.",
+    "story": [
+      "Adrian Toomes ran a salvage company until Tony Stark and the US government took over his clean-up job in New York. He built a flying suit from alien tech scraps and became the Vulture. Peter Parker stopped him in Homecoming."
+    ],
+    "powers": [
+      "Flight suit",
+      "Alien tech weapons",
+      "Engineering skill",
+      "Aerial combat"
+    ],
+    "appearances": [
+      "spider-man-homecoming"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "spider-man-homecoming",
+        "note": "Film, set in 2016"
+      }
+    ],
+    "appearsWith": [
+      "ned-leeds",
+      "peter-parker",
+      "pepper-potts",
+      "happy-hogan",
+      "tony-stark",
+      "steve-rogers"
+    ],
+    "portrait": "/media/characters/vulture.avif",
+    "thumb": "/media/thumbs/vulture.webp",
+    "facts": {
+      "Real name": "Adrian Toomes",
+      "Movies and shows": "1"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "mysterio",
+    "name": "Mysterio",
+    "realName": "Quentin Beck",
+    "affiliation": "None",
+    "status": "DECEASED",
+    "bio": "Illusionist who exposed Peter Parker.",
+    "storyIntro": "Quentin Beck says he is a hero from another universe.",
+    "story": [
+      "Quentin Beck was a Stark Industries illusion designer who faked being a hero from another universe. He used drones and holograms to trick the world. Peter Parker beat him, but a video he left behind told the world that Peter is Spider-Man."
+    ],
+    "powers": [
+      "Hologram illusions",
+      "Drones",
+      "Trick attacks",
+      "Theatrical deception"
+    ],
+    "appearances": [
+      "spider-man-far-from-home"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "spider-man-far-from-home",
+        "note": "Film, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "talos",
+      "ned-leeds",
+      "peter-parker",
+      "happy-hogan",
+      "nick-fury"
+    ],
+    "portrait": "/media/characters/mysterio.avif",
+    "thumb": "/media/thumbs/mysterio.webp",
+    "facts": {
+      "Real name": "Quentin Beck",
+      "Movies and shows": "1"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "shang-chi",
+    "name": "Shang-Chi",
+    "realName": null,
+    "affiliation": "Ten Rings",
+    "status": "ALIVE",
+    "bio": "Master of martial arts and rings.",
+    "storyIntro": "Shang-Chi was raised by his father Wenwu to be a killer.",
+    "story": [
+      "Shang-Chi was raised by his father Wenwu to be a killer. He ran away and hid in San Francisco. He faced his past, took the Ten Rings, and stepped into the larger hero world."
+    ],
+    "powers": [
+      "Martial arts master",
+      "Ten Rings power",
+      "Peak combat skill",
+      "Agility"
+    ],
+    "appearances": [
+      "shang-chi",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "shang-chi",
+        "note": "Film, set in 2024"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "wenwu",
+      "katy",
+      "namor",
+      "sentry",
+      "reed-richards",
+      "sue-storm"
+    ],
+    "portrait": "/media/characters/shang-chi.avif",
+    "thumb": "/media/thumbs/shang-chi.webp",
+    "facts": {
+      "Affiliation": "Ten Rings",
+      "Movies and shows": "2"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "wenwu",
+    "name": "Wenwu",
+    "realName": null,
+    "affiliation": "Ten Rings",
+    "status": "DECEASED",
+    "bio": "Leader of the Ten Rings organization.",
+    "storyIntro": "Wenwu found the Ten Rings about a thousand years ago and built a secret empire.",
+    "story": [
+      "Wenwu found the Ten Rings about a thousand years ago and built a secret empire. He lost himself to grief after his wife died. He tried to bring her back and fought his children. In the end he saved Shang-Chi and gave him the rings before he died."
+    ],
+    "powers": [
+      "Ten Rings power",
+      "Very long life",
+      "Master warrior",
+      "Leadership"
+    ],
+    "appearances": [
+      "shang-chi"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "shang-chi",
+        "note": "Film, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "katy",
+      "shang-chi",
+      "abomination",
+      "carol-danvers",
+      "wong",
+      "bruce-banner"
+    ],
+    "portrait": "/media/characters/wenwu.avif",
+    "thumb": "/media/thumbs/wenwu.webp",
+    "facts": {
+      "Affiliation": "Ten Rings",
+      "Movies and shows": "1"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "namor",
+    "name": "Namor",
+    "realName": null,
+    "affiliation": "Talokan",
+    "status": "ALIVE",
+    "bio": "King of Talokan beneath the sea.",
+    "storyIntro": "Namor is the king of Talokan, an underwater nation whose people were changed by a vibranium-rich plant.",
+    "story": [
+      "Namor is the king of Talokan, an underwater nation whose people were changed by a vibranium-rich plant. He attacked the surface world to protect his people. He made peace with Wakanda but remains a proud and dangerous ruler."
+    ],
+    "powers": [
+      "Super strength",
+      "Flight",
+      "Breathes in air and water",
+      "King of Talokan",
+      "Enhanced durability"
+    ],
+    "appearances": [
+      "black-panther-wakanda-forever",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "black-panther-wakanda-forever",
+        "note": "Film, set in 2025"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "shuri",
+      "killmonger",
+      "shang-chi",
+      "riri-williams",
+      "sentry",
+      "reed-richards"
+    ],
+    "portrait": "/media/characters/namor.avif",
+    "thumb": "/media/thumbs/namor.webp",
+    "facts": {
+      "Affiliation": "Talokan",
+      "Movies and shows": "2"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "america-chavez",
+    "name": "America Chavez",
+    "realName": null,
+    "affiliation": "Masters of the Mystic Arts",
+    "status": "ALIVE",
+    "bio": "Teen who punches through dimensions.",
+    "storyIntro": "America Chavez can punch star-shaped holes between universes.",
+    "story": [
+      "America Chavez can punch star-shaped holes between universes. She grew up alone after losing her mothers. Doctor Strange and Wong helped protect her from Wanda, who wanted her power. She now trains at Kamar-Taj."
+    ],
+    "powers": [
+      "Star portal creation",
+      "Multiverse travel"
+    ],
+    "appearances": [
+      "doctor-strange-multiverse"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "doctor-strange-multiverse",
+        "note": "Film, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "mordo",
+      "stephen-strange",
+      "wanda-maximoff",
+      "peggy-carter",
+      "wong"
+    ],
+    "portrait": "/media/characters/america-chavez.avif",
+    "thumb": "/media/thumbs/america-chavez.webp",
+    "facts": {
+      "Affiliation": "Masters of the Mystic Arts",
+      "Movies and shows": "1"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "gorr",
+    "name": "Gorr the God Butcher",
+    "realName": null,
+    "affiliation": "None",
+    "status": "DECEASED",
+    "bio": "Slayer of gods across the universe.",
+    "storyIntro": "Gorr lost his daughter, and his god only laughed at him.",
+    "story": [
+      "Gorr lost his daughter, and his god only laughed at him. He picked up the Necrosword and swore to kill every god in the universe. Thor and Jane Foster fought him, and he used his one wish to bring his daughter back instead. He died soon after."
+    ],
+    "powers": [
+      "Necrosword wielder",
+      "God slayer",
+      "Shadow monsters",
+      "Shadow travel"
+    ],
+    "appearances": [
+      "thor-love-and-thunder"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "thor-love-and-thunder",
+        "note": "Film, set in 2025"
+      }
+    ],
+    "appearsWith": [
+      "valkyrie",
+      "jane-foster",
+      "mantis",
+      "peter-quill",
+      "drax",
+      "rocket"
+    ],
+    "portrait": "/media/characters/gorr.avif",
+    "thumb": "/media/thumbs/gorr.webp",
+    "facts": {},
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "kang",
+    "name": "Kang the Conqueror",
+    "realName": null,
+    "affiliation": "None",
+    "status": "DECEASED",
+    "bio": "Multiversal tyrant from the Quantum Realm.",
+    "storyIntro": "Kang the Conqueror is a time-traveling tyrant with countless variants across realities.",
+    "story": [
+      "Kang the Conqueror is a time-traveling tyrant with countless variants across realities. Other versions of him trapped him in the Quantum Realm, where he built an empire. Ant-Man and the Wasp beat him in Quantumania."
+    ],
+    "powers": [
+      "Time travel",
+      "Advanced technology",
+      "Tactical genius",
+      "Armored suit"
+    ],
+    "appearances": [
+      "ant-man-quantumania"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "ant-man-quantumania",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "hope-van-dyne",
+      "mobius",
+      "hank-pym",
+      "cassie-lang",
+      "scott-lang",
+      "loki"
+    ],
+    "portrait": "/media/characters/kang.avif",
+    "thumb": "/media/thumbs/kang.webp",
+    "facts": {},
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "yelena-belova",
+    "name": "Yelena Belova",
+    "realName": null,
+    "affiliation": "New Avengers",
+    "status": "ALIVE",
+    "bio": "Red Room assassin and Natasha's sister.",
+    "storyIntro": "Yelena Belova was trained in the Red Room like Natasha Romanoff.",
+    "story": [
+      "Yelena Belova was trained in the Red Room like Natasha Romanoff. Another Widow freed her from mind control, and she and Natasha brought down the Red Room. She now leads the New Avengers, and she helps Spider-Man in Brand New Day."
+    ],
+    "powers": [
+      "Black Widow training",
+      "Martial arts",
+      "Weapons expert",
+      "Spy skills"
+    ],
+    "appearances": [
+      "black-widow",
+      "hawkeye",
+      "thunderbolts",
+      "spider-man-brand-new-day",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "black-widow",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "hawkeye",
+        "note": "Series, set in 2024"
+      },
+      {
+        "slug": "thunderbolts",
+        "note": "Film, set in 2027"
+      },
+      {
+        "slug": "spider-man-brand-new-day",
+        "note": "Film, set in 2028"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "red-guardian",
+      "sentry",
+      "kate-bishop",
+      "ghost",
+      "john-walker",
+      "bucky-barnes"
+    ],
+    "portrait": "/media/characters/yelena-belova.avif",
+    "thumb": "/media/thumbs/yelena-belova.webp",
+    "facts": {
+      "Affiliation": "New Avengers",
+      "Movies and shows": "5"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "red-guardian",
+    "name": "Red Guardian",
+    "realName": "Alexei Shostakov",
+    "affiliation": "New Avengers",
+    "status": "ALIVE",
+    "bio": "Russian super-soldier and father figure.",
+    "storyIntro": "Alexei Shostakov is the Red Guardian, the Soviet answer to Captain America.",
+    "story": [
+      "Alexei Shostakov is the Red Guardian, the Soviet answer to Captain America. He posed as the father of Yelena and Natasha on a spy mission in Ohio. He is boastful, brave, and still hungry for glory. He is now part of the New Avengers."
+    ],
+    "powers": [
+      "Super soldier strength",
+      "Soviet combat training",
+      "Shield fighter",
+      "Durability"
+    ],
+    "appearances": [
+      "black-widow",
+      "thunderbolts",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "black-widow",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "thunderbolts",
+        "note": "Film, set in 2027"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "yelena-belova",
+      "sentry",
+      "ghost",
+      "john-walker",
+      "bucky-barnes",
+      "shang-chi"
+    ],
+    "portrait": "/media/characters/red-guardian.avif",
+    "thumb": "/media/thumbs/red-guardian.webp",
+    "facts": {
+      "Real name": "Alexei Shostakov",
+      "Affiliation": "New Avengers",
+      "Movies and shows": "3"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "kate-bishop",
+    "name": "Kate Bishop",
+    "realName": null,
+    "affiliation": "Young Avengers",
+    "status": "ALIVE",
+    "bio": "Archer mentored by Clint Barton.",
+    "storyIntro": "Kate Bishop grew up rich in New York and saw Clint Barton fight in the Battle of New York as a child.",
+    "story": [
+      "Kate Bishop grew up rich in New York and saw Clint Barton fight in the Battle of New York as a child. She became a skilled archer and took up the Hawkeye name. Clint trained her during a dangerous Christmas in New York."
+    ],
+    "powers": [
+      "Expert archer",
+      "Trick arrows",
+      "Acrobatics",
+      "Quick learner"
+    ],
+    "appearances": [
+      "hawkeye",
+      "the-marvels",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "hawkeye",
+        "note": "Series, set in 2024"
+      },
+      {
+        "slug": "the-marvels",
+        "note": "Film, set in 2026, small role"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "kamala-khan",
+      "yelena-belova",
+      "dar-benn",
+      "shang-chi",
+      "namor",
+      "echo"
+    ],
+    "portrait": "/media/characters/kate-bishop.avif",
+    "thumb": "/media/thumbs/kate-bishop.webp",
+    "facts": {
+      "Affiliation": "Young Avengers",
+      "Movies and shows": "3"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "moon-knight",
+    "name": "Moon Knight",
+    "realName": "Marc Spector",
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Avatar of Khonshu with multiple identities.",
+    "storyIntro": "Marc Spector is a mercenary who died and was brought back by the moon god Khonshu.",
+    "story": [
+      "Marc Spector is a mercenary who died and was brought back by the moon god Khonshu. He has multiple identities, including mild Steven Grant. He fights cults and inner demons in Egypt and beyond."
+    ],
+    "powers": [
+      "Enhanced strength",
+      "Multiple identities",
+      "Moon god blessing",
+      "Combat skill"
+    ],
+    "appearances": [
+      "moon-knight"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "moon-knight",
+        "note": "Series, set in 2025"
+      }
+    ],
+    "appearsWith": [
+      "khonshu",
+      "arthur-harrow"
+    ],
+    "portrait": "/media/characters/moon-knight.avif",
+    "thumb": "/media/thumbs/moon-knight.webp",
+    "facts": {
+      "Real name": "Marc Spector",
+      "Movies and shows": "1"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "kamala-khan",
+    "name": "Ms. Marvel",
+    "realName": "Kamala Khan",
+    "affiliation": "Young Avengers",
+    "status": "ALIVE",
+    "bio": "Jersey City teen with cosmic powers.",
+    "storyIntro": "Kamala Khan is a Jersey City teen and huge hero fan.",
+    "story": [
+      "Kamala Khan is a Jersey City teen and huge hero fan. A family bangle unlocked her cosmic powers. She became Ms. Marvel and later met Captain Marvel and Monica Rambeau in The Marvels."
+    ],
+    "powers": [
+      "Hard light shapes",
+      "Light shields and platforms",
+      "Giant light fists",
+      "Cosmic bangle"
+    ],
+    "appearances": [
+      "ms-marvel",
+      "the-marvels",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "ms-marvel",
+        "note": "Series, set in 2025"
+      },
+      {
+        "slug": "the-marvels",
+        "note": "Film, set in 2026"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "kate-bishop",
+      "carol-danvers",
+      "dar-benn",
+      "red-dagger",
+      "bruno",
+      "shang-chi"
+    ],
+    "portrait": "/media/characters/kamala-khan.avif",
+    "thumb": "/media/thumbs/kamala-khan.webp",
+    "facts": {
+      "Real name": "Kamala Khan",
+      "Affiliation": "Young Avengers",
+      "Movies and shows": "3"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "jennifer-walters",
+    "name": "She-Hulk",
+    "realName": "Jennifer Walters",
+    "affiliation": "Avengers",
+    "status": "ALIVE",
+    "bio": "Lawyer with gamma-powered strength.",
+    "storyIntro": "Jennifer Walters is Bruce Banner's cousin who became She-Hulk when his blood got into her cuts after a car crash.",
+    "story": [
+      "Jennifer Walters is Bruce Banner's cousin who became She-Hulk when his blood got into her cuts after a car crash. She keeps her mind and job as a lawyer while going green. She balances court cases with superhero chaos."
+    ],
+    "powers": [
+      "Hulk strength",
+      "Retained intelligence",
+      "Durability",
+      "Legal mind"
+    ],
+    "appearances": [
+      "she-hulk"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "she-hulk",
+        "note": "Series, set in 2025"
+      }
+    ],
+    "appearsWith": [
+      "abomination",
+      "matt-murdock",
+      "wong",
+      "bruce-banner"
+    ],
+    "portrait": "/media/characters/jennifer-walters.avif",
+    "thumb": "/media/thumbs/jennifer-walters.webp",
+    "facts": {
+      "Real name": "Jennifer Walters",
+      "Affiliation": "Avengers",
+      "Movies and shows": "1"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "deadpool",
+    "name": "Deadpool",
+    "realName": "Wade Wilson",
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Merc with a mouth across the multiverse.",
+    "storyIntro": "Wade Wilson is a wisecracking mercenary with a healing factor.",
+    "story": [
+      "Wade Wilson is a wisecracking mercenary with a healing factor. He breaks the fourth wall and fights anyone in his path. In Deadpool & Wolverine he teams up with Wolverine to save his own universe."
+    ],
+    "powers": [
+      "Healing factor",
+      "Expert fighter",
+      "Weapons master",
+      "Fourth-wall awareness"
+    ],
+    "appearances": [
+      "deadpool-wolverine"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "deadpool-wolverine",
+        "note": "Film, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "wolverine",
+      "cassandra-nova",
+      "happy-hogan"
+    ],
+    "portrait": "/media/characters/deadpool.avif",
+    "thumb": "/media/thumbs/deadpool.webp",
+    "facts": {
+      "Real name": "Wade Wilson",
+      "Movies and shows": "1"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "wolverine",
+    "name": "Wolverine",
+    "realName": "Logan",
+    "affiliation": "X-Men",
+    "status": "ALIVE",
+    "bio": "Mutant with adamantium claws.",
+    "storyIntro": "Logan is a mutant with adamantium claws and a healing factor.",
+    "story": [
+      "Logan is a mutant with adamantium claws and a healing factor. He has lived through decades of war and loss. The Logan in Deadpool & Wolverine comes from a world where he let the X-Men down. He helps Deadpool save his universe."
+    ],
+    "powers": [
+      "Adamantium claws",
+      "Healing factor",
+      "Enhanced senses",
+      "Combat rage"
+    ],
+    "appearances": [
+      "deadpool-wolverine"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "deadpool-wolverine",
+        "note": "Film, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "deadpool",
+      "cassandra-nova",
+      "happy-hogan"
+    ],
+    "portrait": "/media/characters/wolverine.avif",
+    "thumb": "/media/thumbs/wolverine.webp",
+    "facts": {
+      "Real name": "Logan",
+      "Affiliation": "X-Men",
+      "Movies and shows": "1"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "agatha-harkness",
+    "name": "Agatha Harkness",
+    "realName": null,
+    "affiliation": "None",
+    "status": "DECEASED",
+    "bio": "Ancient witch from Salem.",
+    "storyIntro": "Agatha Harkness is an ancient witch.",
+    "story": [
+      "Agatha Harkness is an ancient witch who hid in Westview to steal Wanda's power. She later led a coven on the Witches' Road. She died at the end of that journey and came back as a ghost who guides Billy Maximoff."
+    ],
+    "powers": [
+      "Witchcraft",
+      "Steals other witches' power",
+      "Long life",
+      "Dark magic"
+    ],
+    "appearances": [
+      "wandavision",
+      "agatha-all-along"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "wandavision",
+        "note": "Series, set in 2023"
+      },
+      {
+        "slug": "agatha-all-along",
+        "note": "Series, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "teen",
+      "rio-vidal",
+      "monica-rambeau",
+      "vision",
+      "wanda-maximoff"
+    ],
+    "portrait": "/media/characters/agatha-harkness.avif",
+    "thumb": "/media/thumbs/agatha-harkness.webp",
+    "facts": {},
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "monica-rambeau",
+    "name": "Monica Rambeau",
+    "realName": null,
+    "affiliation": "S.A.B.E.R.",
+    "status": "ALIVE",
+    "bio": "S.W.O.R.D. agent who gained light powers in Westview.",
+    "storyIntro": "Monica Rambeau is Maria Rambeau's daughter and Carol Danvers' friend.",
+    "story": [
+      "Monica Rambeau is Maria Rambeau's daughter and Carol Danvers' friend. She gained light-based powers in WandaVision. Her powers got tangled with Carol's and Kamala's in The Marvels. She closed a hole between universes and was stuck on the other side."
+    ],
+    "powers": [
+      "Sees and absorbs energy",
+      "Flight",
+      "Energy blasts",
+      "Phase shifting"
+    ],
+    "appearances": [
+      "captain-marvel",
+      "wandavision",
+      "the-marvels"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-marvel",
+        "note": "Film, set in 1995"
+      },
+      {
+        "slug": "wandavision",
+        "note": "Series, set in 2023"
+      },
+      {
+        "slug": "the-marvels",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "carol-danvers",
+      "nick-fury",
+      "dar-benn",
+      "agatha-harkness",
+      "ronan",
+      "teen"
+    ],
+    "portrait": "/media/characters/monica-rambeau.avif",
+    "thumb": "/media/thumbs/monica-rambeau.webp",
+    "facts": {
+      "Affiliation": "S.A.B.E.R.",
+      "Movies and shows": "3"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "echo",
+    "name": "Echo",
+    "realName": "Maya Lopez",
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Martial artist who mimics movements.",
+    "storyIntro": "Maya Lopez is a deaf Choctaw fighter with a prosthetic leg.",
+    "story": [
+      "Maya Lopez is a deaf Choctaw fighter with a prosthetic leg. Kingpin used her as a weapon until she learned he had ordered her father's death. She returned home to heal and reclaim her life."
+    ],
+    "powers": [
+      "Strength from her Choctaw ancestors",
+      "Expert fighter",
+      "Peak athlete",
+      "Stealth"
+    ],
+    "appearances": [
+      "hawkeye",
+      "echo"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "hawkeye",
+        "note": "Series, set in 2024"
+      },
+      {
+        "slug": "echo",
+        "note": "Series, set in 2025"
+      }
+    ],
+    "appearsWith": [
+      "kingpin",
+      "kate-bishop",
+      "matt-murdock",
+      "yelena-belova",
+      "clint-barton"
+    ],
+    "portrait": "/media/characters/echo.avif",
+    "thumb": "/media/thumbs/echo.webp",
+    "facts": {
+      "Real name": "Maya Lopez",
+      "Movies and shows": "2"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "kingpin",
+    "name": "Kingpin",
+    "realName": "Wilson Fisk",
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Crime boss who became mayor of New York.",
+    "storyIntro": "Wilson Fisk is a huge crime boss who rules New York's underworld.",
+    "story": [
+      "Wilson Fisk is a huge crime boss who rules New York's underworld. He acts calm in public but is brutal in private. He has clashed with Daredevil, Kate Bishop, and Echo, and became mayor of New York in Born Again. At the end of season 2 he leaves the city in a deal to avoid charges."
+    ],
+    "powers": [
+      "Massive strength",
+      "Crime boss",
+      "Strategic mind",
+      "Hand-to-hand fighter"
+    ],
+    "appearances": [
+      "hawkeye",
+      "echo",
+      "daredevil-born-again"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "hawkeye",
+        "note": "Series, set in 2024"
+      },
+      {
+        "slug": "echo",
+        "note": "Series, set in 2025"
+      },
+      {
+        "slug": "daredevil-born-again",
+        "note": "Series, set in 2026-2027"
+      }
+    ],
+    "appearsWith": [
+      "echo",
+      "matt-murdock",
+      "kate-bishop",
+      "yelena-belova",
+      "clint-barton"
+    ],
+    "portrait": "/media/characters/kingpin.avif",
+    "thumb": "/media/thumbs/kingpin.webp",
+    "facts": {
+      "Real name": "Wilson Fisk",
+      "Movies and shows": "3"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "red-skull",
+    "name": "Red Skull",
+    "realName": "Johann Schmidt",
+    "affiliation": "HYDRA",
+    "status": "ALIVE",
+    "bio": "HYDRA leader and Soul Stone guardian.",
+    "storyIntro": "Johann Schmidt took the super soldier serum and became the Red Skull.",
+    "story": [
+      "Johann Schmidt took the super soldier serum and became the Red Skull. He led HYDRA in World War II and sought the Tesseract. Touching the Tesseract sent him to Vormir, where he guarded the Soul Stone."
+    ],
+    "powers": [
+      "Super soldier serum",
+      "HYDRA leader",
+      "Tesseract knowledge",
+      "Combat skill"
+    ],
+    "appearances": [
+      "captain-america-the-first-avenger",
+      "avengers-infinity-war",
+      "avengers-endgame"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-america-the-first-avenger",
+        "note": "Film, set in 1942-1945"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018, small role"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023, small role"
+      }
+    ],
+    "appearsWith": [
+      "steve-rogers",
+      "bucky-barnes",
+      "nick-fury",
+      "tchalla",
+      "okoye",
+      "shuri"
+    ],
+    "portrait": "/media/characters/red-skull.avif",
+    "thumb": "/media/thumbs/red-skull.webp",
+    "facts": {
+      "Real name": "Johann Schmidt",
+      "Affiliation": "HYDRA",
+      "Movies and shows": "3"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "hela",
+    "name": "Hela",
+    "realName": null,
+    "affiliation": "Asgard",
+    "status": "DECEASED",
+    "bio": "Goddess of Death and Odin's firstborn.",
+    "storyIntro": "Hela is Odin's firstborn and the Goddess of Death.",
+    "story": [
+      "Hela is Odin's firstborn and the Goddess of Death. She was locked away until Odin's death freed her. She destroyed Mjolnir, took Asgard, and was stopped only by Surtur's fire."
+    ],
+    "powers": [
+      "Goddess of Death",
+      "Weapon summoning",
+      "Super strength",
+      "Asgardian magic"
+    ],
+    "appearances": [
+      "thor-ragnarok"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "thor-ragnarok",
+        "note": "Film, set in 2017"
+      }
+    ],
+    "appearsWith": [
+      "odin",
+      "valkyrie",
+      "stephen-strange",
+      "thor",
+      "loki",
+      "bruce-banner"
+    ],
+    "portrait": "/media/characters/hela.avif",
+    "thumb": "/media/thumbs/hela.webp",
+    "facts": {
+      "Affiliation": "Asgard",
+      "Movies and shows": "1"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "valkyrie",
+    "name": "Valkyrie",
+    "realName": null,
+    "affiliation": "New Asgard",
+    "status": "ALIVE",
+    "bio": "Asgardian warrior and king.",
+    "storyIntro": "Brunnhilde was an Asgardian Valkyrie who survived Hela's massacre of her order.",
+    "story": [
+      "Brunnhilde was an Asgardian Valkyrie who survived Hela's massacre of her order. She hid on Sakaar until Thor pulled her back into the fight. She now rules New Asgard as king."
+    ],
+    "powers": [
+      "Asgardian warrior",
+      "Sword fighter",
+      "Leadership",
+      "Enhanced strength"
+    ],
+    "appearances": [
+      "thor-ragnarok",
+      "avengers-endgame",
+      "thor-love-and-thunder",
+      "the-marvels"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "thor-ragnarok",
+        "note": "Film, set in 2017"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "thor-love-and-thunder",
+        "note": "Film, set in 2025"
+      },
+      {
+        "slug": "the-marvels",
+        "note": "Film, set in 2026, small role"
+      }
+    ],
+    "appearsWith": [
+      "thor",
+      "jane-foster",
+      "carol-danvers",
+      "mantis",
+      "stephen-strange",
+      "peter-quill"
+    ],
+    "portrait": "/media/characters/valkyrie.avif",
+    "thumb": "/media/thumbs/valkyrie.webp",
+    "facts": {
+      "Affiliation": "New Asgard",
+      "Movies and shows": "4"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "jane-foster",
+    "name": "Mighty Thor",
+    "realName": "Jane Foster",
+    "affiliation": "Asgard",
+    "status": "DECEASED",
+    "bio": "Astrophysicist who wielded Mjolnir.",
+    "storyIntro": "Jane Foster is an astrophysicist who dated Thor and helped on his early Earth trips.",
+    "story": [
+      "Jane Foster is an astrophysicist who dated Thor and helped on his early Earth trips. She later wielded Mjolnir as the Mighty Thor. She fought Gorr and died a hero saving the universe."
+    ],
+    "powers": [
+      "Mjolnir wielder",
+      "Lightning control",
+      "Scientist mind",
+      "Thor powers"
+    ],
+    "appearances": [
+      "thor",
+      "thor-the-dark-world",
+      "avengers-endgame",
+      "thor-love-and-thunder"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "thor",
+        "note": "Film, set in 2011"
+      },
+      {
+        "slug": "thor-the-dark-world",
+        "note": "Film, set in 2013"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023, small role"
+      },
+      {
+        "slug": "thor-love-and-thunder",
+        "note": "Film, set in 2025"
+      }
+    ],
+    "appearsWith": [
+      "thor",
+      "loki",
+      "odin",
+      "valkyrie",
+      "clint-barton",
+      "mantis"
+    ],
+    "portrait": "/media/characters/jane-foster.avif",
+    "thumb": "/media/thumbs/jane-foster.webp",
+    "facts": {
+      "Real name": "Jane Foster",
+      "Affiliation": "Asgard",
+      "Movies and shows": "4"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "peggy-carter",
+    "name": "Peggy Carter",
+    "realName": null,
+    "affiliation": "S.H.I.E.L.D.",
+    "status": "DECEASED",
+    "bio": "Founding agent of S.H.I.E.L.D.",
+    "storyIntro": "Peggy Carter was a British agent in World War II who fought beside Steve Rogers.",
+    "story": [
+      "Peggy Carter was a British agent in World War II who fought beside Steve Rogers. She helped found S.H.I.E.L.D. after the war. She lived a full life while Steve was frozen in ice."
+    ],
+    "powers": [
+      "S.H.I.E.L.D. founder",
+      "Spy training",
+      "Tactical leader",
+      "Combat skill"
+    ],
+    "appearances": [
+      "captain-america-the-first-avenger",
+      "captain-america-the-winter-soldier",
+      "avengers-age-of-ultron",
+      "ant-man",
+      "avengers-endgame",
+      "doctor-strange-multiverse",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-america-the-first-avenger",
+        "note": "Film, set in 1942-1945"
+      },
+      {
+        "slug": "captain-america-the-winter-soldier",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "avengers-age-of-ultron",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "ant-man",
+        "note": "Film, set in 2015, small role"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "doctor-strange-multiverse",
+        "note": "Film, set in 2024"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "steve-rogers",
+      "sam-wilson",
+      "bucky-barnes",
+      "wanda-maximoff",
+      "nick-fury",
+      "cassie-lang"
+    ],
+    "portrait": "/media/characters/peggy-carter.avif",
+    "thumb": "/media/thumbs/peggy-carter.webp",
+    "facts": {
+      "Affiliation": "S.H.I.E.L.D.",
+      "Movies and shows": "7"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "riri-williams",
+    "name": "Ironheart",
+    "realName": "Riri Williams",
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Young inventor from Chicago who built her own suit.",
+    "storyIntro": "Riri Williams is a teenage genius from Chicago who built her own Ironheart armor.",
+    "story": [
+      "Riri Williams is a teenage genius from Chicago who built her own Ironheart armor. She met Shuri in Wakanda and stepped up as a new young hero. In Ironheart she makes a deal with Mephisto to get her dead friend Natalie back."
+    ],
+    "powers": [
+      "Genius inventor",
+      "Ironheart armor",
+      "Flight",
+      "Energy weapons"
+    ],
+    "appearances": [
+      "black-panther-wakanda-forever",
+      "ironheart"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "black-panther-wakanda-forever",
+        "note": "Film, set in 2025"
+      },
+      {
+        "slug": "ironheart",
+        "note": "Series, set in 2025"
+      }
+    ],
+    "appearsWith": [
+      "killmonger",
+      "namor",
+      "okoye",
+      "shuri"
+    ],
+    "portrait": "/media/characters/riri-williams.avif",
+    "thumb": "/media/thumbs/riri-williams.webp",
+    "facts": {
+      "Real name": "Riri Williams",
+      "Movies and shows": "2"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "cassie-lang",
+    "name": "Cassie Lang",
+    "realName": null,
+    "affiliation": "Young Avengers",
+    "status": "ALIVE",
+    "bio": "Scott's daughter, with a size-changing suit of her own.",
+    "storyIntro": "Cassie Lang is Scott Lang's daughter who grew up while he was stuck in the Quantum Realm.",
+    "story": [
+      "Cassie Lang is Scott Lang's daughter who grew up while he was stuck in the Quantum Realm. She became a hero and got pulled into Kang's domain. She fights beside her father in the quantum world."
+    ],
+    "powers": [
+      "Size shifting",
+      "Her own size-changing suit",
+      "Quantum technology",
+      "Young inventor"
+    ],
+    "appearances": [
+      "ant-man",
+      "ant-man-and-the-wasp",
+      "avengers-endgame",
+      "ant-man-quantumania",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "ant-man",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "ant-man-and-the-wasp",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023"
+      },
+      {
+        "slug": "ant-man-quantumania",
+        "note": "Film, set in 2026"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "scott-lang",
+      "hope-van-dyne",
+      "hank-pym",
+      "peggy-carter",
+      "sam-wilson",
+      "loki"
+    ],
+    "portrait": "/media/characters/cassie-lang.avif",
+    "thumb": "/media/thumbs/cassie-lang.webp",
+    "facts": {
+      "Affiliation": "Young Avengers",
+      "Movies and shows": "5"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "mobius",
+    "name": "Mobius",
+    "realName": "Mobius M. Mobius",
+    "affiliation": "TVA",
+    "status": "ALIVE",
+    "bio": "TVA agent and Loki's ally.",
+    "storyIntro": "Mobius is a TVA agent who tracks timeline variants.",
+    "story": [
+      "Mobius is a TVA agent who tracks timeline variants. He befriended Loki and learned the TVA's secrets. He found out that he is a variant too, taken from a normal life as a father."
+    ],
+    "powers": [
+      "TVA agent",
+      "Time travel knowledge",
+      "Tactical mind",
+      "Variant tracking"
+    ],
+    "appearances": [
+      "avengers-endgame",
+      "loki-s1",
+      "ant-man-quantumania",
+      "loki-s2"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023, only in the longer 2026 cut"
+      },
+      {
+        "slug": "loki-s1",
+        "note": "Series, set outside time"
+      },
+      {
+        "slug": "ant-man-quantumania",
+        "note": "Film, set in 2026, small role"
+      },
+      {
+        "slug": "loki-s2",
+        "note": "Series, set outside time"
+      }
+    ],
+    "appearsWith": [
+      "loki",
+      "sylvie",
+      "he-who-remains",
+      "hope-van-dyne",
+      "hank-pym",
+      "cassie-lang"
+    ],
+    "portrait": "/media/characters/mobius.avif",
+    "thumb": "/media/thumbs/mobius.webp",
+    "facts": {
+      "Real name": "Mobius M. Mobius",
+      "Affiliation": "TVA",
+      "Movies and shows": "4"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "sylvie",
+    "name": "Sylvie",
+    "realName": null,
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Loki variant who killed He Who Remains.",
+    "storyIntro": "Sylvie is a Loki variant who grew up running from the TVA.",
+    "story": [
+      "Sylvie is a Loki variant who grew up running from the TVA. She killed He Who Remains and unleashed the multiverse. She remains a wild card with deep ties to Loki."
+    ],
+    "powers": [
+      "Enchants minds",
+      "Asgardian magic",
+      "Combat skill",
+      "Sword fighter"
+    ],
+    "appearances": [
+      "loki-s1",
+      "loki-s2"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "loki-s1",
+        "note": "Series, set outside time"
+      },
+      {
+        "slug": "loki-s2",
+        "note": "Series, set outside time"
+      }
+    ],
+    "appearsWith": [
+      "he-who-remains",
+      "mobius",
+      "loki"
+    ],
+    "portrait": "/media/characters/sylvie.avif",
+    "thumb": "/media/thumbs/sylvie.webp",
+    "facts": {},
+    "statusText": "Alive"
+  },
+  {
+    "slug": "abomination",
+    "name": "Abomination",
+    "realName": "Emil Blonsky",
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Gamma monster rival to Hulk.",
+    "storyIntro": "Emil Blonsky is a soldier who took a super soldier serum and then Bruce Banner's blood, and became the Abomination.",
+    "story": [
+      "Emil Blonsky is a soldier who took a super soldier serum and then Bruce Banner's blood, and became the Abomination. He fought the Hulk in New York. He later fought Wong in an underground match in Macau and became Jennifer Walters' client."
+    ],
+    "powers": [
+      "Gamma strength",
+      "Durability",
+      "Rage form",
+      "Military training"
+    ],
+    "appearances": [
+      "the-incredible-hulk",
+      "shang-chi",
+      "she-hulk"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "the-incredible-hulk",
+        "note": "Film, set in 2011"
+      },
+      {
+        "slug": "shang-chi",
+        "note": "Film, set in 2024, small role"
+      },
+      {
+        "slug": "she-hulk",
+        "note": "Series, set in 2025"
+      }
+    ],
+    "appearsWith": [
+      "bruce-banner",
+      "wong",
+      "wenwu",
+      "jennifer-walters",
+      "katy",
+      "shang-chi"
+    ],
+    "portrait": "/media/characters/abomination.avif",
+    "thumb": "/media/thumbs/abomination.webp",
+    "facts": {
+      "Real name": "Emil Blonsky",
+      "Movies and shows": "3"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "ronan",
+    "name": "Ronan the Accuser",
+    "realName": null,
+    "affiliation": "Kree",
+    "status": "DECEASED",
+    "bio": "Kree radical who sought Xandar's destruction.",
+    "storyIntro": "Ronan is a Kree fanatic who waged war on Xandar.",
+    "story": [
+      "Ronan is a Kree fanatic who waged war on Xandar. He struck a deal with Thanos and used the Power Stone. The Guardians stopped him before he could destroy a whole planet."
+    ],
+    "powers": [
+      "Kree warrior",
+      "Universal Weapon hammer",
+      "Super strength",
+      "Military leader"
+    ],
+    "appearances": [
+      "captain-marvel",
+      "guardians-of-the-galaxy"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-marvel",
+        "note": "Film, set in 1995"
+      },
+      {
+        "slug": "guardians-of-the-galaxy",
+        "note": "Film, set in 2014"
+      }
+    ],
+    "appearsWith": [
+      "monica-rambeau",
+      "talos",
+      "thanos",
+      "gamora",
+      "carol-danvers",
+      "peter-quill"
+    ],
+    "portrait": "/media/characters/ronan.avif",
+    "thumb": "/media/thumbs/ronan.webp",
+    "facts": {
+      "Affiliation": "Kree",
+      "Movies and shows": "2"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "malekith",
+    "name": "Malekith",
+    "realName": null,
+    "affiliation": "Dark Elves",
+    "status": "DECEASED",
+    "bio": "Leader of the Dark Elves.",
+    "storyIntro": "Malekith is the leader of the Dark Elves who wanted the Aether to plunge the universe into darkness.",
+    "story": [
+      "Malekith is the leader of the Dark Elves who wanted the Aether to plunge the universe into darkness. He attacked Asgard to get it back, just before the Nine Realms lined up in the Convergence. Thor and Jane Foster stopped his ancient plan."
+    ],
+    "powers": [
+      "Aether power",
+      "Super strength",
+      "Very long life",
+      "Ancient warrior"
+    ],
+    "appearances": [
+      "thor-the-dark-world"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "thor-the-dark-world",
+        "note": "Film, set in 2013"
+      }
+    ],
+    "appearsWith": [
+      "odin",
+      "jane-foster",
+      "thor",
+      "loki"
+    ],
+    "portrait": "/media/characters/malekith.avif",
+    "thumb": "/media/thumbs/malekith.webp",
+    "facts": {
+      "Affiliation": "Dark Elves",
+      "Movies and shows": "1"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "zemo",
+    "name": "Baron Zemo",
+    "realName": "Helmut Zemo",
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Sokovian colonel who split the Avengers.",
+    "storyIntro": "Helmut Zemo lost his family in Sokovia and blamed the Avengers.",
+    "story": [
+      "Helmut Zemo lost his family in Sokovia and blamed the Avengers. He split the team apart in Civil War. He later worked with Bucky and Sam while still distrusting superheroes."
+    ],
+    "powers": [
+      "Master strategist",
+      "Combat skill",
+      "Psychological warfare",
+      "Tactical leader"
+    ],
+    "appearances": [
+      "captain-america-civil-war",
+      "falcon-winter-soldier"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "falcon-winter-soldier",
+        "note": "Series, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "sharon-carter",
+      "sam-wilson",
+      "war-machine",
+      "bucky-barnes",
+      "john-walker",
+      "vision"
+    ],
+    "portrait": "/media/characters/zemo.avif",
+    "thumb": "/media/thumbs/zemo.webp",
+    "facts": {
+      "Real name": "Helmut Zemo",
+      "Movies and shows": "2"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "odin",
+    "name": "Odin",
+    "realName": null,
+    "affiliation": "Asgard",
+    "status": "DECEASED",
+    "bio": "All-Father of Asgard.",
+    "storyIntro": "Odin is the All-Father and king of Asgard.",
+    "story": [
+      "Odin is the All-Father and king of Asgard. He hid Hela, banished Thor, and died in Norway. His power and mistakes shaped the fate of the Nine Realms."
+    ],
+    "powers": [
+      "All-Father power",
+      "Odinforce",
+      "Asgardian king",
+      "Wisdom and magic"
+    ],
+    "appearances": [
+      "thor",
+      "thor-the-dark-world",
+      "thor-ragnarok"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "thor",
+        "note": "Film, set in 2011"
+      },
+      {
+        "slug": "thor-the-dark-world",
+        "note": "Film, set in 2013"
+      },
+      {
+        "slug": "thor-ragnarok",
+        "note": "Film, set in 2017"
+      }
+    ],
+    "appearsWith": [
+      "thor",
+      "loki",
+      "jane-foster",
+      "hela",
+      "malekith",
+      "valkyrie"
+    ],
+    "portrait": "/media/characters/odin.avif",
+    "thumb": "/media/thumbs/odin.webp",
+    "facts": {
+      "Affiliation": "Asgard",
+      "Movies and shows": "3"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "happy-hogan",
+    "name": "Happy Hogan",
+    "realName": null,
+    "affiliation": "Stark Industries",
+    "status": "ALIVE",
+    "bio": "Tony's driver and friend.",
+    "storyIntro": "Happy Hogan is Tony Stark's driver, bodyguard, and loyal friend.",
+    "story": [
+      "Happy Hogan is Tony Stark's driver, bodyguard, and loyal friend. He ran security for Stark Industries and looked out for Peter Parker. After Doctor Strange's spell, he no longer remembers Peter."
+    ],
+    "powers": [
+      "Stark security chief",
+      "Boxing skill",
+      "Pilot",
+      "Loyal ally"
+    ],
+    "appearances": [
+      "iron-man",
+      "iron-man-2",
+      "iron-man-3",
+      "spider-man-homecoming",
+      "avengers-endgame",
+      "spider-man-far-from-home",
+      "spider-man-no-way-home",
+      "deadpool-wolverine"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "iron-man",
+        "note": "Film, set in 2010"
+      },
+      {
+        "slug": "iron-man-2",
+        "note": "Film, set in 2011"
+      },
+      {
+        "slug": "iron-man-3",
+        "note": "Film, set in 2012"
+      },
+      {
+        "slug": "spider-man-homecoming",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023, small role"
+      },
+      {
+        "slug": "spider-man-far-from-home",
+        "note": "Film, set in 2024"
+      },
+      {
+        "slug": "spider-man-no-way-home",
+        "note": "Film, set in 2024"
+      },
+      {
+        "slug": "deadpool-wolverine",
+        "note": "Film, set in 2024, small role"
+      }
+    ],
+    "appearsWith": [
+      "pepper-potts",
+      "tony-stark",
+      "ned-leeds",
+      "peter-parker",
+      "war-machine",
+      "nick-fury"
+    ],
+    "portrait": "/media/characters/happy-hogan.avif",
+    "thumb": "/media/thumbs/happy-hogan.webp",
+    "facts": {
+      "Affiliation": "Stark Industries",
+      "Movies and shows": "8"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "ned-leeds",
+    "name": "Ned Leeds",
+    "realName": null,
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Peter Parker's best friend.",
+    "storyIntro": "Ned Leeds is Peter Parker's best friend and the guy in the chair.",
+    "story": [
+      "Ned Leeds is Peter Parker's best friend and the guy in the chair. He helps with tech and keeps Peter's secrets. He forgot Peter after Doctor Strange's spell in No Way Home. They meet again in Brand New Day."
+    ],
+    "powers": [
+      "Tech support",
+      "Hacking",
+      "Sling ring portals",
+      "Spider-Man ally"
+    ],
+    "appearances": [
+      "spider-man-homecoming",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "spider-man-far-from-home",
+      "spider-man-no-way-home",
+      "spider-man-brand-new-day"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "spider-man-homecoming",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018, small role"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023, small role"
+      },
+      {
+        "slug": "spider-man-far-from-home",
+        "note": "Film, set in 2024"
+      },
+      {
+        "slug": "spider-man-no-way-home",
+        "note": "Film, set in 2024"
+      },
+      {
+        "slug": "spider-man-brand-new-day",
+        "note": "Film, set in 2028"
+      }
+    ],
+    "appearsWith": [
+      "peter-parker",
+      "stephen-strange",
+      "wong",
+      "happy-hogan",
+      "pepper-potts",
+      "tony-stark"
+    ],
+    "portrait": "/media/characters/ned-leeds.avif",
+    "thumb": "/media/thumbs/ned-leeds.webp",
+    "facts": {},
+    "statusText": "Alive"
+  },
+  {
+    "slug": "mordo",
+    "name": "Karl Mordo",
+    "realName": null,
+    "affiliation": "Masters of the Mystic Arts",
+    "status": "ALIVE",
+    "bio": "Former sorcerer who rejected Strange.",
+    "storyIntro": "Karl Mordo was a master of the mystic arts and Strange's ally at first.",
+    "story": [
+      "Karl Mordo was a master of the mystic arts and Strange's ally at first. He turned against sorcerers who break natural law. He now hunts those who misuse magic."
+    ],
+    "powers": [
+      "Mystic arts",
+      "Sling ring portals",
+      "Combat magic",
+      "Staff of the Living Tribunal"
+    ],
+    "appearances": [
+      "doctor-strange",
+      "doctor-strange-multiverse"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "doctor-strange",
+        "note": "Film, set in 2016-2017"
+      },
+      {
+        "slug": "doctor-strange-multiverse",
+        "note": "Film, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "stephen-strange",
+      "wong",
+      "america-chavez",
+      "wanda-maximoff",
+      "peggy-carter",
+      "thor"
+    ],
+    "portrait": "/media/characters/mordo.avif",
+    "thumb": "/media/thumbs/mordo.webp",
+    "facts": {
+      "Affiliation": "Masters of the Mystic Arts",
+      "Movies and shows": "2"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "ghost",
+    "name": "Ghost",
+    "realName": "Ava Starr",
+    "affiliation": "New Avengers",
+    "status": "ALIVE",
+    "bio": "Quantum-phasing assassin.",
+    "storyIntro": "Ava Starr became the Ghost after a quantum accident left her phasing and in pain.",
+    "story": [
+      "Ava Starr became the Ghost after a quantum accident left her phasing and in pain. She stole tech to cure herself. She later joined Yelena Belova's team, which became the New Avengers."
+    ],
+    "powers": [
+      "Phase shifting",
+      "Intangibility",
+      "Stealth attacks",
+      "Tech suit"
+    ],
+    "appearances": [
+      "ant-man-and-the-wasp",
+      "thunderbolts",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "ant-man-and-the-wasp",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "thunderbolts",
+        "note": "Film, set in 2027"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "sentry",
+      "red-guardian",
+      "john-walker",
+      "yelena-belova",
+      "cassie-lang",
+      "scott-lang"
+    ],
+    "portrait": "/media/characters/ghost.avif",
+    "thumb": "/media/thumbs/ghost.webp",
+    "facts": {
+      "Real name": "Ava Starr",
+      "Affiliation": "New Avengers",
+      "Movies and shows": "3"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "ego",
+    "name": "Ego",
+    "realName": null,
+    "affiliation": "Celestial",
+    "status": "DECEASED",
+    "bio": "Living planet and Peter's father.",
+    "storyIntro": "Ego is a Celestial who is also a living planet.",
+    "story": [
+      "Ego is a Celestial who is also a living planet. He planted seeds on worlds to remake the universe in his image. Peter Quill learned Ego killed his mother and helped destroy him."
+    ],
+    "powers": [
+      "Living planet",
+      "Celestial power",
+      "Energy manipulation",
+      "Immortality"
+    ],
+    "appearances": [
+      "guardians-of-the-galaxy-vol-2"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "guardians-of-the-galaxy-vol-2",
+        "note": "Film, set in 2014"
+      }
+    ],
+    "appearsWith": [
+      "gamora",
+      "mantis",
+      "peter-quill",
+      "drax",
+      "rocket",
+      "groot"
+    ],
+    "portrait": "/media/characters/ego.avif",
+    "thumb": "/media/thumbs/ego.webp",
+    "facts": {
+      "Affiliation": "Celestial",
+      "Movies and shows": "1"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "high-evolutionary",
+    "name": "High Evolutionary",
+    "realName": null,
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Creator obsessed with perfect evolution.",
+    "storyIntro": "The High Evolutionary is a scientist who experiments on animals to create new species.",
+    "story": [
+      "The High Evolutionary is a scientist who experiments on animals to create new species. He tortured Rocket and built a perfect society in space. He killed Rocket's first friends. The Guardians freed his captives and stopped him."
+    ],
+    "powers": [
+      "Genetic engineering",
+      "Advanced science",
+      "Gravity control",
+      "Telekinesis"
+    ],
+    "appearances": [
+      "guardians-vol-3"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "guardians-vol-3",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "gamora",
+      "mantis",
+      "peter-quill",
+      "drax",
+      "rocket",
+      "groot"
+    ],
+    "portrait": "/media/characters/high-evolutionary.avif",
+    "thumb": "/media/thumbs/high-evolutionary.webp",
+    "facts": {},
+    "statusText": "Alive"
+  },
+  {
+    "slug": "dar-benn",
+    "name": "Dar-Benn",
+    "realName": null,
+    "affiliation": "Kree",
+    "status": "DECEASED",
+    "bio": "Kree leader who stole resources.",
+    "storyIntro": "Dar-Benn is a Kree leader who stole resources from other worlds to save Hala.",
+    "story": [
+      "Dar-Benn is a Kree leader who stole resources from other worlds to save Hala. She clashed with Captain Marvel, Monica Rambeau, and Kamala Khan. She tried to use two Quantum Bands at once, and their power killed her."
+    ],
+    "powers": [
+      "Kree warrior",
+      "Quantum Band",
+      "Universal Weapon hammer",
+      "Super strength"
+    ],
+    "appearances": [
+      "the-marvels"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "the-marvels",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "kate-bishop",
+      "kamala-khan",
+      "monica-rambeau",
+      "valkyrie",
+      "carol-danvers",
+      "nick-fury"
+    ],
+    "portrait": "/media/characters/dar-benn.avif",
+    "thumb": "/media/thumbs/dar-benn.webp",
+    "facts": {
+      "Affiliation": "Kree",
+      "Movies and shows": "1"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "cassandra-nova",
+    "name": "Cassandra Nova",
+    "realName": null,
+    "affiliation": "None",
+    "status": "DECEASED",
+    "bio": "Charles Xavier's twin from another universe.",
+    "storyIntro": "Cassandra Nova is Charles Xavier's evil twin from another reality.",
+    "story": [
+      "Cassandra Nova is Charles Xavier's evil twin from another reality. She is a powerful telepath who ruled the Void, the place where the TVA dumps people. She tried to destroy every timeline, and Deadpool and Wolverine stopped her."
+    ],
+    "powers": [
+      "Telepathy",
+      "Telekinesis",
+      "Ruler of the Void"
+    ],
+    "appearances": [
+      "deadpool-wolverine"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "deadpool-wolverine",
+        "note": "Film, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "deadpool",
+      "wolverine",
+      "happy-hogan"
+    ],
+    "portrait": "/media/characters/cassandra-nova.avif",
+    "thumb": "/media/thumbs/cassandra-nova.webp",
+    "facts": {},
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "red-hulk",
+    "name": "Red Hulk",
+    "realName": "Thaddeus Ross",
+    "affiliation": "US Government",
+    "status": "ALIVE",
+    "bio": "US president and former general with gamma powers.",
+    "storyIntro": "Thaddeus Ross is a former general who became US president.",
+    "story": [
+      "Thaddeus Ross became the Red Hulk while he was US president, after taking pills laced with gamma radiation. He wrecked the White House before Sam Wilson calmed him down. He then gave up power and went to prison on the Raft."
+    ],
+    "powers": [
+      "Gamma strength",
+      "Heat generation",
+      "Durability",
+      "Military leader"
+    ],
+    "appearances": [
+      "captain-america-brave-new-world"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-america-brave-new-world",
+        "note": "Film, set in 2026-2027"
+      }
+    ],
+    "appearsWith": [
+      "thunderbolt-ross",
+      "sam-wilson",
+      "bucky-barnes"
+    ],
+    "portrait": "/media/characters/red-hulk.avif",
+    "thumb": "/media/thumbs/red-hulk.webp",
+    "facts": {
+      "Real name": "Thaddeus Ross",
+      "Affiliation": "US Government",
+      "Movies and shows": "1"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "talos",
+    "name": "Talos",
+    "realName": null,
+    "affiliation": "Skrull",
+    "status": "DECEASED",
+    "bio": "Skrull general allied with Fury.",
+    "storyIntro": "Talos is a Skrull general who fled the Kree and hid on Earth.",
+    "story": [
+      "Talos is a Skrull general who fled the Kree and hid on Earth. He worked with Nick Fury and protected his people. He died fighting the Skrull rebel Gravik."
+    ],
+    "powers": [
+      "Skrull shapeshifting",
+      "Military leader",
+      "Diplomat",
+      "Combat skill"
+    ],
+    "appearances": [
+      "captain-marvel",
+      "spider-man-far-from-home",
+      "secret-invasion"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-marvel",
+        "note": "Film, set in 1995"
+      },
+      {
+        "slug": "spider-man-far-from-home",
+        "note": "Film, set in 2024, small role"
+      },
+      {
+        "slug": "secret-invasion",
+        "note": "Series, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "nick-fury",
+      "war-machine",
+      "mysterio",
+      "gravik",
+      "ronan",
+      "monica-rambeau"
+    ],
+    "portrait": "/media/characters/talos.avif",
+    "thumb": "/media/thumbs/talos.webp",
+    "facts": {
+      "Affiliation": "Skrull",
+      "Movies and shows": "3"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "gravik",
+    "name": "Gravik",
+    "realName": null,
+    "affiliation": "Skrull",
+    "status": "DECEASED",
+    "bio": "Skrull rebel leader.",
+    "storyIntro": "Gravik is a Skrull rebel who wanted to conquer Earth for his people.",
+    "story": [
+      "Gravik is a Skrull rebel who wanted to conquer Earth for his people. He once worked as a spy for Nick Fury, who broke a promise to find the Skrulls a home. Talos' daughter G'iah killed him at the end of Secret Invasion."
+    ],
+    "powers": [
+      "Skrull shapeshifting",
+      "Super Skrull powers",
+      "Infiltration",
+      "Rebel leader"
+    ],
+    "appearances": [
+      "secret-invasion"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "secret-invasion",
+        "note": "Series, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "talos",
+      "war-machine",
+      "nick-fury"
+    ],
+    "portrait": "/media/characters/gravik.avif",
+    "thumb": "/media/thumbs/gravik.webp",
+    "facts": {
+      "Affiliation": "Skrull",
+      "Movies and shows": "1"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "khonshu",
+    "name": "Khonshu",
+    "realName": null,
+    "affiliation": "Ennead",
+    "status": "ALIVE",
+    "bio": "Egyptian god of the moon.",
+    "storyIntro": "Khonshu is the Egyptian moon god who chose Marc Spector as his avatar.",
+    "story": [
+      "Khonshu is the Egyptian moon god who chose Marc Spector as his avatar. He grants strength but demands control. He pushes Marc to punish evil in his name."
+    ],
+    "powers": [
+      "Moon god",
+      "Gives power to his avatar",
+      "Moves the night sky",
+      "Teleportation"
+    ],
+    "appearances": [
+      "moon-knight"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "moon-knight",
+        "note": "Series, set in 2025"
+      }
+    ],
+    "appearsWith": [
+      "moon-knight",
+      "arthur-harrow"
+    ],
+    "portrait": "/media/characters/khonshu.avif",
+    "thumb": "/media/thumbs/khonshu.webp",
+    "facts": {
+      "Affiliation": "Ennead",
+      "Movies and shows": "1"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "arthur-harrow",
+    "name": "Arthur Harrow",
+    "realName": null,
+    "affiliation": "None",
+    "status": "DECEASED",
+    "bio": "Cult leader serving Ammit.",
+    "storyIntro": "Arthur Harrow is a cult leader who serves the trapped goddess Ammit.",
+    "story": [
+      "Arthur Harrow is a cult leader who serves the trapped goddess Ammit. He was Khonshu's avatar before Marc Spector. He drains souls to free her and remake the world. Moon Knight stopped his plan in Egypt."
+    ],
+    "powers": [
+      "Ammit's staff",
+      "Judges and takes souls",
+      "Cult leader",
+      "Combat skill"
+    ],
+    "appearances": [
+      "moon-knight"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "moon-knight",
+        "note": "Series, set in 2025"
+      }
+    ],
+    "appearsWith": [
+      "moon-knight",
+      "khonshu"
+    ],
+    "portrait": "/media/characters/arthur-harrow.avif",
+    "thumb": "/media/thumbs/arthur-harrow.webp",
+    "facts": {},
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "sersi",
+    "name": "Sersi",
+    "realName": null,
+    "affiliation": "Eternals",
+    "status": "ALIVE",
+    "bio": "Eternal who manipulates matter.",
+    "storyIntro": "Sersi is an Eternal who lived on Earth for thousands of years.",
+    "story": [
+      "Sersi is an Eternal who lived on Earth for thousands of years. She can change matter with a touch. She led the fight when the Emergence threatened the planet. Arishem then took her away while he decides if Earth should live."
+    ],
+    "powers": [
+      "Matter transmutation",
+      "Eternal strength",
+      "Long life"
+    ],
+    "appearances": [
+      "eternals"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "eternals",
+        "note": "Film, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "ikaris",
+      "thena",
+      "druig"
+    ],
+    "portrait": "/media/characters/sersi.avif",
+    "thumb": "/media/thumbs/sersi.webp",
+    "facts": {
+      "Affiliation": "Eternals",
+      "Movies and shows": "1"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "ikaris",
+    "name": "Ikaris",
+    "realName": null,
+    "affiliation": "Eternals",
+    "status": "DECEASED",
+    "bio": "Eternal with flight and laser eyes.",
+    "storyIntro": "Ikaris is the strongest Eternal and a loyal soldier of Arishem.",
+    "story": [
+      "Ikaris is the strongest Eternal and a loyal soldier of Arishem. He can fly and shoot energy from his eyes. He turned on his team to follow his creator's orders. Full of guilt, he flew into the sun."
+    ],
+    "powers": [
+      "Flight",
+      "Energy beams",
+      "Super strength",
+      "Eternal warrior"
+    ],
+    "appearances": [
+      "eternals"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "eternals",
+        "note": "Film, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "sersi",
+      "thena",
+      "druig"
+    ],
+    "portrait": "/media/characters/ikaris.avif",
+    "thumb": "/media/thumbs/ikaris.webp",
+    "facts": {
+      "Affiliation": "Eternals",
+      "Movies and shows": "1"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "thena",
+    "name": "Thena",
+    "realName": null,
+    "affiliation": "Eternals",
+    "status": "ALIVE",
+    "bio": "Warrior Eternal with cosmic weapons.",
+    "storyIntro": "Thena is an Eternal warrior with Mahd Wy'ry, an illness that makes her attack her friends.",
+    "story": [
+      "Thena is an Eternal warrior with Mahd Wy'ry, an illness that makes her attack her friends. She creates weapons from cosmic energy. She fought beside the team when the Emergence began."
+    ],
+    "powers": [
+      "Weapon creation",
+      "Combat master",
+      "Eternal strength",
+      "Tactical fighter"
+    ],
+    "appearances": [
+      "eternals"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "eternals",
+        "note": "Film, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "sersi",
+      "ikaris",
+      "druig"
+    ],
+    "portrait": "/media/characters/thena.avif",
+    "thumb": "/media/thumbs/thena.webp",
+    "facts": {
+      "Affiliation": "Eternals",
+      "Movies and shows": "1"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "druig",
+    "name": "Druig",
+    "realName": null,
+    "affiliation": "Eternals",
+    "status": "ALIVE",
+    "bio": "Eternal who controls minds.",
+    "storyIntro": "Druig is an Eternal who can control minds.",
+    "story": [
+      "Druig is an Eternal who can control minds. He led a hidden village in the Amazon. He chose humanity over Arishem when the Emergence arrived."
+    ],
+    "powers": [
+      "Mind control",
+      "Telepathy",
+      "Eternal strength",
+      "Long life"
+    ],
+    "appearances": [
+      "eternals"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "eternals",
+        "note": "Film, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "sersi",
+      "ikaris",
+      "thena"
+    ],
+    "portrait": "/media/characters/druig.avif",
+    "thumb": "/media/thumbs/druig.webp",
+    "facts": {
+      "Affiliation": "Eternals",
+      "Movies and shows": "1"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "katy",
+    "name": "Katy",
+    "realName": null,
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Shang-Chi's best friend and fellow hotel valet.",
+    "storyIntro": "Katy is Shang-Chi's best friend from San Francisco.",
+    "story": [
+      "Katy is Shang-Chi's best friend from San Francisco. She parks cars with him, learns to shoot arrows, and follows him into danger. She brings humor and heart to his journey."
+    ],
+    "powers": [
+      "Archery skill",
+      "Loyal friend",
+      "Quick learner",
+      "Street smarts"
+    ],
+    "appearances": [
+      "shang-chi"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "shang-chi",
+        "note": "Film, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "wenwu",
+      "shang-chi",
+      "abomination",
+      "carol-danvers",
+      "wong",
+      "bruce-banner"
+    ],
+    "portrait": "/media/characters/katy.avif",
+    "thumb": "/media/thumbs/katy.webp",
+    "facts": {},
+    "statusText": "Alive"
+  },
+  {
+    "slug": "sharon-carter",
+    "name": "Sharon Carter",
+    "realName": null,
+    "affiliation": "CIA",
+    "status": "ALIVE",
+    "bio": "Former S.H.I.E.L.D. agent and niece of Peggy Carter.",
+    "storyIntro": "Sharon Carter is Peggy Carter's niece and a S.H.I.E.L.D. agent.",
+    "story": [
+      "Sharon Carter is Peggy Carter's niece and a S.H.I.E.L.D. agent. She helped Steve Rogers in The Winter Soldier and Civil War, then went on the run. She later ran crime in Madripoor as the Power Broker."
+    ],
+    "powers": [
+      "Former S.H.I.E.L.D. agent",
+      "Spy training",
+      "Combat skill",
+      "Tactical mind"
+    ],
+    "appearances": [
+      "captain-america-the-winter-soldier",
+      "captain-america-civil-war",
+      "falcon-winter-soldier"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "captain-america-the-winter-soldier",
+        "note": "Film, set in 2014"
+      },
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "falcon-winter-soldier",
+        "note": "Series, set in 2024"
+      }
+    ],
+    "appearsWith": [
+      "sam-wilson",
+      "bucky-barnes",
+      "zemo",
+      "wanda-maximoff",
+      "natasha-romanoff",
+      "war-machine"
+    ],
+    "portrait": "/media/characters/sharon-carter.avif",
+    "thumb": "/media/thumbs/sharon-carter.webp",
+    "facts": {
+      "Affiliation": "CIA",
+      "Movies and shows": "3"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "he-who-remains",
+    "name": "He Who Remains",
+    "realName": null,
+    "affiliation": "TVA",
+    "status": "DECEASED",
+    "bio": "Creator of the TVA and Kang variant.",
+    "storyIntro": "He Who Remains lives at the end of time.",
+    "story": [
+      "He Who Remains built the TVA to stop his evil variants, including Kang. He offered Loki and Sylvie a choice at the end of time. Sylvie killed him and unleashed the multiverse."
+    ],
+    "powers": [
+      "Knew the whole Sacred Timeline",
+      "TVA creator",
+      "Time technology",
+      "Master planner"
+    ],
+    "appearances": [
+      "loki-s1",
+      "loki-s2"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "loki-s1",
+        "note": "Series, set outside time"
+      },
+      {
+        "slug": "loki-s2",
+        "note": "Series, set outside time"
+      }
+    ],
+    "appearsWith": [
+      "sylvie",
+      "mobius",
+      "loki"
+    ],
+    "portrait": "/media/characters/he-who-remains.avif",
+    "thumb": "/media/thumbs/he-who-remains.webp",
+    "facts": {
+      "Affiliation": "TVA",
+      "Movies and shows": "2"
+    },
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "hank-pym",
+    "name": "Hank Pym",
+    "realName": null,
+    "affiliation": "Pym Technologies",
+    "status": "ALIVE",
+    "bio": "Original Ant-Man and scientist.",
+    "storyIntro": "Hank Pym is a scientist who discovered Pym particles and became the first Ant-Man.",
+    "story": [
+      "Hank Pym is a scientist who discovered Pym particles and became the first Ant-Man. He worked with S.H.I.E.L.D. and later trained Scott Lang. His work opened the door to the Quantum Realm."
+    ],
+    "powers": [
+      "Size shifting",
+      "Ant-Man suit",
+      "Pym particles",
+      "Brilliant scientist"
+    ],
+    "appearances": [
+      "ant-man",
+      "ant-man-and-the-wasp",
+      "avengers-endgame",
+      "ant-man-quantumania"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "ant-man",
+        "note": "Film, set in 2015"
+      },
+      {
+        "slug": "ant-man-and-the-wasp",
+        "note": "Film, set in 2018"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023, small role"
+      },
+      {
+        "slug": "ant-man-quantumania",
+        "note": "Film, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "hope-van-dyne",
+      "cassie-lang",
+      "scott-lang",
+      "mobius",
+      "peggy-carter",
+      "sam-wilson"
+    ],
+    "portrait": "/media/characters/hank-pym.avif",
+    "thumb": "/media/thumbs/hank-pym.webp",
+    "facts": {
+      "Affiliation": "Pym Technologies",
+      "Movies and shows": "4"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "party-thor",
+    "name": "Party Thor",
+    "realName": null,
+    "affiliation": "Asgard",
+    "status": "ALIVE",
+    "bio": "Thor variant from What If...?",
+    "storyIntro": "Party Thor is a What If...? version of Thor who grew up without Loki as his brother.",
+    "story": [
+      "Party Thor is a What If...? version of Thor who grew up without Loki as his brother. He threw a huge party that nearly wrecked Earth. The Watcher later asked him to help fight Ultron."
+    ],
+    "powers": [
+      "God of Thunder",
+      "Mjolnir",
+      "Super strength",
+      "Lightning"
+    ],
+    "appearances": [
+      "what-if-s1"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "what-if-s1",
+        "note": "Series, set in other universes"
+      }
+    ],
+    "appearsWith": [
+      "zombie-strange",
+      "ultron"
+    ],
+    "portrait": "/media/characters/party-thor.avif",
+    "thumb": "/media/thumbs/party-thor.webp",
+    "facts": {
+      "Affiliation": "Asgard",
+      "Movies and shows": "1"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "zombie-strange",
+    "name": "Zombie Strange",
+    "realName": null,
+    "affiliation": "None",
+    "status": "DECEASED",
+    "bio": "Zombie variant of Doctor Strange.",
+    "storyIntro": "Zombie Strange is a What If...? version infected by the zombie virus.",
+    "story": [
+      "Zombie Strange is a What If...? version infected by the zombie virus. He can still use his magic. He, Wong and Iron Man attack in New York, where Bruce Banner sees what they have become."
+    ],
+    "powers": [
+      "Mystic arts",
+      "Portal creation",
+      "Undead",
+      "Spreads the zombie virus"
+    ],
+    "appearances": [
+      "what-if-s1"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "what-if-s1",
+        "note": "Series, set in other universes"
+      }
+    ],
+    "appearsWith": [
+      "party-thor",
+      "ultron"
+    ],
+    "portrait": "/media/characters/zombie-strange.avif",
+    "thumb": "/media/thumbs/zombie-strange.webp",
+    "facts": {},
+    "statusText": "Deceased"
+  },
+  {
+    "slug": "elsa-bloodstone",
+    "name": "Elsa Bloodstone",
+    "realName": null,
+    "affiliation": "Bloodstone",
+    "status": "ALIVE",
+    "bio": "Monster hunter of the Bloodstone line.",
+    "storyIntro": "Elsa Bloodstone is a monster hunter from a famous family.",
+    "story": [
+      "Elsa Bloodstone is a monster hunter from a famous family. She carries the Bloodstone gem and fights creatures of the night. She met Jack Russell at a deadly hunt at Bloodstone Manor."
+    ],
+    "powers": [
+      "Monster hunter",
+      "Bloodstone gem",
+      "Combat skill",
+      "Sword fighter"
+    ],
+    "appearances": [
+      "werewolf-by-night"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "werewolf-by-night",
+        "note": "Special, set in 2025"
+      }
+    ],
+    "appearsWith": [
+      "jack-slash"
+    ],
+    "portrait": "/media/characters/elsa-bloodstone.avif",
+    "thumb": "/media/thumbs/elsa-bloodstone.webp",
+    "facts": {
+      "Affiliation": "Bloodstone",
+      "Movies and shows": "1"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "jack-slash",
+    "name": "Jack Russell",
+    "realName": null,
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Werewolf by Night.",
+    "storyIntro": "Jack Russell is a werewolf who poses as a monster hunter.",
+    "story": [
+      "Jack Russell is a werewolf who poses as a monster hunter. He came to Bloodstone Manor to save his friend Ted, the creature being hunted. He walks the line between beast and hero."
+    ],
+    "powers": [
+      "Werewolf form",
+      "Super strength",
+      "Sharp senses",
+      "Fast healing"
+    ],
+    "appearances": [
+      "werewolf-by-night"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "werewolf-by-night",
+        "note": "Special, set in 2025"
+      }
+    ],
+    "appearsWith": [
+      "elsa-bloodstone"
+    ],
+    "portrait": "/media/characters/jack-slash.avif",
+    "thumb": "/media/thumbs/jack-slash.webp",
+    "facts": {},
+    "statusText": "Alive"
+  },
+  {
+    "slug": "rio-vidal",
+    "name": "Rio Vidal",
+    "realName": null,
+    "affiliation": "None",
+    "status": "UNKNOWN",
+    "bio": "Green witch allied with Agatha.",
+    "storyIntro": "Rio Vidal is a witch tied to Agatha Harkness and the dark path.",
+    "story": [
+      "Rio Vidal is a witch tied to Agatha Harkness and the dark path. She joins Agatha's coven on the Witches' Road. She is really Death, and she and Agatha were once in love."
+    ],
+    "powers": [
+      "Is Death herself",
+      "Green magic",
+      "Control over plants",
+      "Leads souls to the afterlife"
+    ],
+    "appearances": [
+      "agatha-all-along"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "agatha-all-along",
+        "note": "Series, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "agatha-harkness",
+      "teen"
+    ],
+    "portrait": "/media/characters/rio-vidal.avif",
+    "thumb": "/media/thumbs/rio-vidal.webp",
+    "facts": {},
+    "statusText": "Unknown"
+  },
+  {
+    "slug": "teen",
+    "name": "Teen / Wiccan",
+    "realName": null,
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Billy Maximoff, a young witch looking for his brother.",
+    "storyIntro": "Teen is a young witch in Agatha's coven with a sharp tongue and real power.",
+    "story": [
+      "Teen is a young witch in Agatha's coven with a sharp tongue and real power. He walks the Witches' Road with her. He is really Billy Maximoff, Wanda's son, living in the body of a boy named William Kaplan."
+    ],
+    "powers": [
+      "Witchcraft",
+      "Mind reading",
+      "Telekinesis",
+      "Reality warping"
+    ],
+    "appearances": [
+      "wandavision",
+      "agatha-all-along"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "wandavision",
+        "note": "Series, set in 2023"
+      },
+      {
+        "slug": "agatha-all-along",
+        "note": "Series, set in 2026"
+      }
+    ],
+    "appearsWith": [
+      "agatha-harkness",
+      "rio-vidal",
+      "monica-rambeau",
+      "vision",
+      "wanda-maximoff"
+    ],
+    "portrait": "/media/characters/teen.avif",
+    "thumb": "/media/thumbs/teen.webp",
+    "facts": {},
+    "statusText": "Alive"
+  },
+  {
+    "slug": "red-dagger",
+    "name": "Red Dagger",
+    "realName": "Kareem",
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Kamala's ally from Pakistan.",
+    "storyIntro": "Kareem is a vigilante in Karachi known as Red Dagger.",
+    "story": [
+      "Kareem is a vigilante in Karachi known as Red Dagger. He protects his city with martial arts skill. He became an ally to Kamala Khan as she grew into Ms. Marvel."
+    ],
+    "powers": [
+      "Martial arts",
+      "Throwing knives",
+      "Acrobatics",
+      "Protector of Karachi"
+    ],
+    "appearances": [
+      "ms-marvel"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "ms-marvel",
+        "note": "Series, set in 2025"
+      }
+    ],
+    "appearsWith": [
+      "bruno",
+      "kamala-khan",
+      "carol-danvers"
+    ],
+    "portrait": "/media/characters/red-dagger.avif",
+    "thumb": "/media/thumbs/red-dagger.webp",
+    "facts": {
+      "Real name": "Kareem",
+      "Movies and shows": "1"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "bruno",
+    "name": "Bruno Carrelli",
+    "realName": null,
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Kamala's best friend and inventor.",
+    "storyIntro": "Bruno Carrelli is Kamala Khan's best friend and a brilliant inventor.",
+    "story": [
+      "Bruno Carrelli is Kamala Khan's best friend and a brilliant inventor. He helps her understand her bangle and powers. He stays loyal even when her hero life gets dangerous."
+    ],
+    "powers": [
+      "Genius inventor",
+      "Tech builder",
+      "Kamala's friend",
+      "Problem solver"
+    ],
+    "appearances": [
+      "ms-marvel"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "ms-marvel",
+        "note": "Series, set in 2025"
+      }
+    ],
+    "appearsWith": [
+      "red-dagger",
+      "kamala-khan",
+      "carol-danvers"
+    ],
+    "portrait": "/media/characters/bruno.avif",
+    "thumb": "/media/thumbs/bruno.webp",
+    "facts": {},
+    "statusText": "Alive"
+  },
+  {
+    "slug": "thunderbolt-ross",
+    "name": "President Ross",
+    "realName": "Thaddeus Ross",
+    "affiliation": "US Government",
+    "status": "ALIVE",
+    "bio": "President who became Red Hulk.",
+    "storyIntro": "General Thaddeus Ross hunted the Hulk for years as a military leader.",
+    "story": [
+      "General Thaddeus Ross hunted the Hulk for years as a military leader. He pushed gamma experiments and super-soldier programs. He later became Secretary of State, and then US president. While in office he turned into the Red Hulk."
+    ],
+    "powers": [
+      "Military leader",
+      "Strategic mind",
+      "Turns into Red Hulk",
+      "Gamma strength"
+    ],
+    "appearances": [
+      "the-incredible-hulk",
+      "captain-america-civil-war",
+      "black-widow",
+      "avengers-infinity-war",
+      "avengers-endgame",
+      "captain-america-brave-new-world"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "the-incredible-hulk",
+        "note": "Film, set in 2011"
+      },
+      {
+        "slug": "captain-america-civil-war",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "black-widow",
+        "note": "Film, set in 2016"
+      },
+      {
+        "slug": "avengers-infinity-war",
+        "note": "Film, set in 2018, small role"
+      },
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023, small role"
+      },
+      {
+        "slug": "captain-america-brave-new-world",
+        "note": "Film, set in 2026-2027"
+      }
+    ],
+    "appearsWith": [
+      "natasha-romanoff",
+      "sam-wilson",
+      "tony-stark",
+      "bucky-barnes",
+      "tchalla",
+      "peter-parker"
+    ],
+    "portrait": "/media/characters/thunderbolt-ross.avif",
+    "thumb": "/media/thumbs/thunderbolt-ross.webp",
+    "facts": {
+      "Real name": "Thaddeus Ross",
+      "Affiliation": "US Government",
+      "Movies and shows": "6"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "sentry",
+    "name": "Sentry",
+    "realName": "Robert Reynolds",
+    "affiliation": "New Avengers",
+    "status": "ALIVE",
+    "bio": "Unstable hero with the power of a million exploding suns.",
+    "storyIntro": "Bob Reynolds is a troubled man who got huge powers in a secret test and became the Sentry.",
+    "story": [
+      "Bob Reynolds is a troubled man who got huge powers in a secret test and became the Sentry. His dark side, the Void, covered New York in shadow. Yelena Belova and her team helped him stop it, and he stayed with them as the New Avengers."
+    ],
+    "powers": [
+      "Super strength",
+      "Near invulnerability",
+      "Flight",
+      "Telekinesis",
+      "The Void, his dark side"
+    ],
+    "appearances": [
+      "thunderbolts",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "thunderbolts",
+        "note": "Film, set in 2027"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "red-guardian",
+      "ghost",
+      "john-walker",
+      "yelena-belova",
+      "bucky-barnes",
+      "shang-chi"
+    ],
+    "portrait": "/media/characters/sentry.avif",
+    "thumb": "/media/thumbs/sentry.webp",
+    "facts": {
+      "Real name": "Robert Reynolds",
+      "Affiliation": "New Avengers",
+      "Movies and shows": "2"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "john-walker",
+    "name": "U.S. Agent",
+    "realName": "John Walker",
+    "affiliation": "New Avengers",
+    "status": "ALIVE",
+    "bio": "Former Captain America turned government operative.",
+    "storyIntro": "John Walker is a soldier the government picked to replace Steve Rogers as Captain America.",
+    "story": [
+      "John Walker is a soldier the government picked to replace Steve Rogers as Captain America. He took the super soldier serum and killed a man with the shield in public. He became U.S. Agent and is now part of the New Avengers."
+    ],
+    "powers": [
+      "Super soldier strength",
+      "U.S. Agent shield",
+      "Military training",
+      "Combat rage"
+    ],
+    "appearances": [
+      "falcon-winter-soldier",
+      "thunderbolts",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "falcon-winter-soldier",
+        "note": "Series, set in 2024"
+      },
+      {
+        "slug": "thunderbolts",
+        "note": "Film, set in 2027"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "bucky-barnes",
+      "sentry",
+      "red-guardian",
+      "ghost",
+      "yelena-belova",
+      "sam-wilson"
+    ],
+    "portrait": "/media/characters/john-walker.avif",
+    "thumb": "/media/thumbs/john-walker.webp",
+    "facts": {
+      "Real name": "John Walker",
+      "Affiliation": "New Avengers",
+      "Movies and shows": "3"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "reed-richards",
+    "name": "Mr. Fantastic",
+    "realName": "Reed Richards",
+    "affiliation": "Fantastic Four",
+    "status": "ALIVE",
+    "bio": "Stretching genius and leader of the Fantastic Four.",
+    "storyIntro": "Reed Richards is a genius scientist who gained stretching powers in a space accident.",
+    "story": [
+      "Reed Richards is a genius scientist who gained stretching powers in a space accident. He leads the Fantastic Four as Mr. Fantastic. His team comes from a different Earth, where they saved their world from Galactus."
+    ],
+    "powers": [
+      "Stretches his body",
+      "Genius scientist",
+      "Inventor",
+      "Tactical mind"
+    ],
+    "appearances": [
+      "fantastic-four-first-steps",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "fantastic-four-first-steps",
+        "note": "Film, set in 1964, Earth-828"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "sue-storm",
+      "johnny-storm",
+      "ben-grimm",
+      "doctor-doom",
+      "shang-chi",
+      "namor"
+    ],
+    "portrait": "/media/characters/reed-richards.avif",
+    "thumb": "/media/thumbs/reed-richards.webp",
+    "facts": {
+      "Real name": "Reed Richards",
+      "Affiliation": "Fantastic Four",
+      "Movies and shows": "2"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "sue-storm",
+    "name": "Invisible Woman",
+    "realName": "Sue Storm",
+    "affiliation": "Fantastic Four",
+    "status": "ALIVE",
+    "bio": "Force-field prodigy and heart of the First Family.",
+    "storyIntro": "Sue Storm is Reed's wife and the Invisible Woman.",
+    "story": [
+      "Sue Storm is Reed's wife and the Invisible Woman. She can turn invisible and make force fields. She and Reed have a son, Franklin. She died pushing Galactus back, and Franklin brought her back to life."
+    ],
+    "powers": [
+      "Invisibility",
+      "Force fields",
+      "Force field blasts",
+      "Makes other things invisible"
+    ],
+    "appearances": [
+      "fantastic-four-first-steps",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "fantastic-four-first-steps",
+        "note": "Film, set in 1964, Earth-828"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "reed-richards",
+      "johnny-storm",
+      "ben-grimm",
+      "doctor-doom",
+      "shang-chi",
+      "namor"
+    ],
+    "portrait": "/media/characters/sue-storm.avif",
+    "thumb": "/media/thumbs/sue-storm.webp",
+    "facts": {
+      "Real name": "Sue Storm",
+      "Affiliation": "Fantastic Four",
+      "Movies and shows": "2"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "johnny-storm",
+    "name": "Human Torch",
+    "realName": "Johnny Storm",
+    "affiliation": "Fantastic Four",
+    "status": "ALIVE",
+    "bio": "Flame-powered hothead of the Fantastic Four.",
+    "storyIntro": "Johnny Storm is Sue's brother and the Human Torch.",
+    "story": [
+      "Johnny Storm is Sue's brother and the Human Torch. He flies, burns hot, and acts before he thinks. He brings fire and attitude to the Fantastic Four."
+    ],
+    "powers": [
+      "Fire powers",
+      "Flight",
+      "Heat immunity",
+      "Hot-headed fighter"
+    ],
+    "appearances": [
+      "fantastic-four-first-steps",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "fantastic-four-first-steps",
+        "note": "Film, set in 1964, Earth-828"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "reed-richards",
+      "sue-storm",
+      "ben-grimm",
+      "doctor-doom",
+      "shang-chi",
+      "namor"
+    ],
+    "portrait": "/media/characters/johnny-storm.avif",
+    "thumb": "/media/thumbs/johnny-storm.webp",
+    "facts": {
+      "Real name": "Johnny Storm",
+      "Affiliation": "Fantastic Four",
+      "Movies and shows": "2"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "ben-grimm",
+    "name": "The Thing",
+    "realName": "Ben Grimm",
+    "affiliation": "Fantastic Four",
+    "status": "ALIVE",
+    "bio": "Rock-skinned powerhouse and Reed's closest friend.",
+    "storyIntro": "Ben Grimm is Reed's friend who became the rock-skinned Thing.",
+    "story": [
+      "Ben Grimm is Reed's friend who became the rock-skinned Thing. He is tough, loyal, and the heart of the team. He trades jokes and punches in equal measure."
+    ],
+    "powers": [
+      "Rock skin",
+      "Super strength",
+      "Durability",
+      "Combat brawler"
+    ],
+    "appearances": [
+      "fantastic-four-first-steps",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "fantastic-four-first-steps",
+        "note": "Film, set in 1964, Earth-828"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "reed-richards",
+      "sue-storm",
+      "johnny-storm",
+      "doctor-doom",
+      "shang-chi",
+      "namor"
+    ],
+    "portrait": "/media/characters/ben-grimm.avif",
+    "thumb": "/media/thumbs/ben-grimm.webp",
+    "facts": {
+      "Real name": "Ben Grimm",
+      "Affiliation": "Fantastic Four",
+      "Movies and shows": "2"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "doctor-doom",
+    "name": "Doctor Doom",
+    "realName": "Victor von Doom",
+    "affiliation": "Latveria",
+    "status": "ALIVE",
+    "bio": "Masked villain the heroes face in Avengers: Doomsday.",
+    "storyIntro": "Victor von Doom is a masked villain in armor, best known as the great enemy of the Fantastic Four.",
+    "story": [
+      "Victor von Doom is a masked villain in armor, best known as the great enemy of the Fantastic Four. In the comics he is a genius in science and magic who rules the country of Latveria. He blames Reed Richards for the accident that scarred his face. Robert Downey Jr. plays him in the MCU, and Marvel boss Kevin Feige says he is not a version of Tony Stark. He first showed up in the credits of The Fantastic Four: First Steps, with his face hidden, and later took Bruce Banner and woke up Wanda in other credit scenes. Avengers: Doomsday is his first big role."
+    ],
+    "powers": [
+      "Genius inventor",
+      "Sorcery",
+      "Armored suit",
+      "Latverian ruler"
+    ],
+    "appearances": [
+      "avengers-endgame",
+      "fantastic-four-first-steps",
+      "avengers-doomsday"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "avengers-endgame",
+        "note": "Film, set in 2023, only in the longer 2026 cut"
+      },
+      {
+        "slug": "fantastic-four-first-steps",
+        "note": "Film, set in 1964, Earth-828, small role"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "note": "Film, not out yet"
+      }
+    ],
+    "appearsWith": [
+      "reed-richards",
+      "sue-storm",
+      "johnny-storm",
+      "ben-grimm",
+      "shuri",
+      "cassie-lang"
+    ],
+    "portrait": "/media/characters/doctor-doom.avif",
+    "thumb": "/media/thumbs/doctor-doom.webp",
+    "facts": {
+      "Real name": "Victor von Doom",
+      "Affiliation": "Latveria",
+      "Movies and shows": "3"
+    },
+    "statusText": "Alive"
+  },
+  {
+    "slug": "matt-murdock",
+    "name": "Daredevil",
+    "realName": "Matt Murdock",
+    "affiliation": "None",
+    "status": "ALIVE",
+    "bio": "Blind lawyer by day, Devil of Hell's Kitchen by night.",
+    "storyIntro": "Matt Murdock is a blind lawyer from Hell's Kitchen with heightened senses.",
+    "story": [
+      "Matt Murdock is a blind lawyer from Hell's Kitchen with heightened senses. By night he is Daredevil, the Man Without Fear. In Born Again he faces Kingpin again. At the end of season 2 he tells the world he is Daredevil and goes to jail."
+    ],
+    "powers": [
+      "Enhanced senses",
+      "Martial arts master",
+      "Lawyer mind",
+      "Billy club fighter"
+    ],
+    "appearances": [
+      "spider-man-no-way-home",
+      "echo",
+      "she-hulk",
+      "daredevil-born-again"
+    ],
+    "appearanceNotes": [
+      {
+        "slug": "spider-man-no-way-home",
+        "note": "Film, set in 2024, small role"
+      },
+      {
+        "slug": "echo",
+        "note": "Series, set in 2025, small role"
+      },
+      {
+        "slug": "she-hulk",
+        "note": "Series, set in 2025"
+      },
+      {
+        "slug": "daredevil-born-again",
+        "note": "Series, set in 2026-2027"
+      }
+    ],
+    "appearsWith": [
+      "kingpin",
+      "wong",
+      "jennifer-walters",
+      "echo",
+      "abomination",
+      "ned-leeds"
+    ],
+    "portrait": "/media/characters/matt-murdock.avif",
+    "thumb": "/media/thumbs/matt-murdock.webp",
+    "facts": {
+      "Real name": "Matt Murdock",
+      "Movies and shows": "4"
+    },
+    "statusText": "Alive"
+  }
+]
