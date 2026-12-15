@@ -48,8 +48,9 @@ export function drawDecree(cv: HTMLCanvasElement, v: Verdict, { titles, watched,
   spaced(g, 'DECREE OF JUDGEMENT', cx, 238, '900 46px Cinzel', C.ink, 6)
   rule(g, cx, 266, 520, C.metal)
 
+  // Fixed vertical budget (px): header ≤ 266 · ring 262–600 · stats 660–735 · proclamation 790–1110 · footer 1180–1285.
   // ── 55-segment ring: one segment per title (story order), lit if witnessed ──
-  const ringY = 470, R = 172, thick = 26
+  const ringY = 432, R = 150, thick = 24
   const phases = [...new Set(titles.map((t) => t.phase))]
   const gapSeg = 0.012, gapPhase = 0.05
   const total = Math.PI * 2 - gapSeg * titles.length - gapPhase * phases.length
@@ -67,53 +68,57 @@ export function drawDecree(cv: HTMLCanvasElement, v: Verdict, { titles, watched,
   }
   g.shadowBlur = 0
   g.strokeStyle = withAlpha(C.metal, 0.6); g.lineWidth = 1.5
-  ring(g, cx, ringY, R + thick / 2 + 12); ring(g, cx, ringY, R - thick / 2 - 12, [6, 8])
-  // centre: percentage + count, both safely inside the inner ring (radius ≈ 147)
-  g.fillStyle = C.ink; g.font = '900 112px Cinzel'; g.fillText(`${v.percent}%`, cx, ringY + 24)
-  g.fillStyle = C.muted; g.font = '600 26px "JetBrains Mono"'; g.fillText(`${v.watched} / ${v.total}`, cx, ringY + 74)
-  spaced(g, 'CHRONICLES WITNESSED', cx, ringY + R + 62, '600 19px "JetBrains Mono"', C.muted, 4)
+  ring(g, cx, ringY, R + thick / 2 + 11); ring(g, cx, ringY, R - thick / 2 - 11, [6, 8])
+  g.fillStyle = C.ink; g.font = '900 100px Cinzel'; g.fillText(`${v.percent}%`, cx, ringY + 22)
+  g.fillStyle = C.muted; g.font = '600 24px "JetBrains Mono"'; g.fillText(`${v.watched} / ${v.total}`, cx, ringY + 66)
+  spaced(g, 'CHRONICLES WITNESSED', cx, 638, '600 18px "JetBrains Mono"', C.muted, 4)
 
-  // ── proclamation ──
-  spaced(g, 'LET IT BE KNOWN THAT', cx, 762, '500 24px "Chakra Petch"', C.muted, 4)
-  g.fillStyle = C.ink
-  fitLine(g, v.name ? v.name.toUpperCase() : 'THIS SUBJECT', cx, 830, W - 220, v.name ? 64 : 46, 28, '700', 'Cinzel')
-  spaced(g, 'IS HEREBY PROCLAIMED', cx, 878, '500 24px "Chakra Petch"', C.muted, 4)
-  const grad = g.createLinearGradient(0, 905, 0, 985)
-  grad.addColorStop(0, C.metalLight); grad.addColorStop(0.5, C.metal); grad.addColorStop(1, C.metalDeep)
-  g.fillStyle = grad
-  const rankLines = balance(g, v.rank.toUpperCase(), W - 200, '900 66px Cinzel', 2)
-  rankLines.forEach((l, i) => g.fillText(l, cx, 962 + i * 70))
-  let y = 962 + (rankLines.length - 1) * 70
-  if (v.allegiance) { y += 46; spaced(g, `SWORN TO ${v.allegiance.toUpperCase()}`, cx, y, '600 20px "JetBrains Mono"', C.metal, 3) }
-
-  // ── quote (balanced lines) ──
-  g.fillStyle = C.accent; g.font = 'italic 500 29px "Chakra Petch"'
-  const q = balance(g, `“${v.judgement}”`, 820, 'italic 500 29px "Chakra Petch"', 3)
-  y += 64
-  q.forEach((l, i) => g.fillText(l, cx, y + i * 40))
-  y += (q.length - 1) * 40
-
-  // ── stats: three labelled columns ──
-  const statsY = Math.max(y + 82, 1128)
+  // ── stats: three labelled columns, right under the ring they describe ──
+  const statsY = 700
   const cols = [[`${v.hoursWatched}h`, 'HOURS SERVED'], [`${v.hoursRemaining}h`, 'HOURS REMAINING'], [`${v.doomsdayReadiness}%`, 'DOOMSDAY READY']]
   cols.forEach(([val, label], i) => {
-    const x = W / 2 + (i - 1) * 290
-    g.fillStyle = C.ink; g.font = '700 42px Cinzel'; g.fillText(val, x, statsY)
-    spaced(g, label, x, statsY + 32, '600 16px "JetBrains Mono"', C.muted, 2)
-    if (i) { g.strokeStyle = withAlpha(C.metal, 0.45); g.lineWidth = 1; g.beginPath(); g.moveTo(x - 145, statsY - 38); g.lineTo(x - 145, statsY + 36); g.stroke() }
+    const x = cx + (i - 1) * 280
+    g.fillStyle = C.ink; g.font = '700 38px Cinzel'; g.fillText(val, x, statsY)
+    spaced(g, label, x, statsY + 30, '600 15px "JetBrains Mono"', C.muted, 2)
+    if (i) { g.strokeStyle = withAlpha(C.metal, 0.45); g.lineWidth = 1; g.beginPath(); g.moveTo(x - 140, statsY - 34); g.lineTo(x - 140, statsY + 34); g.stroke() }
   })
+  rule(g, cx, 776, 560, C.metal)
 
-  // ── seal + signature + issue line ──
+  // ── proclamation ──
+  spaced(g, 'LET IT BE KNOWN THAT', cx, 830, '500 23px "Chakra Petch"', C.muted, 4)
+  g.fillStyle = C.ink
+  fitLine(g, v.name ? v.name.toUpperCase() : 'THIS SUBJECT', cx, 896, W - 220, v.name ? 62 : 46, 28, '700', 'Cinzel')
+  spaced(g, 'IS HEREBY PROCLAIMED', cx, 942, '500 23px "Chakra Petch"', C.muted, 4)
+  const grad = g.createLinearGradient(0, 960, 0, 1030)
+  grad.addColorStop(0, C.metalLight); grad.addColorStop(0.5, C.metal); grad.addColorStop(1, C.metalDeep)
+  g.fillStyle = grad
+  // Rank: prefer one line (shrink down to 48px); wrap only if it still won't fit.
+  const rank = v.rank.toUpperCase()
+  let size = 66
+  g.font = `900 ${size}px Cinzel`
+  while (g.measureText(rank).width > W - 180 && size > 48) { size -= 2; g.font = `900 ${size}px Cinzel` }
+  const rankLines = g.measureText(rank).width > W - 180 ? balance(g, rank, W - 180, g.font, 2) : [rank]
+  rankLines.forEach((l, i) => g.fillText(l, cx, 1018 + i * (size + 4)))
+  let y = 1018 + (rankLines.length - 1) * (size + 4)
+  if (v.allegiance) { y += 40; spaced(g, `ALLEGIANCE · ${v.allegiance.toUpperCase()}`, cx, y, '600 18px "JetBrains Mono"', C.metal, 3) }
+
+  // ── quote (balanced, max 2 lines) ──
+  const qFont = 'italic 500 27px "Chakra Petch"'
+  const q = balance(g, `“${v.judgement}”`, 840, qFont, 2)
+  g.fillStyle = C.accent; g.font = qFont
+  y += 52
+  q.forEach((l, i) => g.fillText(l, cx, y + i * 36))
+
+  // ── footer band: seal (left) · signature + issue line (right) ──
   const footY = 1238
-  seal(g, 176, footY, 58, C)
+  seal(g, 168, footY, 46, C)
   g.textAlign = 'right'
-  g.fillStyle = C.metal; g.font = 'italic 600 40px Cinzel'; g.fillText('Victor von Doom', W - 110, footY - 6)
+  g.fillStyle = C.metal; g.font = '600 34px Cinzel'; g.fillText('Victor von Doom', W - 112, footY - 4)
   g.strokeStyle = withAlpha(C.metal, 0.7); g.lineWidth = 1.5
-  g.beginPath(); g.moveTo(W - 470, footY + 10); g.bezierCurveTo(W - 360, footY + 26, W - 220, footY - 4, W - 110, footY + 12); g.stroke()
-  g.fillStyle = C.muted; g.font = '600 17px "JetBrains Mono"'
+  g.beginPath(); g.moveTo(W - 440, footY + 10); g.bezierCurveTo(W - 340, footY + 24, W - 210, footY - 2, W - 112, footY + 10); g.stroke()
   const date = issued.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' }).toUpperCase()
-  g.fillText(`ISSUED ${date} · ${v.decreeNumber}`, W - 110, footY + 46)
-  g.fillText('DOOMSDAY ARCHIVE', W - 110, footY + 70)
+  g.fillStyle = C.muted; g.font = '600 16px "JetBrains Mono"'
+  g.fillText(`ISSUED ${date} · ${v.decreeNumber} · DOOMSDAY ARCHIVE`, W - 112, footY + 40)
   g.textAlign = 'center'
 }
 
@@ -212,6 +217,4 @@ function seal(g: CanvasRenderingContext2D, x: number, y: number, r: number, C: D
   g.strokeStyle = withAlpha(C.metal, 0.8); g.lineWidth = 2; ring(g, 0, 0, r * 0.74)
   g.restore()
   sigil(g, x, y, r * 0.58, C.metal, C.metal)
-  g.fillStyle = C.metal; g.font = '700 13px "JetBrains Mono"'; g.textAlign = 'center'
-  g.fillText('LATVERIA', x, y + r + 24)
 }
