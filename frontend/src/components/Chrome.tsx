@@ -4,13 +4,14 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { useArchive } from '../lib/store'
 import { pad2 } from '../lib/format'
 import { useCountdown, useDoomTarget } from './useCountdown'
+import { Tooltip } from './Tooltip'
 import './chrome.css'
 
 const PRIMARY = [
-  { to: '/', label: 'Helix', end: true },
-  { to: '/characters', label: 'Constellation' },
-  { to: '/guides', label: 'Guides' },
-  { to: '/doom', label: 'Doom' },
+  { to: '/', label: 'Helix', end: true, tip: 'The home page. Every MCU film, series and special on a 3D spiral of time. Scroll to travel through it, and tick off what you have watched.' },
+  { to: '/characters', label: 'Constellation', tip: 'All 105 characters as stars, grouped by allegiance. Lines join characters who share a story. Tap a star for their powers and appearances.' },
+  { to: '/guides', label: 'Guides', tip: 'Ready-made watch orders: a short path for beginners, each saga in full, or one character’s story from start to finish.' },
+  { to: '/doom', label: 'Doom', tip: 'The Doctor Doom dossier: countdown to Avengers: Doomsday, his powers, backstory, what the trailers show, and what to watch first.' },
 ]
 export const MORE = [
   { to: '/verdict', label: "Doom's Verdict", hint: 'Your rank & decree' },
@@ -45,7 +46,12 @@ export function DoomsdayBar() {
 function SyncDot() {
   const sync = useArchive((s) => s.sync)
   const label = { idle: 'Local only', syncing: 'Syncing…', synced: 'Synced to archive', offline: 'Offline — saved locally' }[sync]
-  return <span className={`sync-dot sync-dot--${sync}`} title={label} aria-label={label} role="status" />
+  return <span className={`sync-dot sync-dot--${sync}`} aria-label={label} role="status" />
+}
+
+function SyncText() {
+  const sync = useArchive((s) => s.sync)
+  return <>{{ idle: 'The dot shows saving: grey means saved on this device only.', syncing: 'The dot is gold while your progress is saving.', synced: 'The green dot means it is saved to the archive and syncs to your other devices.', offline: 'The red dot means the archive is unreachable; your progress is still saved on this device.' }[sync]}</>
 }
 
 export function Nav({ onSummon }: { onSummon: () => void }) {
@@ -68,14 +74,26 @@ export function Nav({ onSummon }: { onSummon: () => void }) {
   return (
     <header className="nav">
       <div className="nav__inner wrap--wide">
+        <Tooltip title="Doomsday Archive" content="Back to the home page (the Time Helix).">
         <Link to="/" className="brand" aria-label="Doomsday Archive — home">
           <svg viewBox="0 0 40 40" aria-hidden className="brand__sigil"><circle cx="20" cy="20" r="17" /><circle cx="20" cy="20" r="11" strokeDasharray="3 2" /><path d="M20 6 L23 17 L34 20 L23 23 L20 34 L17 23 L6 20 L17 17Z" /></svg>
           <span className="brand__text"><span>DOOMSDAY</span><span>ARCHIVE</span></span>
         </Link>
+        </Tooltip>
         <nav aria-label="Primary" className="nav__links">
-          {PRIMARY.map((l) => <NavLink key={l.to} to={l.to} end={l.end} className="nav__link">{l.label}</NavLink>)}
+          {PRIMARY.map((l) => (
+            <Tooltip key={l.to} title={l.label} content={l.tip}>
+              <NavLink to={l.to} end={l.end} className="nav__link">{l.label}</NavLink>
+            </Tooltip>
+          ))}
           <div className="nav__more" ref={menu}>
-            <button type="button" className="nav__link" aria-expanded={open} aria-haspopup="true" aria-controls="more-menu" onClick={() => setOpen((o) => !o)}>More ▾</button>
+            {open ? (
+              <button type="button" className="nav__link" aria-expanded={open} aria-haspopup="true" aria-controls="more-menu" onClick={() => setOpen((o) => !o)}>More ▾</button>
+            ) : (
+              <Tooltip title="More" content="Everything else: Doom’s Verdict on you, the binge planner, Infinity Stones, major events, fan theories, the character quiz, comics and the shop.">
+                <button type="button" className="nav__link" aria-expanded={open} aria-haspopup="true" aria-controls="more-menu" onClick={() => setOpen((o) => !o)}>More ▾</button>
+              </Tooltip>
+            )}
             <AnimatePresence>
               {open && (
                 <motion.div id="more-menu" className="more-menu panel" initial={{ opacity: 0, y: -8, scale: 0.98 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.2 }}>
@@ -90,9 +108,15 @@ export function Nav({ onSummon }: { onSummon: () => void }) {
           </div>
         </nav>
         <div className="nav__tools">
-          <button type="button" className="btn btn--sm summon-btn" onClick={onSummon} aria-label="Summon search (Control K)"><span aria-hidden>⌕</span> Summon <kbd className="kbd">⌘K</kbd></button>
-          <button type="button" className="btn btn--sm" aria-pressed={sound} onClick={() => setSound(!sound)} aria-label={sound ? 'Mute war-room hum' : 'Play war-room hum'}>{sound ? '◉ Hum' : '○ Hum'}</button>
-          <Link to="/verdict" className="tally" aria-label={`${watched} titles watched — see Doom's verdict`}><SyncDot /><b>{watched}</b><span>/55</span></Link>
+          <Tooltip title="Summon · search" content={<>Search everything: films, series, characters, guides and pages. Open it from anywhere with <kbd>⌘K</kbd> / <kbd>Ctrl K</kbd> or <kbd>/</kbd>.</>}>
+            <button type="button" className="btn btn--sm summon-btn" onClick={onSummon} aria-label="Summon search (Control K)"><span aria-hidden>⌕</span> Summon <kbd className="kbd">⌘K</kbd></button>
+          </Tooltip>
+          <Tooltip title={sound ? 'Hum · on' : 'Hum · off'} content={sound ? 'The war-room hum is playing: a low ambient drone, plus a chime when you tick a title. Click to switch the sound off.' : 'Turns on the war-room hum: a low ambient drone made in your browser, plus a chime when you tick a title. Off by default.'}>
+            <button type="button" className="btn btn--sm" aria-pressed={sound} onClick={() => setSound(!sound)} aria-label={sound ? 'Mute war-room hum' : 'Play war-room hum'}>{sound ? '◉ Hum' : '○ Hum'}</button>
+          </Tooltip>
+          <Tooltip title="Your progress" content={<>You have watched <b>{watched}</b> of 55 titles. <SyncText /> Click to see Doom’s verdict on you.</>}>
+            <Link to="/verdict" className="tally" aria-label={`${watched} titles watched — see Doom's verdict`}><SyncDot /><b>{watched}</b><span>/55</span></Link>
+          </Tooltip>
         </div>
       </div>
     </header>

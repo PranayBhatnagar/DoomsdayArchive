@@ -48,6 +48,16 @@ export default function Characters() {
               </motion.aside>
             )}
           </AnimatePresence>
+          {/* Phones: one compact dropdown instead of 30 chips (CSS shows one or the other). */}
+          <label className="const-filter">
+            <span className="sr-only">Filter characters by allegiance</span>
+            <span className="const-filter__dot" aria-hidden style={{ background: aff ? affiliationColor(aff, graph.data.clusters) : 'var(--gold)' }} />
+            <select value={aff ?? ''} onChange={(e) => { setAff(e.target.value || null); setSelected(null) }}>
+              <option value="">All allegiances · {roster.data.length}</option>
+              {graph.data.clusters.map((c) => <option key={c.name} value={c.name}>{c.name} · {c.size}</option>)}
+            </select>
+            <span className="const-filter__caret" aria-hidden>▾</span>
+          </label>
           <div className="const-legend" role="group" aria-label="Filter by affiliation">
             <button className="chip" aria-pressed={!aff} onClick={() => setAff(null)}>All</button>
             {graph.data.clusters.map((c) => (

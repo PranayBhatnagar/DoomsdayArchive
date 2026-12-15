@@ -1,0 +1,27 @@
+.tip-anchor { display: inline-flex; position: relative; }
+
+.tip {
+  position: fixed; z-index: 400; max-width: min(300px, calc(100vw - 16px));
+  padding: 10px 12px; display: grid; gap: 4px;
+  background: rgba(4, 10, 7, 0.97); border: 1px solid var(--gold-dim);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6), 0 0 24px rgba(61, 255, 154, 0.08);
+  color: var(--ink-2); font-family: var(--font-ui); font-size: 0.85rem; line-height: 1.45;
+  letter-spacing: 0; text-transform: none; text-align: left; white-space: normal;
+  opacity: 0; transform: translateY(-4px); pointer-events: none;
+  transition: opacity 0.16s var(--ease-doom), transform 0.16s var(--ease-doom);
+}
+.tip.is-open { opacity: 1; transform: none; pointer-events: auto; }
+.tip.is-above { transform: translateY(4px); }
+.tip.is-above.is-open { transform: none; }
+.tip[hidden] { display: grid; visibility: hidden; }
+.tip.is-open[hidden] { visibility: visible; }
+/* arrow */
+.tip::before {
+  content: ''; position: absolute; left: calc(var(--arrow, 50%) - 6px); top: -6px; width: 10px; height: 10px;
+  background: inherit; border-left: 1px solid var(--gold-dim); border-top: 1px solid var(--gold-dim); transform: rotate(45deg);
+}
+.tip.is-above::before { top: auto; bottom: -6px; transform: rotate(225deg); }
+.tip__title { font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-bright); font-weight: 600; }
+.tip__body kbd { font-family: var(--font-mono); font-size: 0.72rem; border: 1px solid var(--line); padding: 0 5px; color: var(--ink); }
+
+@media (prefers-reduced-motion: reduce) { .tip, .tip.is-above { transition: none; transform: none; } }
