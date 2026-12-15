@@ -58,11 +58,13 @@ export function Loading({ label = 'Consulting the archive…', rows = 3 }: { lab
 }
 
 export function Failure({ error }: { error?: Error }) {
+  const status = (error as { status?: number } | undefined)?.status
+  const busy = status === 429
   return (
     <div className="wrap empty" role="alert">
-      <p className="display display--sm" style={{ color: 'var(--danger)' }}>Transmission severed</p>
-      <p>{error?.message ?? 'The archive did not answer.'} Is the FastAPI server running on port 8000?</p>
-      <button className="btn" onClick={() => location.reload()}>Retry</button>
+      <p className="display display--sm" style={{ color: busy ? 'var(--gold-bright)' : 'var(--danger)' }}>{busy ? 'Slow down, subject' : 'Transmission severed'}</p>
+      <p>{busy ? 'Too many requests from your connection in a short time. Wait a few seconds, then try again.' : 'The archive did not answer. It may be waking up; give it a moment and try again.'}</p>
+      <button className="btn" onClick={() => location.reload()}>Try again</button>
     </div>
   )
 }

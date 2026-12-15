@@ -191,3 +191,28 @@ def test_static_media_types_registered():
     assert mimetypes.guess_type("x.webp")[0] == "image/webp"
     assert mimetypes.guess_type("x.woff2")[0] == "font/woff2"
     assert mimetypes.guess_type("x.avif")[0] == "image/avif"
+
+
+def test_content_is_cacheable_with_etag_and_304():
+    r = client.get("/api/titles")
+    assert r.status_code == 200 and r.headers["cache-control"].startswith("public") and r.headers["etag"]
+    again = client.get("/api/titles", headers={"If-None-Match": r.headers["etag"]})
+    assert again.status_code == 304 and again.content == b""
+    # different URL, different tag
+    assert client.get("/api/titles?order=release").headers["etag"] != r.headers["etag"]
+
+
+def test_personal_and_live_data_never_cached():
+    assert client.get("/api/progress/test_device_123").headers["cache-control"] == "no-store"
+    assert client.get("/api/theories").headers["cache-control"] == "no-store"
+    assert client.post("/api/verdict", json={"watched": []}).headers["cache-control"] == "no-store"
+
+
+def test_global_api_rate_limit_and_health_exempt(monkeypatch):
+    import app.edge as edge
+    monkeypatch.setattr(edge, "API_RATE_LIMIT_PER_MIN", 5)
+    codes = [client.get("/api/stones").status_code for _ in range(7)]
+    assert codes[:5] == [200] * 5 and codes[5] == 429
+    r = client.get("/api/doom")
+    assert r.status_code == 429 and int(r.headers["retry-after"]) >= 1 and r.headers["cache-control"] == "no-store"
+    assert client.get("/api/health").status_code == 200   # pingers never blocked

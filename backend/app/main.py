@@ -18,6 +18,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, field_validator
 
 from . import backup, db
+from .edge import api_guard
 from .data_store import store
 from .security import MAX_BODY_BYTES, ip_hash, rate_limit, require_admin
 from .quiz import score_quiz
@@ -43,6 +44,10 @@ app = FastAPI(title="Doomsday Archive API", version="1.1.0", lifespan=lifespan)
 app.add_middleware(GZipMiddleware, minimum_size=1024)
 ALLOWED_ORIGINS = [o for o in os.environ.get("ALLOWED_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173").split(",") if o]
 app.add_middleware(CORSMiddleware, allow_origins=ALLOWED_ORIGINS, allow_methods=["GET", "POST", "PUT"], allow_headers=["Content-Type", "Authorization"])
+
+
+# Global per-IP API budget + ETag/Cache-Control for content (see app/edge.py).
+app.middleware("http")(api_guard)
 
 
 @app.middleware("http")

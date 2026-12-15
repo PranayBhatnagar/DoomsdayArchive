@@ -148,6 +148,8 @@ The `Dockerfile` builds the frontend, then runs FastAPI to serve the site and th
 ## Operations
 
 ### Spam protection
+- **DDoS protection:** Render routes traffic through Cloudflare, which absorbs network-level floods. On top of that, every `/api` request counts against a per-IP budget (`API_RATE_LIMIT_PER_MIN`, default 300). It's set generously because mobile carriers put many people behind one IP, and `/api/health` is exempt for uptime pingers.
+- **Caching:** content endpoints (titles, characters, guides…) send `Cache-Control: public` and an ETag tied to the data files. Repeat requests get `304 Not Modified` before any route code runs. Personal or live data (progress, theories, admin) is `no-store`.
 - **Per-IP rate limits:** theory posts 3 per 10 minutes, progress sync 40 per minute, verdict/quiz/planner 60 per minute, search 90 per minute.
 - **Theory form:** a hidden honeypot field and a minimum time on the form (bots get a fake "accepted"), at most one link, no shouting, no duplicates, and 5 per IP per day.
 - **Moderation:** submitted theories stay hidden until approved.
