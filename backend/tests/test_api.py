@@ -184,3 +184,10 @@ def test_client_ip_ignores_spoofed_forwarded_for(monkeypatch):
     assert sec.client_ip(req({"x-forwarded-for": "6.6.6.6", "cf-connecting-ip": "198.51.100.2"})) == "198.51.100.2"
     monkeypatch.setattr(sec, "TRUST_PROXY", False)
     assert sec.client_ip(req({"x-forwarded-for": "6.6.6.6"})) == "10.0.0.1"
+
+
+def test_static_media_types_registered():
+    import mimetypes
+    assert mimetypes.guess_type("x.webp")[0] == "image/webp"
+    assert mimetypes.guess_type("x.woff2")[0] == "font/woff2"
+    assert mimetypes.guess_type("x.avif")[0] == "image/avif"

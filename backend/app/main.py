@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import asyncio
+import mimetypes
 import os
 import re
 import time
@@ -21,6 +22,11 @@ from .data_store import store
 from .security import MAX_BODY_BYTES, ip_hash, rate_limit, require_admin
 from .quiz import score_quiz
 from .services import build_plan, constellation, search, verdict
+
+# Slim container images ship without /etc/mime.types, so register the formats we serve.
+for _type, _ext in (("image/webp", ".webp"), ("image/avif", ".avif"), ("font/woff2", ".woff2"), ("font/woff", ".woff"), ("image/svg+xml", ".svg")):
+    mimetypes.add_type(_type, _ext)
+
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
@@ -337,6 +343,8 @@ if DIST.exists():
         resp = await call_next(request)
         if request.url.path.startswith("/assets/"):
             resp.headers["Cache-Control"] = "public, max-age=31536000, immutable"
+        elif request.url.path.startswith("/media/"):
+            resp.headers["Cache-Control"] = "public, max-age=604800"  # posters/portraits: 1 week
         return resp
 
     @app.get("/{full_path:path}", include_in_schema=False)
