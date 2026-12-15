@@ -5,7 +5,10 @@ import { api } from '../lib/api'
 import type { Verdict as V } from '../lib/types'
 import { useArchive } from '../lib/store'
 import { phaseColor } from '../lib/format'
-import { PageHead, Reveal } from '../components/ui'
+import { Loading, PageHead, Reveal } from '../components/ui'
+import { LedgerChecklist } from '../components/LedgerChecklist'
+import { useApi } from '../lib/api'
+import type { Title } from '../lib/types'
 
 /** Draws the shareable "Latverian Decree" card to a canvas (1080×1350, Instagram portrait). */
 function drawDecree(cv: HTMLCanvasElement, v: V) {
@@ -31,7 +34,9 @@ function drawDecree(cv: HTMLCanvasElement, v: V) {
   g.restore()
   g.textAlign = 'center'
   g.font = '600 26px "JetBrains Mono"'; g.fillStyle = '#c9a227'; g.fillText('BY ORDER OF THE MONARCH OF LATVERIA', W / 2, 130)
-  g.font = '700 34px Cinzel'; g.fillStyle = '#b4c4bb'; g.fillText(v.name ? `THE SUBJECT ${v.name.toUpperCase()}` : 'THE SUBJECT', W / 2, 760)
+  // The subject's name stands alone ("PRANAY BHATNAGAR"); "THE SUBJECT" only when no name is given.
+  g.fillStyle = '#e6efe9'
+  fitText(g, v.name ? v.name.toUpperCase() : 'THE SUBJECT', W / 2, 760, W - 200, v.name ? 48 : 34, 24, 700)
   g.font = '500 30px "Chakra Petch"'; g.fillText('IS HEREBY PROCLAIMED', W / 2, 806)
   const grad = g.createLinearGradient(0, 830, 0, 920); grad.addColorStop(0, '#fff3c4'); grad.addColorStop(0.5, '#f0cf6a'); grad.addColorStop(1, '#8a6a12')
   g.fillStyle = grad; g.font = '900 64px Cinzel'
@@ -42,6 +47,13 @@ function drawDecree(cv: HTMLCanvasElement, v: V) {
   g.fillText(`${v.hoursWatched}H SERVED · ${v.hoursRemaining}H REMAIN · DOOMSDAY READINESS ${v.doomsdayReadiness}%`, W / 2, 1180)
   g.fillStyle = '#c9a227'; g.fillText(`DECREE ${v.decreeNumber} · DOOMSDAY ARCHIVE`, W / 2, 1250)
 }
+/** Draws one line of Cinzel, shrinking the font until it fits `max` px (down to `min`). */
+function fitText(g: CanvasRenderingContext2D, text: string, x: number, y: number, max: number, size: number, min: number, weight: number) {
+  let s = size
+  do { g.font = `${weight} ${s}px Cinzel`; s -= 2 } while (g.measureText(text).width > max && s >= min)
+  g.fillText(text, x, y, max) // maxWidth as a final safety net for extreme names
+}
+
 function wrap(g: CanvasRenderingContext2D, text: string, x: number, y: number, max: number, lh: number) {
   const words = text.split(' '); let line = ''; let yy = y
   for (const w of words) {
@@ -60,11 +72,14 @@ export default function Verdict() {
   const [err, setErr] = useState<string | null>(null)
   const [transfer, setTransfer] = useState('')
   const cv = useRef<HTMLCanvasElement>(null)
+  const titles = useApi<Title[]>('/titles')
+  const judgement = useRef<HTMLDivElement>(null)
+  const toJudgement = () => judgement.current?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' })
 
   useEffect(() => {
     const id = setTimeout(() => {
       api.post<V>('/verdict', { watched, name: name || null }).then((r) => { setV(r); setErr(null) }).catch((e) => setErr(e.message))
-    }, 250)
+    }, 900) // wait for a pause: a burst of swipes becomes one request
     return () => clearTimeout(id)
   }, [watched, name])
   useEffect(() => { if (v && cv.current) document.fonts.ready.then(() => cv.current && drawDecree(cv.current, v)) }, [v])
@@ -82,8 +97,20 @@ export default function Verdict() {
   }
 
   return (
-    <>
-      <PageHead eyebrow="Judgement of Latveria" title="Doom's Verdict" lede="Doom has studied your ledger. He has opinions. Enter your name to have it inscribed on the decree." />
+    <div className="verdict-page">
+      <PageHead eyebrow="Judgement of Latveria" title="Doom's Verdict" lede="Mark what you've watched, then Doom judges you, and inscribes your name on a decree you can share.">
+        <div className="row" style={{ marginTop: 'var(--s-4)' }}>
+          <a className="btn btn--sm" href="#ledger-pick-h">① Your ledger</a>
+          <button className="btn btn--sm" onClick={toJudgement}>② Doom's judgement ↓</button>
+        </div>
+      </PageHead>
+      <div className="wrap">
+        {titles.data ? <LedgerChecklist titles={titles.data} onFinished={toJudgement} /> : <Loading label="Unrolling the ledger…" rows={2} />}
+      </div>
+      <div className="wrap verdict-step" ref={judgement}>
+        <p className="eyebrow">Step 2 · Doom's judgement</p>
+        <h2 className="display display--md gilded">The verdict</h2>
+      </div>
       <div className="wrap verdict">
         <div className="stack">
           <label className="field">Your name (optional)<input className="input" maxLength={40} value={name} onChange={(e) => { setName(e.target.value); localStorage.setItem('ltv-name', e.target.value) }} placeholder="Subject #…" /></label>
@@ -133,6 +160,6 @@ export default function Verdict() {
           </div>
         </div>
       </div>
-    </>
+    </div>
   )
 }

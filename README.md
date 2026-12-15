@@ -52,7 +52,9 @@ Every title has a page: story, when it takes place, spoiler-hidden credit scenes
 ![Title dossier](docs/screenshots/dossier.jpg)
 
 ### Doom's Verdict
-Doom reads your progress and ranks you, from *Latverian Peasant* to *Equal of Doom (Almost)*, with your Doomsday readiness, allegiance and progress by phase. It also produces a **Latverian Decree** image you can download and share. A ledger key carries your progress to another device.
+**Step 1, your ledger:** all 55 titles in one checklist. **Select all**, then untick what you haven't seen, or select and clear by phase. Every bulk change has an **Undo**. On phones it opens as a **swipe deck**: swipe right for watched, left for not yet, with an undo button. The arrow keys work too.
+
+**Step 2, the judgement:** Doom reads your progress and ranks you, from *Latverian Peasant* to *Equal of Doom (Almost)*, with your Doomsday readiness, allegiance and progress by phase. It also produces a **Latverian Decree** image you can download and share. A ledger key carries your progress to another device.
 
 ![Doom's Verdict and decree](docs/screenshots/verdict.jpg)
 
