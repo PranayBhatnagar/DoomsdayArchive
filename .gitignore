@@ -8,6 +8,8 @@ __pycache__/
 
 # secrets & local state — never commit
 .env
+.env.*
+!.env.example
 backend/.env
 *.sqlite3
 *.sqlite3-*
