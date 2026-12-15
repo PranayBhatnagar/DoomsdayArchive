@@ -1,136 +1,188 @@
 # Doomsday Archive
 
-A fan-made, 3D reimagining of marveltimeline.space in a Doctor Doom palette (Latverian green, gunmetal, gold, emerald glow). It has all the original content plus several new features. See [docs/CONCEPT.md](docs/CONCEPT.md) for the idea and its trade-offs.
+**The MCU timeline, rebuilt as Doctor Doom's war room.** A 3D, fan-made watch-order tracker for every Marvel Cinematic Universe film, series and special, in a Latverian palette of green-black, gunmetal, gold and emerald glow.
 
-## Run it
+**Live:** https://doomsdayarchive.onrender.com (free hosting: the first visit after a quiet spell takes about 30 seconds to wake up)
 
-**Development (hot reload):**
+![Doomsday Archive home: the Time Helix](docs/screenshots/hero.jpg)
+
+- **55 titles** in story order or release order, with India release dates
+- **105 characters**, each with their story, powers and appearances in order
+- Watch guides, a binge planner, Infinity Stones, major events, fan theories, a quiz, comics and a shop
+- Built with **React + TypeScript + react-three-fiber**, backed by **FastAPI + SQLite**
+- All 3D is procedural (shaders and generated textures), so there are no 3D model files
+
+---
+
+## Tour
+
+### The Time Helix
+All 55 titles hang on a 3D spiral of time. Scrolling flies the camera down through the years, a focus card follows the title in view, and a 55-tick scrubber jumps anywhere. Each poster shows its **release year** (India) with its **in-story year** underneath.
+
+![Riding the helix](docs/screenshots/helix.jpg)
+
+### Incursion: story order ↔ release order
+Switching the order sends every poster flying to its new place, with a shockwave and a camera shake.
+
+![Incursion mid-flight](docs/screenshots/incursion.jpg)
+
+### The Ledger
+The same 55 titles as a fast, filterable list (type, saga, unwatched only) with one-tap watched toggles. Progress is saved in your browser and synced to the server.
+
+![The Ledger](docs/screenshots/ledger.jpg)
+
+### Character Constellation
+105 characters as stars clustered by allegiance, with a line for every story they share. Drag to orbit, filter by affiliation, and click a star for its card. Each character also has a dossier page covering powers, story, their path through time, and who they appear with.
+
+![Character Constellation](docs/screenshots/constellation.jpg)
+
+### Infinity Forge
+Six glass Infinity Stones orbit a gold forge ring. Select one to pull it into the core, or **replay Thanos's hunt** in the order he took them. Below are every holder in order and where each stone ended up.
+
+![Infinity Forge](docs/screenshots/forge.jpg)
+
+### The Doomsday Clock
+A countdown to *Avengers: Doomsday* in India (midnight IST, 17 Dec 2026). The rune rings spin faster as release gets closer. Below it: Doom's powers, comics backstory, what the trailers show, an FAQ, and what to watch first.
+
+![The Doomsday Clock](docs/screenshots/doom.jpg)
+
+### Title dossiers
+Every title has a page: story, when it takes place, spoiler-hidden credit scenes, cast, guides, India and US release dates, and the titles before and after it.
+
+![Title dossier](docs/screenshots/dossier.jpg)
+
+### Doom's Verdict
+Doom reads your progress and ranks you, from *Latverian Peasant* to *Equal of Doom (Almost)*, with your Doomsday readiness, allegiance and progress by phase. It also produces a **Latverian Decree** image you can download and share. A ledger key carries your progress to another device.
+
+![Doom's Verdict and decree](docs/screenshots/verdict.jpg)
+
+### Character quiz
+Ten questions, scored on the server against 72 characters, revealed on a card that flips over.
+
+![Quiz result](docs/screenshots/quiz.jpg)
+
+### Binge planner
+Pick what to watch, hours per day and viewing days; the server packs it into a day-by-day schedule and tells you when you'll finish.
+
+![Binge planner](docs/screenshots/planner.jpg)
+
+### Summon (⌘K / Ctrl+K)
+Search every title, character, guide and section from anywhere.
+
+![Summon search](docs/screenshots/summon.jpg)
+
+### On phones
+Every page is responsive and touch-friendly. Phones get a lighter 3D budget, finger-sized controls, a bottom tab bar, and the helix framed below the headline.
+
+![Phone views: home, constellation, Doom, title dossier](docs/screenshots/mobile.jpg)
+
+**Also on every page:** the Doomsday countdown bar, an optional synthesised war-room hum, a runic cursor trail, and a one-time boot sequence. The site respects reduced-motion settings and works with a keyboard and screen readers.
+
+---
+
+## Run it locally
 
 ```bash
-# 1. API (port 8000)
+# API: http://127.0.0.1:8000
 cd backend
-uv venv .venv && uv pip install --python .venv/bin/python fastapi "uvicorn[standard]" pydantic pytest httpx
+uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt pytest httpx
 .venv/bin/uvicorn app.main:app --reload --port 8000
 
-# 2. Frontend (port 5173, proxies /api to 8000)
+# Frontend: http://localhost:5173 (proxies /api to port 8000)
 cd frontend
 npm install
 npm run dev
 ```
 
-**Production (single server):** `cd frontend && npm run build`, then start uvicorn. FastAPI serves `frontend/dist` and the API from `http://127.0.0.1:8000`.
+**One server instead of two:** run `npm run build` in `frontend/`, then start uvicorn; FastAPI serves the built site and the API from port 8000.
 
-**Checks:** `cd backend && .venv/bin/python -m pytest -q` (12 API tests), and `cd frontend && npx tsc -b`.
+**Checks:** `cd backend && .venv/bin/python -m pytest -q` (22 API tests) and `cd frontend && npx tsc -b`.
 
-## What's inside
+**Configuration:** copy `backend/.env.example` to `backend/.env`. It's git-ignored and lists every option.
 
-| Route | Feature |
-|---|---|
-| `/` | **Time Helix**: 55 posters on a 3D spiral. Scroll flies the camera down through time. The **Incursion** switch (story ↔ release order) sends the posters flying to their new places with a shockwave. Also a 55-tick scrubber, a focus card, and the filterable **Ledger** list. |
-| `/title/:slug` | Title dossier: story, when it takes place, credit scenes hidden behind spoiler reveals, cast, guides, previous/next, Disney+ link. |
-| `/characters` | **Constellation**: 105 characters as stars clustered by affiliation, linked by shared titles. Orbit, filter, click for a card. Plus a searchable roster. |
-| `/characters/:slug` | Powers, story, their path through time (with watched state), who they appear with. |
-| `/guides`, `/guides/:slug` | 11 watch guides with progress rings and "mark all". |
-| `/doom` | **Doomsday Clock**: rune rings and a crystal core that spin faster as release nears, a mega countdown, 8 dossier sections, FAQ, and titles to watch first. |
-| `/verdict` | **Doom's Verdict**: rank, judgement, Doomsday readiness, allegiance, progress by phase, and a downloadable/shareable **Latverian Decree** PNG. Also a key to carry your progress to another device. |
-| `/planner` | Binge planner: the server packs titles into days, splitting long series across days. |
-| `/stones` | **Infinity Forge**: six glass gems orbiting a gold ring, plus "Replay Thanos's hunt" and every holder in order. |
-| `/events` | 19 events across 5 eras, with why each matters and what to watch. |
-| `/theories` | Theories stamped PROPHECY / CONFIRMED / DEBUNKED, and a submission form saved to SQLite. |
-| `/quiz` | 10 questions scored on the server (z-score + cosine match, 72 results) and a flipping fate card. |
-| `/comics`, `/shop` | 7 reading orders; 630 shop items with search and filters (affiliate tags removed). |
+## Project layout
 
-**On every page:**
-- Doomsday countdown bar
-- **Summon** palette (⌘K / Ctrl+K or `/`)
-- **War-room hum**: a WebAudio drone with chimes, off by default
-- Runic cursor trail
-- First-visit boot sequence
-- Watched state saved locally and synced to the server
-- Respects reduced motion; keyboard and screen-reader friendly
+```
+backend/
+  app/main.py          API routes, static site serving, caching headers
+  app/services.py      planner, verdict, constellation layout, search
+  app/quiz.py          quiz scoring (z-score + cosine match)
+  app/security.py      rate limits, client IP, admin auth
+  app/backup.py        rotated, integrity-checked SQLite backups
+  app/data/*.json      all site content (titles, characters, guides, …)
+  scripts/tmdb_posters.py   fetch official posters from TMDB
+  tests/               API tests
+frontend/
+  src/pages/           one file per route
+  src/three/           3D scenes: helix, constellation, forge, clock, embers
+  src/components/      nav, Summon, countdown, audio, boot sequence
+  public/media/        posters and character images
+Dockerfile, render.yaml     deployment
+docs/CONCEPT.md        the design idea and its trade-offs
+```
 
-## Stack
+## Deploy (Render)
 
-- **Frontend:** React 19 + TypeScript (Vite), react-three-fiber / drei / postprocessing (bloom, chromatic aberration, noise, vignette), framer-motion, zustand.
-- **3D:** entirely procedural. Shaders, canvas-drawn rune textures and geometry, so there are no 3D model files.
-- **Backend:** FastAPI + SQLite. Content lives in `backend/app/data/*.json`, extracted from the reference site's public pages. Release dates are **India** dates: the Indian cinema release for films, and the Disney+ Hotstar / JioHotstar release (IST) for series and specials. Each title keeps the US date in `releaseDateUS`, and the India date, platform and source in `releaseIndia`. Release order and the Doomsday countdown (midnight IST, 17 Dec 2026) use the India dates. 21 titles differ from the US date; for example, Thor, The Avengers, Iron Man 3 and Age of Ultron opened a week earlier in India, and Black Widow went straight to Disney+ Hotstar on 3 Sep 2021. The helix shows the release year on every poster, with the in-story setting underneath.
+The `Dockerfile` builds the frontend, then runs FastAPI to serve the site and the API. `render.yaml` describes a free web service in Singapore.
 
-## Deploy on Render
+1. On [render.com](https://render.com), sign in with GitHub and choose **New → Blueprint** → this repo → **Apply**, or create a **Web Service** with runtime **Docker**.
+2. Set the environment variables:
 
-The repo includes a `Dockerfile` (it builds the frontend, then FastAPI serves the site and the API) and a `render.yaml` Blueprint.
+   | Key | Value |
+   |---|---|
+   | `ADMIN_TOKEN` | a long random string |
+   | `IP_HASH_SALT` | a long random string |
+   | `TRUST_PROXY` | `1` |
+   | `DOOMSDAY_DB` | `/data/doomsday.sqlite3` |
+   | `BACKUP_INTERVAL_HOURS` | `0` on the free plan |
 
-1. Sign in at [render.com](https://render.com) with GitHub.
-2. **New → Blueprint** → choose `DoomsdayArchive` → **Apply**.
-3. When asked for `ADMIN_TOKEN`, paste a long random string (`python3 -c "import secrets;print(secrets.token_urlsafe(32))"`). `IP_HASH_SALT` is generated for you.
-4. The first build takes a few minutes. The site is then live at `https://doomsday-archive.onrender.com`, or whatever name Render assigns. Every push to `main` redeploys.
+3. Set the health check path to `/api/health`.
+4. For deploy on every push, connect the repo through Render's GitHub integration and set **Auto-Deploy: On Commit**. Otherwise use **Manual Deploy → Deploy latest commit**.
 
 **Free plan limits:**
-- The service sleeps after about 15 minutes idle, so the first visit after that takes about 30 seconds.
-- There is no persistent disk, so synced progress and submitted theories reset on each deploy or restart. Visitors' ticks stay in their own browser and re-sync automatically.
-- Backups are switched off (`BACKUP_INTERVAL_HOURS=0`), since there's no disk to keep them on.
+- The service sleeps when idle.
+- There's no persistent disk, so synced progress and submitted theories reset on each deploy. Visitors' ticks stay in their own browser and re-sync.
 
-**To keep data:** switch to the Starter plan, add a disk at `/data` in the Render dashboard, and set `BACKUP_INTERVAL_HOURS=24`.
-
-**Custom domain:** Render → your service → Settings → Custom Domains. Add the DNS record it shows; HTTPS is automatic.
+**To keep data:** use a paid plan, add a disk at `/data`, and set `BACKUP_INTERVAL_HOURS=24`.
 
 ## Operations
 
-Configuration lives in `backend/.env`. For local use it was generated with a random `ADMIN_TOKEN`, and it is git-ignored. Every option is listed in `backend/.env.example`. In production, set the same variables in your host's dashboard, and set `TRUST_PROXY=1` behind Fly, Render or Caddy.
-
 ### Spam protection
+- **Per-IP rate limits:** theory posts 3 per 10 minutes, progress sync 40 per minute, verdict/quiz/planner 60 per minute, search 90 per minute.
+- **Theory form:** a hidden honeypot field and a minimum time on the form (bots get a fake "accepted"), at most one link, no shouting, no duplicates, and 5 per IP per day.
+- **Moderation:** submitted theories stay hidden until approved.
+- **Other limits:** at most 25 new devices per IP per day and a 32 KB request cap. IPs are stored only as salted hashes, and spoofed `X-Forwarded-For` headers are ignored.
 
-**Rate limits** (per IP, in memory):
-
-| What | Limit |
-|---|---|
-| Theory posts | 3 per 10 minutes |
-| Progress sync | 40 per minute |
-| Verdict, quiz, planner | 60 per minute |
-| Search | 90 per minute |
-
-**Theory submissions** pass these checks:
-- A hidden honeypot field and a minimum of 4 seconds on the form. Bots get a fake "accepted" reply and nothing is stored.
-- At most one link, no all-caps shouting, no duplicates, and at most 5 per IP per day.
-- Moderation: theories stay hidden until an admin approves them.
-
-**Other limits:**
-- At most 25 new devices per IP per day, so one client can't flood the progress database.
-- A 32 KB request-size cap.
-- IPs are stored only as salted hashes.
-
-**Moderating:**
 ```bash
-TOKEN=$(grep ^ADMIN_TOKEN backend/.env | cut -d= -f2)
-curl -H "Authorization: Bearer $TOKEN" localhost:8000/api/admin/theories?status=pending
-curl -X POST -H "Authorization: Bearer $TOKEN" -H "Content-Length: 0" localhost:8000/api/admin/theories/ID/approve   # or reject / delete
+curl -H "Authorization: Bearer $ADMIN_TOKEN" https://<host>/api/admin/theories?status=pending
+curl -X POST -H "Authorization: Bearer $ADMIN_TOKEN" -H "Content-Length: 0" https://<host>/api/admin/theories/<id>/approve   # or reject / delete
 ```
 
 ### Backups
-
-The server backs up the SQLite database when it starts and then every `BACKUP_INTERVAL_HOURS` (default 24). Each backup uses SQLite's online backup API, so it's safe while the server is running. Each one is integrity-checked and gzipped into `BACKUP_DIR`, and the newest `BACKUP_KEEP` (14) are kept.
+When `BACKUP_INTERVAL_HOURS` is above 0, the server backs up SQLite on start and then on that interval. Backups are taken online, integrity-checked, gzipped and rotated (newest 14 kept).
 
 ```bash
 cd backend
-.venv/bin/python -m app.backup                 # back up now
+.venv/bin/python -m app.backup                  # back up now
 .venv/bin/python -m app.backup --list
 .venv/bin/python -m app.backup --restore backups/doomsday-YYYYMMDD-HHMMSS.sqlite3.gz   # stop the server first
-curl -X POST -H "Authorization: Bearer $TOKEN" -H "Content-Length: 0" localhost:8000/api/admin/backup                     # back up via the API
 ```
 
-A restore keeps the previous database as `*.pre-restore.sqlite3`. In production, put `BACKUP_DIR` on the persistent volume and copy it off the machine as well, for example a nightly `rclone copy /data/backups remote:doomsday-backups`. A backup on the same disk won't survive losing that disk.
+Copy backups off the machine as well, for example a nightly `rclone copy /data/backups remote:doomsday-backups`.
+
+### Release dates
+Dates are **India** dates: the cinema release for films, and the Disney+ Hotstar / JioHotstar release (IST) for series and specials. Each title keeps its US date in `releaseDateUS`, and its India date, platform and source in `releaseIndia`. 21 titles differ from the US; for example, Thor, The Avengers, Iron Man 3 and Age of Ultron opened a week earlier in India.
 
 ### Official posters (TMDB)
-
-`backend/scripts/tmdb_posters.py` finds all 55 titles on TMDB. Thirteen IDs are pinned after a manual check, including season-specific posters for Loki S1/S2 and What If S1.
+`backend/scripts/tmdb_posters.py` checks and downloads posters for all 55 titles. It reads `TMDB_API_READ_ACCESS_TOKEN` or `TMDB_API_KEY` from `backend/.env`.
 
 ```bash
-export TMDB_API_KEY=...            # free: https://www.themoviedb.org/settings/api
-.venv/bin/python scripts/tmdb_posters.py --check       # coverage report, changes nothing
-.venv/bin/python scripts/tmdb_posters.py --download    # writes posters/*.jpg + updates titles.json
+.venv/bin/python scripts/tmdb_posters.py --check      # coverage report only
+.venv/bin/python scripts/tmdb_posters.py --download   # save posters, update titles.json
 ```
 
-After switching, add TMDB's required attribution to the footer: "This product uses the TMDB API but is not endorsed or certified by TMDB", with their logo. Commercial use needs a TMDB licence. TMDB has posters for titles, but **not character portraits**, only photos of actors. The 105 character images need another source, or you can switch to actor headshots.
+Some Indian ISPs (Jio) block `api.themoviedb.org`. If so, run it with a different DNS server or network. Once TMDB posters are in use, add TMDB's attribution to the footer.
 
-## Content and licensing
+## Credits and disclaimer
 
-Film posters and character images in `frontend/public/media` come from the reference site and belong to Marvel/Disney and the original photographers. That's fine for local development. Before deploying publicly, replace them with images from a licensed source such as the TMDB API (with attribution), and keep the "not affiliated" disclaimer.
+Fan-made and non-commercial. **Not affiliated with Marvel, Disney or TMDB.** Characters, titles and imagery belong to their respective owners. The posters and character images in `frontend/public/media` are placeholders for local development; replace them with licensed images (for example from the TMDB API, with attribution) before promoting a public deployment.
