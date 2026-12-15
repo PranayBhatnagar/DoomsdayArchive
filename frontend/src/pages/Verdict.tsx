@@ -3,65 +3,13 @@ import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { api } from '../lib/api'
 import type { Verdict as V } from '../lib/types'
+import { drawDecree } from '../lib/decree'
 import { useArchive } from '../lib/store'
 import { phaseColor } from '../lib/format'
 import { Loading, PageHead, Reveal } from '../components/ui'
 import { LedgerChecklist } from '../components/LedgerChecklist'
 import { useApi } from '../lib/api'
 import type { Title } from '../lib/types'
-
-/** Draws the shareable "Latverian Decree" card to a canvas (1080×1350, Instagram portrait). */
-function drawDecree(cv: HTMLCanvasElement, v: V) {
-  const W = 1080, H = 1350
-  cv.width = W; cv.height = H
-  const g = cv.getContext('2d')!
-  const bg = g.createRadialGradient(W / 2, H * 0.38, 50, W / 2, H / 2, H * 0.8)
-  bg.addColorStop(0, '#0f3d29'); bg.addColorStop(0.55, '#06120c'); bg.addColorStop(1, '#020403')
-  g.fillStyle = bg; g.fillRect(0, 0, W, H)
-  // gilded double border
-  g.strokeStyle = '#c9a227'; g.lineWidth = 6; g.strokeRect(36, 36, W - 72, H - 72)
-  g.lineWidth = 2; g.strokeRect(56, 56, W - 112, H - 112)
-  // sigil rings
-  g.save(); g.translate(W / 2, 430); g.strokeStyle = 'rgba(61,255,154,0.6)'; g.shadowColor = '#3dff9a'; g.shadowBlur = 24
-  for (const [r, d] of [[250, [] as number[]], [215, [10, 8]], [150, []]] as const) { g.setLineDash(d); g.lineWidth = 3; g.beginPath(); g.arc(0, 0, r, 0, Math.PI * 2); g.stroke() }
-  g.setLineDash([])
-  // progress arc in gold
-  g.strokeStyle = '#f0cf6a'; g.shadowColor = '#f0cf6a'; g.lineWidth = 16; g.lineCap = 'round'
-  g.beginPath(); g.arc(0, 0, 185, -Math.PI / 2, -Math.PI / 2 + (Math.PI * 2 * v.percent) / 100); g.stroke()
-  g.shadowBlur = 0; g.fillStyle = '#e6efe9'; g.textAlign = 'center'
-  g.font = '900 150px Cinzel'; g.fillText(`${v.percent}%`, 0, 40)
-  g.font = '600 26px "JetBrains Mono"'; g.fillStyle = '#7e9188'; g.fillText(`${v.watched} / ${v.total} TITLES WITNESSED`, 0, 95)
-  g.restore()
-  g.textAlign = 'center'
-  g.font = '600 26px "JetBrains Mono"'; g.fillStyle = '#c9a227'; g.fillText('BY ORDER OF THE MONARCH OF LATVERIA', W / 2, 130)
-  // The subject's name stands alone ("PRANAY BHATNAGAR"); "THE SUBJECT" only when no name is given.
-  g.fillStyle = '#e6efe9'
-  fitText(g, v.name ? v.name.toUpperCase() : 'THE SUBJECT', W / 2, 760, W - 200, v.name ? 48 : 34, 24, 700)
-  g.font = '500 30px "Chakra Petch"'; g.fillText('IS HEREBY PROCLAIMED', W / 2, 806)
-  const grad = g.createLinearGradient(0, 830, 0, 920); grad.addColorStop(0, '#fff3c4'); grad.addColorStop(0.5, '#f0cf6a'); grad.addColorStop(1, '#8a6a12')
-  g.fillStyle = grad; g.font = '900 64px Cinzel'
-  wrap(g, v.rank.toUpperCase(), W / 2, 890, W - 200, 70)
-  g.fillStyle = '#3dff9a'; g.font = 'italic 500 30px "Chakra Petch"'
-  wrap(g, `“${v.judgement}”`, W / 2, 1030, W - 240, 40)
-  g.font = '600 24px "JetBrains Mono"'; g.fillStyle = '#7e9188'
-  g.fillText(`${v.hoursWatched}H SERVED · ${v.hoursRemaining}H REMAIN · DOOMSDAY READINESS ${v.doomsdayReadiness}%`, W / 2, 1180)
-  g.fillStyle = '#c9a227'; g.fillText(`DECREE ${v.decreeNumber} · DOOMSDAY ARCHIVE`, W / 2, 1250)
-}
-/** Draws one line of Cinzel, shrinking the font until it fits `max` px (down to `min`). */
-function fitText(g: CanvasRenderingContext2D, text: string, x: number, y: number, max: number, size: number, min: number, weight: number) {
-  let s = size
-  do { g.font = `${weight} ${s}px Cinzel`; s -= 2 } while (g.measureText(text).width > max && s >= min)
-  g.fillText(text, x, y, max) // maxWidth as a final safety net for extreme names
-}
-
-function wrap(g: CanvasRenderingContext2D, text: string, x: number, y: number, max: number, lh: number) {
-  const words = text.split(' '); let line = ''; let yy = y
-  for (const w of words) {
-    const test = line ? line + ' ' + w : w
-    if (g.measureText(test).width > max && line) { g.fillText(line, x, yy); line = w; yy += lh } else line = test
-  }
-  g.fillText(line, x, yy)
-}
 
 export default function Verdict() {
   const watched = useArchive((s) => s.watched)
@@ -82,7 +30,11 @@ export default function Verdict() {
     }, 900) // wait for a pause: a burst of swipes becomes one request
     return () => clearTimeout(id)
   }, [watched, name])
-  useEffect(() => { if (v && cv.current) document.fonts.ready.then(() => cv.current && drawDecree(cv.current, v)) }, [v])
+  useEffect(() => {
+    if (!v || !cv.current || !titles.data) return
+    const list = titles.data, set = new Set(watched)
+    document.fonts.ready.then(() => cv.current && drawDecree(cv.current, v, { titles: list, watched: set }))
+  }, [v, titles.data, watched])
 
   const download = () => {
     if (!cv.current) return
