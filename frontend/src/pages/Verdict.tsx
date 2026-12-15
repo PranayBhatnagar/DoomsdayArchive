@@ -20,6 +20,7 @@ export default function Verdict() {
   const [err, setErr] = useState<string | null>(null)
   const [transfer, setTransfer] = useState('')
   const cv = useRef<HTMLCanvasElement>(null)
+  const hasVerdict = useRef(false)
   const titles = useApi<Title[]>('/titles')
   const judgement = useRef<HTMLDivElement>(null)
   const toJudgement = () => judgement.current?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' })
@@ -27,9 +28,10 @@ export default function Verdict() {
   useEffect(() => {
     const id = setTimeout(() => {
       api.post<V>('/verdict', { watched, name: name || null }).then((r) => { setV(r); setErr(null) }).catch((e) => setErr(e.message))
-    }, 900) // wait for a pause: a burst of swipes becomes one request
+    }, hasVerdict.current ? 900 : 0) // first verdict at once; later, wait for a pause so a burst of swipes becomes one request
     return () => clearTimeout(id)
   }, [watched, name])
+  useEffect(() => { if (v) hasVerdict.current = true }, [v])
   useEffect(() => {
     if (!v || !cv.current || !titles.data) return
     const list = titles.data, set = new Set(watched)
