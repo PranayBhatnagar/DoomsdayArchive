@@ -21,10 +21,17 @@ MAX_BODY_BYTES = 32 * 1024
 
 
 def client_ip(request: Request) -> str:
+    """Real visitor IP. Behind a proxy, never trust the left-most X-Forwarded-For entry:
+    the client can put anything there. Prefer headers the edge network sets itself, else
+    the right-most X-Forwarded-For hop (appended by our own proxy)."""
     if TRUST_PROXY:
-        fwd = request.headers.get("x-forwarded-for") or request.headers.get("fly-client-ip")
+        for h in ("cf-connecting-ip", "true-client-ip", "fly-client-ip"):
+            v = request.headers.get(h)
+            if v:
+                return v.strip()
+        fwd = request.headers.get("x-forwarded-for")
         if fwd:
-            return fwd.split(",")[0].strip()
+            return fwd.split(",")[-1].strip()
     return request.client.host if request.client else "unknown"
 
 

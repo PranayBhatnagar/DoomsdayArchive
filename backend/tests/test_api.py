@@ -172,3 +172,15 @@ def test_release_order_sorted_by_verified_date():
     by = {t["slug"]: t for t in rel}
     assert by["avengers-doomsday"]["releaseDate"] == "2026-12-17"
     assert by["iron-man"]["releaseYear"] == 2008 and by["captain-america-the-first-avenger"]["releaseYear"] == 2011
+
+
+def test_client_ip_ignores_spoofed_forwarded_for(monkeypatch):
+    from starlette.requests import Request
+    import app.security as sec
+    monkeypatch.setattr(sec, "TRUST_PROXY", True)
+    def req(headers):
+        return Request({"type": "http", "headers": [(k.encode(), v.encode()) for k, v in headers.items()], "client": ("10.0.0.1", 1)})
+    assert sec.client_ip(req({"x-forwarded-for": "6.6.6.6, 203.0.113.7"})) == "203.0.113.7"
+    assert sec.client_ip(req({"x-forwarded-for": "6.6.6.6", "cf-connecting-ip": "198.51.100.2"})) == "198.51.100.2"
+    monkeypatch.setattr(sec, "TRUST_PROXY", False)
+    assert sec.client_ip(req({"x-forwarded-for": "6.6.6.6"})) == "10.0.0.1"

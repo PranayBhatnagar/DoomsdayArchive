@@ -55,6 +55,24 @@ npm run dev
 - **3D:** entirely procedural. Shaders, canvas-drawn rune textures and geometry, so there are no 3D model files.
 - **Backend:** FastAPI + SQLite. Content lives in `backend/app/data/*.json`, extracted from the reference site's public pages. Release dates are **India** dates: the Indian cinema release for films, and the Disney+ Hotstar / JioHotstar release (IST) for series and specials. Each title keeps the US date in `releaseDateUS`, and the India date, platform and source in `releaseIndia`. Release order and the Doomsday countdown (midnight IST, 17 Dec 2026) use the India dates. 21 titles differ from the US date; for example, Thor, The Avengers, Iron Man 3 and Age of Ultron opened a week earlier in India, and Black Widow went straight to Disney+ Hotstar on 3 Sep 2021. The helix shows the release year on every poster, with the in-story setting underneath.
 
+## Deploy on Render
+
+The repo includes a `Dockerfile` (it builds the frontend, then FastAPI serves the site and the API) and a `render.yaml` Blueprint.
+
+1. Sign in at [render.com](https://render.com) with GitHub.
+2. **New → Blueprint** → choose `DoomsdayArchive` → **Apply**.
+3. When asked for `ADMIN_TOKEN`, paste a long random string (`python3 -c "import secrets;print(secrets.token_urlsafe(32))"`). `IP_HASH_SALT` is generated for you.
+4. The first build takes a few minutes. The site is then live at `https://doomsday-archive.onrender.com`, or whatever name Render assigns. Every push to `main` redeploys.
+
+**Free plan limits:**
+- The service sleeps after about 15 minutes idle, so the first visit after that takes about 30 seconds.
+- There is no persistent disk, so synced progress and submitted theories reset on each deploy or restart. Visitors' ticks stay in their own browser and re-sync automatically.
+- Backups are switched off (`BACKUP_INTERVAL_HOURS=0`), since there's no disk to keep them on.
+
+**To keep data:** switch to the Starter plan, add a disk at `/data` in the Render dashboard, and set `BACKUP_INTERVAL_HOURS=24`.
+
+**Custom domain:** Render → your service → Settings → Custom Domains. Add the DNS record it shows; HTTPS is automatic.
+
 ## Operations
 
 Configuration lives in `backend/.env`. For local use it was generated with a random `ADMIN_TOKEN`, and it is git-ignored. Every option is listed in `backend/.env.example`. In production, set the same variables in your host's dashboard, and set `TRUST_PROXY=1` behind Fly, Render or Caddy.

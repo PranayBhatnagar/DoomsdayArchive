@@ -1,0 +1,21 @@
+# Render Blueprint — New → Blueprint → select this repo → Apply.
+services:
+  - type: web
+    name: doomsday-archive
+    runtime: docker
+    plan: free            # sleeps after ~15 min idle; no persistent disk (see README)
+    region: singapore     # closest Render region to India
+    branch: main
+    autoDeploy: true      # every push to main redeploys
+    healthCheckPath: /api/health
+    envVars:
+      - key: ADMIN_TOKEN
+        sync: false       # Render asks you for this once; keep it secret
+      - key: IP_HASH_SALT
+        generateValue: true
+      - key: TRUST_PROXY
+        value: "1"
+      - key: DOOMSDAY_DB
+        value: /data/doomsday.sqlite3
+      - key: BACKUP_INTERVAL_HOURS
+        value: "0"        # free plan has no disk to keep backups on; enable with a paid disk
