@@ -28,7 +28,10 @@ export function DoomsdayBar() {
   const { d, h, m, s, done } = useCountdown(target)
   return (
     <Link to="/doom" className="doombar" aria-label={done ? 'Doomsday has arrived — open the Doom dossier' : `${d} days ${h} hours ${m} minutes until Doomsday — open the Doom dossier`}>
-      <span className="doombar__label">{done ? 'DOOMSDAY IS HERE' : 'HE IS COMING'}</span>
+      <span className="doombar__label">
+        <span className="doombar__long">{done ? 'DOOMSDAY IS HERE' : 'HE IS COMING'}</span>
+        <span className="doombar__short" aria-hidden>{done ? 'DOOMSDAY' : 'DOOMSDAY IN'}</span>
+      </span>
       {!done && (
         <span className="doombar__clock mono" aria-hidden>
           <b>{pad2(d)}</b>d<b>{pad2(h)}</b>h<b>{pad2(m)}</b>m<b>{pad2(s)}</b>s

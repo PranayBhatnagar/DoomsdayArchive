@@ -1,4 +1,4 @@
-import { Suspense, useMemo, useRef, useState } from 'react'
+import { Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { useFrame, useThree, type ThreeEvent } from '@react-three/fiber'
 import { Billboard, Image as DreiImage, OrbitControls, Text } from '@react-three/drei'
 import * as THREE from 'three'
@@ -89,6 +89,19 @@ function Links({ data, focus }: { data: Constellation; focus: string | null }) {
   )
 }
 
+function TouchScroll() {
+  const gl = useThree((s) => s.gl)
+  useEffect(() => {
+    if (!matchMedia('(pointer: coarse)').matches) return
+    const els = [gl.domElement, gl.domElement.parentElement].filter(Boolean) as HTMLElement[]
+    const apply = () => els.forEach((el) => (el.style.touchAction = 'pan-y'))
+    apply()
+    const id = window.setTimeout(apply, 0) // OrbitControls sets touch-action:none when it connects
+    return () => clearTimeout(id)
+  }, [gl])
+  return null
+}
+
 function FlyTo({ target }: { target: [number, number, number] | null }) {
   const { controls } = useThree() as unknown as { controls: { target: THREE.Vector3; update: () => void } | null }
   useFrame(() => {
@@ -110,6 +123,7 @@ export function ConstellationScene({ data, selected, onSelect, filter }: Props) 
   return (
     <>
       <ambientLight intensity={0.6} />
+      <TouchScroll />
       <OrbitControls makeDefault enablePan={false} autoRotate={!selected} autoRotateSpeed={0.35} minDistance={8} maxDistance={60} enableDamping />
       <FlyTo target={selPos ?? [0, 0, 0]} />
       <Links data={data} focus={selected} />

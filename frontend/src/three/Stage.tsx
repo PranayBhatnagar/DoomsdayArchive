@@ -5,6 +5,7 @@ import { Bloom, ChromaticAberration, EffectComposer, Noise, Vignette } from '@re
 import { BlendFunction } from 'postprocessing'
 import * as THREE from 'three'
 import { useState } from 'react'
+import { IS_COMPACT } from './device'
 
 interface StageProps {
   children: ReactNode
@@ -21,7 +22,7 @@ export function Stage({ children, camera, bloom = 1.1, className, label, interac
   return (
     <div className={className} role="img" aria-label={label} style={{ pointerEvents: interactive ? 'auto' : 'none' }}>
       <Canvas
-        dpr={[1, 1.75]}
+        dpr={IS_COMPACT ? [1, 1.5] : [1, 1.75]}
         gl={{ antialias: false, powerPreference: 'high-performance', alpha: false, toneMapping: THREE.ACESFilmicToneMapping }}
         camera={{ position: camera?.position ?? [0, 0, 14], fov: camera?.fov ?? 50, near: 0.1, far: 400 }}
       >
@@ -32,8 +33,9 @@ export function Stage({ children, camera, bloom = 1.1, className, label, interac
         <Suspense fallback={null}>{children}</Suspense>
         <EffectComposer multisampling={0} enableNormalPass={false}>
           <Bloom intensity={lowPower ? bloom * 0.6 : bloom} luminanceThreshold={0.18} luminanceSmoothing={0.3} mipmapBlur />
-          <ChromaticAberration offset={new THREE.Vector2(0.0007, 0.0009)} radialModulation modulationOffset={0.4} blendFunction={BlendFunction.NORMAL} />
-          <Noise opacity={0.05} premultiply blendFunction={BlendFunction.SCREEN} />
+          {/* Phones skip the purely cosmetic passes to save battery. */}
+          {!IS_COMPACT ? <ChromaticAberration offset={new THREE.Vector2(0.0007, 0.0009)} radialModulation modulationOffset={0.4} blendFunction={BlendFunction.NORMAL} /> : <></>}
+          {!IS_COMPACT ? <Noise opacity={0.05} premultiply blendFunction={BlendFunction.SCREEN} /> : <></>}
           <Vignette eskil={false} offset={0.2} darkness={0.85} />
         </EffectComposer>
       </Canvas>

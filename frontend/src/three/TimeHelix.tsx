@@ -162,9 +162,13 @@ function HelixCamera({ count, progress, focusIndex, onFocusChange, incursion }: 
     look.current.lerp(new THREE.Vector3(p.x * 0.55, p.y, p.z * 0.55), 1 - Math.pow(0.02, dt))
     camera.lookAt(look.current)
     // While the hero copy is on screen, slide the projection so the helix sits in the right half.
-    heroShift.current = THREE.MathUtils.lerp(heroShift.current, progress.current < 0.025 && size.width > 900 ? 1 : 0, 0.06)
+    heroShift.current = THREE.MathUtils.lerp(heroShift.current, progress.current < 0.025 ? 1 : 0, 0.06)
     const cam = camera as THREE.PerspectiveCamera
-    if (heroShift.current > 0.002) cam.setViewOffset(size.width, size.height, -size.width * 0.24 * heroShift.current, 0, size.width, size.height)
+    const wide = size.width > 900
+    // Wide screens: helix slides right of the hero copy. Phones: it drops below it.
+    const ox = wide ? -size.width * 0.24 * heroShift.current : 0
+    const oy = wide ? 0 : -size.height * 0.34 * heroShift.current
+    if (heroShift.current > 0.002) cam.setViewOffset(size.width, size.height, ox, oy, size.width, size.height)
     else if (cam.view?.enabled) cam.clearViewOffset()
   })
   return null

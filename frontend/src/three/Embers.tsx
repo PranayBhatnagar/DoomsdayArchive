@@ -2,6 +2,7 @@ import { useMemo, useRef } from 'react'
 import { useFrame } from '@react-three/fiber'
 import * as THREE from 'three'
 import { glowDotTexture, mulberry32 } from './textures'
+import { IS_COMPACT } from './device'
 
 const vert = /* glsl */ `
   uniform float uTime; uniform float uSize; uniform float uHeight;
@@ -30,7 +31,8 @@ const frag = /* glsl */ `
   }`
 
 /** Rising arcane embers — emerald with a few gold sparks. GPU-animated, one draw call. */
-export function Embers({ count = 900, radius = 22, height = 40, size = 0.55 }: { count?: number; radius?: number; height?: number; size?: number }) {
+export function Embers({ count: requested = 900, radius = 22, height = 40, size = 0.55 }: { count?: number; radius?: number; height?: number; size?: number }) {
+  const count = IS_COMPACT ? Math.round(requested * 0.45) : requested
   const mat = useRef<THREE.ShaderMaterial>(null)
   const geo = useMemo(() => {
     const rnd = mulberry32(99)
