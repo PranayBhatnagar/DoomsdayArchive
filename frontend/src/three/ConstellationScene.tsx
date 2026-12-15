@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react'
+import { Suspense, useMemo, useRef, useState } from 'react'
 import { useFrame, useThree, type ThreeEvent } from '@react-three/fiber'
 import { Billboard, Image as DreiImage, OrbitControls, Text } from '@react-three/drei'
 import * as THREE from 'three'
@@ -28,11 +28,17 @@ function Star({ node, color, dim, selected, onSelect }: { node: Constellation['n
   return (
     <group ref={ref} position={node.position}>
       <Billboard>
-        <mesh>
+        <mesh
+          onPointerOver={(e: ThreeEvent<PointerEvent>) => { e.stopPropagation(); setHover(true); document.body.style.cursor = 'pointer' }}
+          onPointerOut={() => { setHover(false); document.body.style.cursor = '' }}
+          onClick={(e: ThreeEvent<MouseEvent>) => { e.stopPropagation(); onSelect(node.slug) }}
+        >
           <circleGeometry args={[size * 0.62, 32]} />
           <meshBasicMaterial color={color} transparent opacity={dim ? 0.15 : selected || hover ? 1 : 0.55} toneMapped={false} />
         </mesh>
+        {/* Each portrait streams in on its own, so the constellation draws immediately as coloured stars. */}
         {node.thumb && (
+          <Suspense fallback={null}>
           <DreiImage
             url={node.thumb}
             scale={[size, size]}
@@ -44,11 +50,14 @@ function Star({ node, color, dim, selected, onSelect }: { node: Constellation['n
             onPointerOut={() => { setHover(false); document.body.style.cursor = '' }}
             onClick={(e: ThreeEvent<MouseEvent>) => { e.stopPropagation(); onSelect(node.slug) }}
           />
+          </Suspense>
         )}
         {(hover || selected) && (
+          <Suspense fallback={null}>
           <Text font={FONT_UI} fontSize={0.32} position={[0, -size * 0.75 - 0.25, 0.02]} color="#e6efe9" anchorX="center" outlineWidth={0.02} outlineColor="#030605">
             {node.name}
           </Text>
+          </Suspense>
         )}
       </Billboard>
     </group>
@@ -114,6 +123,7 @@ export function ConstellationScene({ data, selected, onSelect, filter }: Props) 
           onSelect={onSelect}
         />
       ))}
+      <Suspense fallback={null}>
       {data.clusters.map((c) => (
         <Billboard key={c.name} position={[c.position[0] * 1.32, c.position[1] * 1.32, c.position[2] * 1.32]}>
           <Text font={FONT_UI} fontSize={0.7} color={affiliationColor(c.name, data.clusters)} anchorX="center" fillOpacity={filter && filter !== c.name ? 0.12 : 0.55} letterSpacing={0.15}>
@@ -121,6 +131,7 @@ export function ConstellationScene({ data, selected, onSelect, filter }: Props) 
           </Text>
         </Billboard>
       ))}
+      </Suspense>
       <SigilDisc size={14} opacity={0.5} />
       <Embers count={600} radius={30} height={50} size={0.4} />
     </>
