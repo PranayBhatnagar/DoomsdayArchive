@@ -46,10 +46,22 @@ PINNED: dict[str, tuple[str, int, int | None]] = {
 }
 
 
+def _load_env() -> None:
+    """Read backend/.env (git-ignored) so keys never need to be typed on the command line."""
+    env = ROOT / "backend/.env"
+    if env.exists():
+        for line in env.read_text().splitlines():
+            line = line.strip()
+            if line and not line.startswith("#") and "=" in line:
+                k, v = line.split("=", 1)
+                os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+
 def _auth() -> tuple[dict[str, str], dict[str, str]]:
-    key = os.environ.get("TMDB_API_KEY", "").strip()
+    _load_env()
+    key = (os.environ.get("TMDB_API_READ_ACCESS_TOKEN") or os.environ.get("TMDB_API_KEY") or "").strip()
     if not key:
-        sys.exit("Set TMDB_API_KEY first (free at https://www.themoviedb.org/settings/api).")
+        sys.exit("Set TMDB_API_READ_ACCESS_TOKEN or TMDB_API_KEY in backend/.env first (free at https://www.themoviedb.org/settings/api).")
     if key.startswith("eyJ"):  # v4 read-access token (JWT)
         return {"Authorization": f"Bearer {key}", "accept": "application/json"}, {}
     return {"accept": "application/json"}, {"api_key": key}
@@ -61,16 +73,20 @@ HEADERS, BASE_PARAMS = _auth() if __name__ == "__main__" else ({}, {})
 def get(path: str, **params) -> dict:
     q = urllib.parse.urlencode({**BASE_PARAMS, **params})
     req = urllib.request.Request(f"{API}{path}?{q}", headers=HEADERS)
-    for attempt in range(4):
+    for attempt in range(6):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            if e.code == 429:
+            if e.code in (429, 500, 502, 503, 504):
                 time.sleep(2 * (attempt + 1))
                 continue
             raise
-    raise RuntimeError(f"TMDB rate limit persisted for {path}")
+        except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
+            # Flaky networks (some ISPs reset TMDB connections) — back off and retry.
+            print(f"   network error on {path} ({e}); retry {attempt + 1}/6", file=sys.stderr)
+            time.sleep(2 * (attempt + 1))
+    raise RuntimeError(f"TMDB unreachable for {path} after retries")
 
 
 def clean(title: str) -> str:
